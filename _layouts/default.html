@@ -5,7 +5,7 @@
 
   <body>
 
-    {% include header.html %}
+    {% unless page.hide_chrome %}{% include header.html %}{% endunless %}
 
     <div class="page-content">
       <div class="wrap">
@@ -13,7 +13,7 @@
       </div>
     </div>
 
-    {% include footer.html %}
+    {% unless page.hide_chrome %}{% include footer.html %}{% endunless %}
 
   </body>
 </html>

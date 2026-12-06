@@ -1,12 +1,13 @@
 ---
 layout: default
+hide_chrome: true
 ---
 <div class="home">
   <section class="profile-hero">
     <img class="hero-avatar" src="https://github.com/{{ site.github_username }}.png" alt="{{ site.github_username }}">
     <div class="hero-text">
       <h1 class="hero-name">YB</h1>
-      <p class="hero-bio">{{ site.description }}</p>
+      <p class="hero-bio">YB belajar dan menulis tentang kecerdasan buatan, dengan fokus pada AI agent, sistem multi-agen, dan keamanan AI. Ia mengelola <em>Pengetahuan Tentang AI</em>, basis pengetahuan berbahasa Indonesia dengan 131 catatan, dan membangun harness koordinasi multi-agen berbasis filesystem.</p>
       <p class="hero-links">
         <a href="https://github.com/{{ site.github_username }}">GitHub</a> &middot;
         <a href="{{ "/about/" | prepend: site.baseurl }}">About</a> &middot;
@@ -52,12 +53,7 @@ layout: default
 
   <ul class="posts">
     {% for post in site.posts %}
-      <li>
-        <span class="post-date">{{ post.date | date: "%b %-d, %Y" }}</span>
-        <a class="post-link" href="{{ post.url | prepend: site.baseurl }}">{{ post.title }}</a>
-        <br>
-        {{ post.excerpt }}
-      </li>
+      <li><span class="post-date">{{ post.date | date: "%b %Y" }}</span> &middot; <a class="post-link" href="{{ post.url | prepend: site.baseurl }}">{{ post.title }}</a></li>
     {% endfor %}
   </ul>
 </div>
