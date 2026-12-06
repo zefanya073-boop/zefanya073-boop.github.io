@@ -2,10 +2,16 @@
 title: Blog YB
 email: ""
 description: "This is my blog, uses Jekyll."
-baseurl: "" # subpath situs jika ada, misalnya "/blog"
+baseurl: ""
 url: "https://zefanya073-boop.github.io"
 github_username: zefanya073-boop
 
 # Build settings
 markdown: kramdown
-permalink: /:year/:month/:day/:title/
+permalink: pretty
+
+highlighter: rouge
+kramdown:
+  input: GFM
+  auto_ids: true
+  syntax_highlighter: rouge
