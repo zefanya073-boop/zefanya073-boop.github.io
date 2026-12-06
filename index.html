@@ -2,6 +2,19 @@
 layout: default
 ---
 <div class="home">
+  <section class="profile-hero">
+    <img class="hero-avatar" src="https://github.com/{{ site.github_username }}.png" alt="{{ site.github_username }}">
+    <div class="hero-text">
+      <h1 class="hero-name">{{ site.title }}</h1>
+      <p class="hero-bio">{{ site.description }}</p>
+      <p class="hero-links">
+        <a href="https://github.com/{{ site.github_username }}">GitHub</a> &middot;
+        <a href="{{ "/about/" | prepend: site.baseurl }}">About</a> &middot;
+        <a href="{{ "/feed.xml" | prepend: site.baseurl }}">RSS</a>
+      </p>
+    </div>
+  </section>
+
   <section class="featured-project">
     <h1>Project: Pengetahuan Tentang AI</h1>
     <p>
