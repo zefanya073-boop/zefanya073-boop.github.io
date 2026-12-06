@@ -596,3 +596,5 @@ a:visited { color: #205caa; }
 .header-nav a { color: #555; }
 .header-nav a:hover { color: #2a7ae2; }
 .header-nav svg { vertical-align: -2px; }
+.header-bar:before, .header-bar:after { display: none; }
+.page h1 { font-size: 32px; letter-spacing: -1px; margin-bottom: 15px; }
