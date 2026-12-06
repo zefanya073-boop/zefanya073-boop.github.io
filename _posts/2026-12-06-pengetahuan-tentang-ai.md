@@ -23,11 +23,11 @@ Basis pengetahuan terkurasi berbahasa Indonesia yang merangkum konsep inti, arsi
 
 ## 🗂️ Katalog Kategori
 
-[🤖 AI Agent](#-ai-agent) · [🛡️ Keamanan AI](#-keamanan-ai) · [🔬 Riset & Arsitektur AI](#-riset-arsitektur-ai) · [🧠 Machine Learning](#-machine-learning) · [📊 Benchmark & Evaluasi](#-benchmark-evaluasi)
+[🤖 AI Agent](#ai-agent) · [🛡️ Keamanan AI](#keamanan-ai) · [🔬 Riset & Arsitektur AI](#riset-arsitektur-ai) · [🧠 Machine Learning](#machine-learning) · [📊 Benchmark & Evaluasi](#benchmark-evaluasi)
 
 ---
 
-## 🤖 AI Agent
+## 🤖 AI Agent {#ai-agent}
 
 *26 catatan*
 
@@ -60,7 +60,7 @@ Basis pengetahuan terkurasi berbahasa Indonesia yang merangkum konsep inti, arsi
 
 ---
 
-## 🛡️ Keamanan AI
+## 🛡️ Keamanan AI {#keamanan-ai}
 
 *25 catatan*
 
@@ -92,7 +92,7 @@ Basis pengetahuan terkurasi berbahasa Indonesia yang merangkum konsep inti, arsi
 
 ---
 
-## 🔬 Riset & Arsitektur AI
+## 🔬 Riset & Arsitektur AI {#riset-arsitektur-ai}
 
 *41 catatan*
 
@@ -140,7 +140,7 @@ Basis pengetahuan terkurasi berbahasa Indonesia yang merangkum konsep inti, arsi
 
 ---
 
-## 🧠 Machine Learning
+## 🧠 Machine Learning {#machine-learning}
 
 *25 catatan*
 
@@ -172,7 +172,7 @@ Basis pengetahuan terkurasi berbahasa Indonesia yang merangkum konsep inti, arsi
 
 ---
 
-## 📊 Benchmark & Evaluasi
+## 📊 Benchmark & Evaluasi {#benchmark-evaluasi}
 
 *14 catatan*
 

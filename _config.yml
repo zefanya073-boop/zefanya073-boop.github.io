@@ -1,7 +1,7 @@
 # Site settings
 title: Blog YB
 email: ""
-description: "This is my blog, uses Jekyll."
+description: "Catatan belajar seputar kecerdasan buatan, AI agent, dan sistem multi-agen."
 baseurl: ""
 url: "https://zefanya073-boop.github.io"
 github_username: zefanya073-boop
