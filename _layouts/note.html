@@ -1,0 +1,15 @@
+---
+layout: default
+---
+<div class="post note">
+
+  <header class="post-header">
+    <p class="note-crumb"><a href="{{ "/" | prepend: site.baseurl }}">Beranda</a> · <a href="{{ "/catatan/" | prepend: site.baseurl }}">Pengetahuan Tentang AI</a>{% if page.url != "/catatan/daftar-sumber/" %} · <a href="{{ "/catatan/daftar-sumber/" | prepend: site.baseurl }}">Daftar Sumber</a>{% endif %}</p>
+    <h1>{{ page.title }}</h1>
+  </header>
+
+  <article class="post-content note-content">
+  {{ content }}
+  </article>
+
+</div>

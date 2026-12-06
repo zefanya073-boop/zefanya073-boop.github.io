@@ -9,6 +9,6 @@ includelink: true
 
 Halo, saya **YB**.
 
-Saya menulis catatan dan mengelola basis pengetahuan seputar kecerdasan buatan di [Pengetahuan Tentang AI](https://github.com/zefanya073-boop/Pengetahuan-AI).
+Saya menulis catatan dan mengelola basis pengetahuan seputar kecerdasan buatan di [Pengetahuan Tentang AI](/catatan/).
 
 - **GitHub:** [github.com/{{ site.github_username }}](https://github.com/{{ site.github_username }})
