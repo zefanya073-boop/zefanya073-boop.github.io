@@ -347,6 +347,24 @@ a:visited { color: #205caa; }
   font-weight: 600;
 }
 
+.project {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.project-thumb {
+  display: block;
+  width: 120px;
+  height: 120px;
+  flex-shrink: 0;
+  border-radius: 14px;
+}
+
+.project-body { min-width: 0; }
+
+.project-body h2 { margin-top: 0; }
+
 /* Syntax highlighting styles */
 /* ----------------------------------------------------------*/
 
@@ -450,6 +468,13 @@ a:visited { color: #205caa; }
   .hero-avatar {
     width: 180px;
     height: 180px;
+  }
+
+  .project { gap: 12px; }
+
+  .project-thumb {
+    width: 72px;
+    height: 72px;
   }
 
   .site-nav {

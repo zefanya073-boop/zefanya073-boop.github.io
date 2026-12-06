@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Multi-Agent Harness">
+  <rect width="120" height="120" rx="14" fill="#eef8f1"/>
+  <rect x="44" y="46" width="32" height="28" rx="4" fill="#fff" stroke="#2f9e5b" stroke-width="3"/>
+  <path d="M44 54 H76" stroke="#2f9e5b" stroke-width="2.5"/>
+  <g stroke="#7cc79a" stroke-width="2.5">
+    <path d="M30 30 L46 48 M90 30 L74 48 M30 90 L46 72 M90 90 L74 72"/>
+  </g>
+  <g fill="#fff" stroke="#2f9e5b" stroke-width="3">
+    <circle cx="26" cy="26" r="9"/><circle cx="94" cy="26" r="9"/><circle cx="26" cy="94" r="9"/><circle cx="94" cy="94" r="9"/>
+  </g>
+</svg>
