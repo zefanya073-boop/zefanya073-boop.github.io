@@ -323,6 +323,16 @@ a:visited {
   color: #777;
 }
 
+.github-icon-svg,
+.twitter-icon-svg {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  position: relative;
+  top: 3px;
+  margin-right: 4px;
+}
+
 /* Responsive */
 @media screen and (max-width: 600px) {
   .wrap {
