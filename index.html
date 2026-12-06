@@ -8,62 +8,51 @@ hide_chrome: true
     <div class="hero-text">
       <h1 class="hero-name">YB</h1>
       <p class="hero-bio">YB belajar dan menulis tentang kecerdasan buatan, dengan fokus pada AI agent, sistem multi-agen, dan keamanan AI. Ia mengelola <em>Pengetahuan Tentang AI</em>, basis pengetahuan berbahasa Indonesia dengan {{ site.pengetahuan_ai.catatan }} catatan, dan membangun harness koordinasi multi-agen berbasis filesystem.</p>
-      <p class="hero-links">
-        <a href="https://github.com/{{ site.github_username }}">GitHub</a> &middot;
-        <a href="{{ "/about/" | prepend: site.baseurl }}">About</a> &middot;
-        <a href="{{ "/feed.xml" | prepend: site.baseurl }}">RSS</a>
+      <p class="hero-icons">
+        <a href="https://github.com/{{ site.github_username }}" title="GitHub" aria-label="GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg></a>
+        <a href="{{ "/feed.xml" | prepend: site.baseurl }}" title="RSS" aria-label="RSS"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M2 13.5a1.5 1.5 0 1 1 3 0 1.5 1.5 0 0 1-3 0zM2 7.5v2a4.5 4.5 0 0 1 4.5 4.5h2A6.5 6.5 0 0 0 2 7.5zm0-5v2A9.5 9.5 0 0 1 11.5 14h2A11.5 11.5 0 0 0 2 2.5z"/></svg></a>
+        <a href="{{ "/about/" | prepend: site.baseurl }}" title="About" aria-label="About"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm0 1.5c-2.7 0-6 1.35-6 3.5V14h12v-1c0-2.15-3.3-3.5-6-3.5z"/></svg></a>
+        <span class="hero-jump"><a href="#proyek">proyek</a> &middot; <a href="#tulisan">tulisan</a></span>
       </p>
     </div>
   </section>
 
-  <section class="featured-project">
-    <h1>Projects</h1>
+  <section class="featured-project" id="proyek">
+    <h1>Proyek</h1>
 
     <div class="project">
-    <a href="https://github.com/zefanya073-boop/Pengetahuan-AI"><img class="project-thumb" src="{{ "/assets/projects/pengetahuan-ai.svg" | prepend: site.baseurl }}" alt="" width="120" height="120"></a>
-    <div class="project-body">
-    <h2>Pengetahuan Tentang AI</h2>
-    <p>
-      Basis pengetahuan terkurasi berbahasa Indonesia yang merangkum konsep inti, arsitektur,
-      keamanan, riset arXiv, dan benchmark di bidang kecerdasan buatan
-      (<strong>{{ site.pengetahuan_ai.catatan }} catatan</strong> dalam <strong>{{ site.pengetahuan_ai.kategori }} kategori</strong> · <strong>{{ site.pengetahuan_ai.sumber }} sumber primer terverifikasi</strong>).
-    </p>
-    <ul class="project-categories">
-      <li><strong>AI Agent</strong> — agen otonom, memori, pengelolaan konteks, dan protokol (MCP, A2A)</li>
-      <li><strong>Keamanan AI</strong> — risiko, evaluasi keselamatan, dan mitigasi</li>
-      <li><strong>Riset &amp; Arsitektur AI</strong> — rangkuman makalah riset arXiv dan arsitektur model</li>
-      <li><strong>Machine Learning</strong> — fondasi teori dan praktik pembelajaran mesin</li>
-      <li><strong>Benchmark &amp; Evaluasi</strong> — tolok ukur kemampuan model dan agen</li>
-    </ul>
-    <p class="project-links">
-      <a href="https://github.com/zefanya073-boop/Pengetahuan-AI">Buka Repository GitHub &rarr;</a>
-    </p>
+      <a href="https://github.com/zefanya073-boop/Pengetahuan-AI"><img class="project-thumb" src="{{ "/assets/projects/pengetahuan-ai.svg" | prepend: site.baseurl }}" alt="" width="120" height="120"></a>
+      <div class="project-body">
+        <h2><a href="https://github.com/zefanya073-boop/Pengetahuan-AI">Pengetahuan Tentang AI</a></h2>
+        <p>
+          Basis pengetahuan terkurasi berbahasa Indonesia tentang AI agent, keamanan AI, riset arXiv,
+          machine learning, dan benchmark ({{ site.pengetahuan_ai.catatan }} catatan,
+          {{ site.pengetahuan_ai.sumber }} sumber primer terverifikasi).
+        </p>
+      </div>
     </div>
-    </div>
-
-    <hr style="border: 0; border-top: 1px solid #eee; margin: 24px 0;">
 
     <div class="project">
-    <a href="https://github.com/zefanya073-boop/multi-agent-harness-showcase"><img class="project-thumb" src="{{ "/assets/projects/multi-agent-harness.svg" | prepend: site.baseurl }}" alt="" width="120" height="120"></a>
-    <div class="project-body">
-    <h2>Decentralized Shared-Workspace Multi-Agent Harness</h2>
-    <p>
-      Kerangka kerja koordinasi multi-agen AI otonom berbasis <em>shared filesystem</em> lokal —
-      tanpa broker eksternal, 100% pustaka standar Python (Python 3.11+, 0 dependensi).
-      Memberi agen aturan main bersama untuk klaim file, antrean tugas, penulisan aman, dan komunikasi antar-agen.
-    </p>
-    <p class="project-links">
-      <a href="https://github.com/zefanya073-boop/multi-agent-harness-showcase">Buka Repository GitHub &rarr;</a>
-    </p>
-    </div>
+      <a href="https://github.com/zefanya073-boop/multi-agent-harness-showcase"><img class="project-thumb" src="{{ "/assets/projects/multi-agent-harness.svg" | prepend: site.baseurl }}" alt="" width="120" height="120"></a>
+      <div class="project-body">
+        <h2><a href="https://github.com/zefanya073-boop/multi-agent-harness-showcase">Decentralized Shared-Workspace Multi-Agent Harness</a></h2>
+        <p>
+          Koordinasi multi-agen AI lewat <em>shared filesystem</em> lokal: klaim file, antrean tugas,
+          penulisan aman, dan komunikasi antar-agen. Tanpa broker, 100% pustaka standar Python.
+        </p>
+      </div>
     </div>
   </section>
 
-  <h1>Posts</h1>
+  <section id="tulisan">
+    <h1>Tulisan</h1>
 
-  <ul class="posts">
-    {% for post in site.posts %}
-      <li><span class="post-date">{{ post.date | date: "%b %Y" }}</span> &middot; <a class="post-link" href="{{ post.url | prepend: site.baseurl }}">{{ post.title }}</a></li>
-    {% endfor %}
-  </ul>
+    <ul class="posts">
+      {% for post in site.posts %}
+        <li><span class="post-date">{{ post.date | date: "%b %Y" }}</span> &middot; <a class="post-link" href="{{ post.url | prepend: site.baseurl }}">{{ post.title }}</a></li>
+      {% endfor %}
+    </ul>
+  </section>
+
+  <p class="home-note">Situs ini hanya HTML + CSS statis, tanpa JavaScript.</p>
 </div>

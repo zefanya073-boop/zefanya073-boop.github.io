@@ -308,9 +308,34 @@ a:visited { color: #205caa; }
   margin-bottom: 8px;
 }
 
-.hero-links {
+.hero-icons {
+  display: flex;
+  align-items: center;
+  gap: 14px;
   font-size: 14px;
   color: #777;
+}
+
+.hero-icons svg {
+  width: 22px;
+  height: 22px;
+  display: block;
+}
+
+.hero-icons a { color: #555; }
+
+.hero-icons a:hover { color: #2a7ae2; }
+
+.hero-jump { margin-left: 6px; }
+
+.project + .project { margin-top: 24px; }
+
+.project-body h2 a { color: inherit; }
+
+.home-note {
+  margin-top: 40px;
+  font-size: 13px;
+  color: #999;
 }
 
 .about-avatar {
@@ -333,19 +358,8 @@ a:visited { color: #205caa; }
   color: #333;
 }
 
-.project-categories {
-  margin: 0 0 16px 22px;
-  color: #333;
-}
 
-.project-categories li {
-  margin-bottom: 6px;
-}
 
-.project-links {
-  margin-bottom: 0;
-  font-weight: 600;
-}
 
 .project {
   display: flex;
