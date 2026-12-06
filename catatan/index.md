@@ -7,7 +7,7 @@ Basis pengetahuan terkurasi berbahasa Indonesia yang merangkum konsep inti, arsi
 
 > **📊 Ringkasan Koleksi**
 >
-> **131 catatan** dalam **5 kategori** · **447 sumber primer terverifikasi** (643 rujukan) · **[📖 Lihat Daftar Sumber Lengkap](/catatan/daftar-sumber/)**
+> **133 catatan** dalam **5 kategori** · **460 sumber primer terverifikasi** (661 rujukan) · **[📖 Lihat Daftar Sumber Lengkap](/catatan/daftar-sumber/)**
 
 ---
 
@@ -25,9 +25,11 @@ Basis pengetahuan terkurasi berbahasa Indonesia yang merangkum konsep inti, arsi
 - **[GraphRAG](/catatan/graphrag/)**
 - **[Human Oversight](/catatan/human-oversight/)**
 - **[Large Language Model](/catatan/large-language-model/)**
+- **[Local LLM](/catatan/local-llm/)**
 - **[Machine Learning](/catatan/machine-learning/)**
 - **[Model Context Protocol](/catatan/model-context-protocol/)**
 - **[Multi-Agent System](/catatan/multi-agent-system/)**
+- **[On-Device AI](/catatan/on-device-ai/)**
 - **[Prompt Injection](/catatan/prompt-injection/)**
 - **[Reinforcement Learning](/catatan/reinforcement-learning/)**
 - **[Reward Hacking](/catatan/reward-hacking/)**
@@ -155,7 +157,7 @@ Basis pengetahuan terkurasi berbahasa Indonesia yang merangkum konsep inti, arsi
 
 ## 🧠 Machine Learning {#machine-learning}
 
-*25 catatan*
+*27 catatan*
 
 - **[Active Learning](/catatan/active-learning/)** — Model memilih data untuk dilabeli
 - **[Agentic Reinforcement Learning](/catatan/agentic-reinforcement-learning/)** — RL untuk agen LLM otonom
@@ -169,9 +171,11 @@ Basis pengetahuan terkurasi berbahasa Indonesia yang merangkum konsep inti, arsi
 - **[Inference](/catatan/inference/)** — Penarikan kesimpulan atau pemakaian model
 - **[Interpretability](/catatan/interpretability/)** — Kemudahan memahami cara kerja model
 - **[Knowledge Distillation](/catatan/knowledge-distillation/)** — Pemindahan pengetahuan ke model kecil
+- **[Local LLM](/catatan/local-llm/)** — LLM yang berjalan di laptop atau PC
 - **[Machine Learning](/catatan/machine-learning/)** — Belajar pola dari data
 - **[Mixture of Experts](/catatan/mixture-of-experts/)** — Arsitektur sparse dengan expert terpilih
 - **[Natural Language Processing](/catatan/natural-language-processing/)** — Pemrosesan bahasa alami oleh komputer
+- **[On-Device AI](/catatan/on-device-ai/)** — Inferensi AI langsung di ponsel
 - **[Out-Of-Distribution](/catatan/out-of-distribution/)** — Data di luar distribusi latih
 - **[Proximal Policy Optimization](/catatan/proximal-policy-optimization/)** — Algoritma policy gradient
 - **[Quantization](/catatan/quantization/)** — Penurunan presisi untuk efisiensi model
