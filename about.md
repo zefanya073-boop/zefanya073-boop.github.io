@@ -2,6 +2,7 @@
 layout: page
 title: About
 permalink: /about/
+includelink: true
 ---
 
 <img class="about-avatar" src="https://github.com/{{ site.github_username }}.png" alt="{{ site.github_username }}">
