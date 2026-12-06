@@ -332,6 +332,35 @@ a:visited { color: #205caa; }
 
 .project-body h2 a { color: inherit; }
 
+/* Home: section headings, project titles, one-line post list */
+.home section > h1 {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+
+.project-body h2 {
+  font-size: 17px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.home .posts li {
+  margin-bottom: 8px;
+  line-height: 1.5;
+}
+
+.home .posts .post-date {
+  display: inline;
+  font-size: 14px;
+}
+
+.home .posts .post-link {
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 1.5;
+}
+
 .home-note {
   margin-top: 40px;
   font-size: 13px;
