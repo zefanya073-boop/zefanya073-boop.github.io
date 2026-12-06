@@ -11,7 +11,7 @@ permalink: /catatan/rubric/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Bentuk:** Memuat kriteria, definisi mutu tiap tingkat, dan strategi penskoran.
 - **ShellBench:** Memakai 721 kriteria biner, 340 kebenaran dan 381 keamanan.
@@ -20,20 +20,20 @@ permalink: /catatan/rubric/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [LLM Judge](/catatan/llm-judge/) dan [ShellBench](/catatan/shellbench/); baca juga [Human Evaluation](/catatan/human-evaluation/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Benchmark](/catatan/benchmark/)
 - **Terkait:** [LLM Judge](/catatan/llm-judge/), [Human Evaluation](/catatan/human-evaluation/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Ensiklopedia:** [Rubric (academic) (Wikipedia)](https://en.wikipedia.org/wiki/Rubric_%28academic%29) — Ensiklopedia tentang rubrik sebagai panduan skor berisi kriteria, tingkat mutu, dan strategi penilaian.
 - **Makalah:** [ShellBench](https://arxiv.org/html/2611.32946v1) — ShellBench: 100 tugas harian dari lebih dari 10 juta permintaan pengguna untuk membandingkan konfigurasi model dan harness agen.

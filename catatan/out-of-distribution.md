@@ -11,27 +11,27 @@ permalink: /catatan/out-of-distribution/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Asumsi:** Teknik ML umumnya menganggap data latih dan uji berdistribusi sama, tetapi asumsi ini sering dilanggar.
 - **Evaluasi:** [BELT](/catatan/belt/) dan [MedPACT](/catatan/medpact/) dilaporkan mengevaluasi generalisasi OOD.
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [MedPACT](/catatan/medpact/); baca juga [Machine Learning](/catatan/machine-learning/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Distributional Shift](/catatan/distributional-shift/)
 - **Terkait:** [Machine Learning](/catatan/machine-learning/), [Benchmark](/catatan/benchmark/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Ensiklopedia:** [Adversarial machine learning (Wikipedia)](https://en.wikipedia.org/wiki/Adversarial_machine_learning) — Ensiklopedia tentang serangan terhadap algoritma machine learning dan pertahanannya.
 - **Makalah:** [Same Beliefs, Different Policies](https://arxiv.org/abs/2610.30450v2) — Memperlakukan kapan berhenti bernalar sebagai masalah metareasoning dan memisahkan prediksi hasil dari kebijakan berhenti.

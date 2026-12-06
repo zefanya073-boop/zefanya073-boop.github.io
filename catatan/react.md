@@ -11,7 +11,7 @@ permalink: /catatan/react/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Sinergi Penalaran-Tindakan:** Jejak penalaran membantu menyusun rencana, melacak kemajuan, dan menangani pengecualian, sementara tindakan mengambil fakta eksternal yang nyata.
 - **Pengurangan Halusinasi:** Interaksi dengan lingkungan atau basis pengetahuan menekan [Hallucination](/catatan/hallucination/) dan perambatan kesalahan yang sering muncul pada [Chain-of-Thought](/catatan/chain-of-thought/) murni.
@@ -24,21 +24,21 @@ permalink: /catatan/react/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Pencarian & Pengambilan Keputusan:** Pada evaluasi asli, ReAct melampaui metode penalaran saja pada tanya jawab multi-langkah (HotpotQA) dan tugas interaktif (ALFWorld, WebShop).
 - **Di Wiki Ini:** Menjadi pola inti [AI Agent](/catatan/ai-agent/) dan [Tool Calling](/catatan/tool-calling/); lihat juga [Chain-of-Thought](/catatan/chain-of-thought/) dan [Self-Correction](/catatan/self-correction/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [AI Agent](/catatan/ai-agent/)
 - **Terkait:** [Tool Calling](/catatan/tool-calling/), [Chain-of-Thought](/catatan/chain-of-thought/), [Agent Harness](/catatan/agent-harness/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Makalah Utama:** [ReAct: Synergizing Reasoning and Acting in Language Models](https://arxiv.org/abs/2210.03629) — Memperkenalkan ReAct yang menyelingi jejak penalaran dan tindakan agar LLM dapat merencanakan sekaligus mengambil informasi dari lingkungan.
 - **Halaman Proyek:** [ReAct Project Page](https://react-lm.github.io/) — Halaman proyek ReAct berisi ringkasan metode, contoh, dan tautan kode.

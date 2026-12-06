@@ -11,7 +11,7 @@ permalink: /catatan/self-correction/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Batas Koreksi Intrinsik:** Tanpa umpan balik eksternal (seperti tes, kompiler, atau alat), LLM kesulitan memperbaiki penalaran secara intrinsik dan kinerjanya justru bisa menurun.
 - **Refinemen Iteratif:** Pendekatan seperti Self-Refine menggilir generasi, umpan balik mandiri, dan penyempurnaan berulang pada tugas terstruktur maupun penulisan.
@@ -24,21 +24,21 @@ permalink: /catatan/self-correction/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Coding & Penalaran:** Paling efektif saat dipasangkan dengan hasil uji unit, linter, atau pesan galat dari [Agent Harness](/catatan/agent-harness/) pada [Coding Agent](/catatan/coding-agent/) dan [Reasoning Model](/catatan/reasoning-model/).
 - **Di Wiki Ini:** Dirujuk oleh [Eliciting and Mitigating Specification Satisficing in Coding Agents](/catatan/eliciting-and-mitigating-specification-satisficing-in-coding-agents/), [Self-Evolving Memory](/catatan/self-evolving-memory/), dan [SatisFix](/catatan/satisfix/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Large Language Model](/catatan/large-language-model/)
 - **Terkait:** [Reasoning Model](/catatan/reasoning-model/), [SatisFix](/catatan/satisfix/), [Specification Satisficing](/catatan/specification-satisficing/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Makalah:** [Large Language Models Cannot Self-Correct Reasoning Yet](https://arxiv.org/abs/2310.01798v2) — Menunjukkan LLM belum mampu mengoreksi penalaran sendiri tanpa umpan balik eksternal, bahkan dapat memperburuk jawaban.
 - **Makalah:** [Self-Refine: Iterative Refinement with Self-Feedback](https://arxiv.org/abs/2303.17651) — Self-Refine memperbaiki keluaran LLM secara iteratif dengan umpan balik dari model yang sama.

@@ -11,7 +11,7 @@ permalink: /catatan/anova/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Prinsip:** Membandingkan variasi antarkelompok dengan variasi di dalam kelompok.
 - **Interpretasi:** Variasi antarkelompok yang jauh lebih besar menandakan rata-rata kemungkinan berbeda.
@@ -20,21 +20,21 @@ permalink: /catatan/anova/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [ShellBench](/catatan/shellbench/); baca juga [Benchmark](/catatan/benchmark/).
 - **Praktik:** Fungsi `f_oneway` di SciPy menjalankan ANOVA satu arah untuk dua kelompok atau lebih.
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Machine Learning](/catatan/machine-learning/)
 - **Terkait:** [ShellBench](/catatan/shellbench/), [Benchmark](/catatan/benchmark/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Ensiklopedia:** [Analysis of variance (Wikipedia)](https://en.wikipedia.org/wiki/Analysis_of_variance) — Ensiklopedia tentang keluarga metode statistik yang membandingkan rata-rata kelompok dengan membandingkan variasi antar dan dalam kelompok.
 - **Buku Panduan:** [NIST/SEMATECH e-Handbook](https://www.itl.nist.gov/div898/handbook/ppc/section2/ppc231.htm) — Bagian buku panduan NIST yang menjelaskan model ANOVA satu arah dengan satu faktor dan beberapa level.

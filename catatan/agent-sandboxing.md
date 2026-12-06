@@ -11,7 +11,7 @@ permalink: /catatan/agent-sandboxing/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Model Ancaman:** Model diperlakukan tak tepercaya karena [Prompt Injection](/catatan/prompt-injection/) dapat membajak agen sepenuhnya; desain aman memutus gabungan masukan tak tepercaya, akses sensitif, dan egress eksternal.
 - **Dua Batas Wajib:** Tanpa isolasi jaringan agen dapat mengeksfiltrasi kunci SSH, dan tanpa isolasi filesystem agen dapat lolos dari sandbox lalu meraih akses jaringan.
@@ -32,7 +32,7 @@ permalink: /catatan/agent-sandboxing/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Claude Code:** Bash tool terisolasi bubblewrap (Linux) dan Seatbelt (macOS) dengan tulis terbatas pada direktori kerja dan jaringan lewat proxy allowlist; pemakaian internal memangkas permintaan izin 84%.
 - **Kubernetes:** Proyek Agent Sandbox (kubernetes-sigs) mengaktifkan gVisor lewat `runtimeClassName`, dengan Kata Containers sebagai opsi isolasi tingkat perangkat keras.
@@ -41,14 +41,14 @@ permalink: /catatan/agent-sandboxing/
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [AI Security](/catatan/ai-security/), [AI Agent](/catatan/ai-agent/)
 - **Terkait:** [Agent Harness](/catatan/agent-harness/), [Boundary Contracts](/catatan/boundary-contracts/), [Prompt Injection](/catatan/prompt-injection/), [Human Oversight](/catatan/human-oversight/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **[1]:** [Beyond permission prompts: making Claude Code more secure and autonomous](https://www.anthropic.com/engineering/claude-code-sandboxing) — Tulisan teknik Anthropic tentang sandbox Claude Code berbasis bubblewrap/Seatbelt dengan batas filesystem dan proxy jaringan yang memangkas permintaan izin 84%.
 - **[2]:** [Configure the sandboxed Bash tool](https://code.claude.com/docs/en/sandboxing) — Dokumentasi resmi aturan filesystem, allowlist domain via proxy, perlindungan kredensial, serta batasan sandbox Bash Claude Code.

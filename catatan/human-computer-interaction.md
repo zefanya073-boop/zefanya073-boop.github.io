@@ -11,7 +11,7 @@ permalink: /catatan/human-computer-interaction/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Riset:** Mengamati interaksi dan merancang teknologi dengan cara interaksi baru.
 - **Fokus:** Antarmuka antara pengguna dan komputer.
@@ -20,20 +20,20 @@ permalink: /catatan/human-computer-interaction/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [AI Agents Push Humans Out of the Loop](/catatan/ai-agents-push-humans-out-of-the-loop/); baca juga [Human Oversight](/catatan/human-oversight/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Computer Science](/catatan/computer-science/)
 - **Terkait:** [Human Oversight](/catatan/human-oversight/), [Automation](/catatan/automation/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Ensiklopedia:** [Human–computer interaction (Wikipedia)](https://en.wikipedia.org/wiki/Human%E2%80%93computer_interaction) — Ensiklopedia tentang bidang yang meneliti desain dan penggunaan teknologi komputer pada antarmuka manusia-komputer.
 - **Konteks:** [What is Human-Computer Interaction? (IxDF)](https://ixdf.org/literature/topics/human-computer-interaction) — Panduan IxDF tentang HCI sebagai bidang multidisiplin dan perannya dalam desain UX.

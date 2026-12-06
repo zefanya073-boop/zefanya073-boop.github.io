@@ -11,7 +11,7 @@ permalink: /catatan/context-management/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **MEMENTO:** Melatih Qwen3-8B menulis catatan ringkas melalui [Context Compaction](/catatan/context-compaction/).
 - **CTXAgent:** Memberi model wewenang memutuskan kapan dan apa yang dipadatkan.
@@ -21,20 +21,20 @@ permalink: /catatan/context-management/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [Agentic Memory dan Context Management](/catatan/agentic-memory-dan-context-management/); baca juga [Context Engineering](/catatan/context-engineering/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [AI Agent](/catatan/ai-agent/)
 - **Terkait:** [Context Engineering](/catatan/context-engineering/), [Agentic Memory](/catatan/agentic-memory/), [Agentic Memory dan Context Management](/catatan/agentic-memory-dan-context-management/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Makalah:** [MEMENTO](https://arxiv.org/abs/2611.00244v1) — MEMENTO melatih model menulis catatan pemadatan yang efektif untuk agen pemroses konteks panjang.
 - **Makalah:** [CTXAgent](https://arxiv.org/abs/2610.34425v1) — Menguji model yang mengelola konteksnya sendiri dengan dua alat untuk memutuskan kapan dan apa yang dipadatkan.

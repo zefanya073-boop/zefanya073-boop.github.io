@@ -11,27 +11,27 @@ permalink: /catatan/reasoning-model/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Chain-of-Thought:** [Chain-of-Thought](/catatan/chain-of-thought/) adalah rangkaian langkah penalaran antara yang meningkatkan kinerja pada penalaran kompleks.
 - **DeepSeek-R1:** Kemampuan bernalar dapat didorong lewat [Reinforcement Learning](/catatan/reinforcement-learning/) murni tanpa jejak penalaran berlabel manusia.
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Efisiensi:** [BELT](/catatan/belt/) memangkas token 41–51% pada dua [LLM](/catatan/large-language-model/) tanpa kehilangan akurasi di lima benchmark matematika OOD.
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Large Language Model](/catatan/large-language-model/)
 - **Terkait:** [Reinforcement Learning](/catatan/reinforcement-learning/), [Chain-of-Thought](/catatan/chain-of-thought/), [Benchmark](/catatan/benchmark/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Ensiklopedia:** [Reasoning model (Wikipedia)](https://en.wikipedia.org/wiki/Reasoning_model) — Ensiklopedia tentang model penalaran besar yang dilatih menyelesaikan tugas bertahap dan unggul di logika, matematika, dan pemrograman.
 - **Makalah:** [Chain-of-Thought Prompting Elicits Reasoning in Large Language Models](https://arxiv.org/abs/2201.11903) — Menunjukkan rangkaian langkah penalaran antara dalam prompt meningkatkan penalaran kompleks pada LLM besar.

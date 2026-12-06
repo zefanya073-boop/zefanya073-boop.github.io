@@ -11,7 +11,7 @@ permalink: /catatan/benchmark/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Evaluasi Multitugas & Holistik:** [MMLU](/catatan/mmlu/) menguji akurasi pengetahuan lintas 57 bidang, BIG-bench memetakan kemampuan baru seiring skala model, dan [HELM](/catatan/helm/) mengukur 7 metrik pada 16 skenario inti (termasuk akurasi, bias, dan efisiensi) demi transparansi.
 - **Penalaran & Pemrograman:** *HumanEval* mengukur kebenaran fungsional sintesis program Python dari *docstring*, sedangkan *GSM8K* menyediakan 8,5 ribu soal cerita matematika sekolah dasar untuk menguji penalaran matematis multi-langkah.
@@ -32,7 +32,7 @@ permalink: /catatan/benchmark/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Diagnostik Penalaran & Kode:** *HumanEval* digunakan sejak evaluasi Codex (28,8% vs 0% GPT-3) dan *GSM8K* menjadi standar pembanding teknik seperti [Chain-of-Thought](/catatan/chain-of-thought/).
 - **Evaluasi Agen:** [ShellBench](/catatan/shellbench/) membandingkan konfigurasi model dan harness pada tugas sehari-hari, sedangkan [SWE-bench Pro](/catatan/swe-bench-pro/) menilai ketangguhan agen pada repositori perusahaan.
@@ -40,14 +40,14 @@ permalink: /catatan/benchmark/
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Artificial Intelligence](/catatan/artificial-intelligence/)
 - **Terkait:** [LLM Judge](/catatan/llm-judge/), [ShellBench](/catatan/shellbench/), [Large Language Model](/catatan/large-language-model/), [Goodhart Law](/catatan/goodhart-law/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **[1]:** [Language model benchmark (Wikipedia)](https://en.wikipedia.org/wiki/Language_model_benchmark) — Ensiklopedia tentang uji standar untuk membandingkan kemampuan model bahasa dalam pemahaman, pembangkitan, dan penalaran.
 - **[2]:** [Measuring Massive Multitask Language Understanding](https://arxiv.org/abs/2009.03300) — MMLU: uji akurasi multitugas pada 57 bidang, dari matematika dasar hingga hukum.

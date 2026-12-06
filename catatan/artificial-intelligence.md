@@ -11,28 +11,28 @@ permalink: /catatan/artificial-intelligence/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Lintas Bidang:** Mencakup rekayasa, matematika, dan [Computer Science](/catatan/computer-science/).
 - **Tujuan:** Mengembangkan mesin yang mengamati lingkungan dan bertindak untuk memaksimalkan peluang mencapai [tujuan](/catatan/goal-directed-behavior/).
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Bentuk Populer:** [Large Language Model](/catatan/large-language-model/) menjadi dasar banyak [Chatbot](/catatan/chatbot/) modern.
 - **Tata Kelola:** NIST menerbitkan AI Risk Management Framework.
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Computer Science](/catatan/computer-science/)
 - **Terkait:** [Machine Learning](/catatan/machine-learning/), [AI Safety](/catatan/ai-safety/), [Large Language Model](/catatan/large-language-model/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Ensiklopedia:** [Artificial intelligence (Wikipedia)](https://en.wikipedia.org/wiki/Artificial_intelligence) — Ensiklopedia tentang AI sebagai kemampuan sistem komputasi melakukan tugas khas kecerdasan manusia dan bidang risetnya.
 - **Ensiklopedia:** [Artificial Intelligence (Stanford Encyclopedia of Philosophy)](https://plato.stanford.edu/entries/artificial-intelligence/) — Entri ensiklopedia filsafat tentang sejarah, pendekatan, dan pertanyaan filosofis kecerdasan buatan.

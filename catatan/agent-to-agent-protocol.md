@@ -11,7 +11,7 @@ permalink: /catatan/agent-to-agent-protocol/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Asal:** Diperkenalkan Google, lalu diserahkan ke Linux Foundation pada Juni 2025 sebagai proyek netral vendor berlisensi Apache 2.0. [3][4]
 - **Versi Stabil:** Spesifikasi v1.0.0 adalah versi stabil pertama yang siap produksi, setelah v0.1.0, v0.2.6, dan v0.3.0. [1][6]
@@ -28,7 +28,7 @@ permalink: /catatan/agent-to-agent-protocol/
 
 ---
 
-## Model Data dan Operasi
+## Model Data dan Operasi {#model-data-dan-operasi}
 
 - **Objek Inti:** Task, Message (peran user/agent), Part (satu struktur terpadu untuk teks, file, atau data, menggantikan TextPart/FilePart/DataPart terpisah), dan Artifact sebagai keluaran task. [1]
 - **Status Task:** `TASK_STATE_*` mencakup `WORKING`, status akhir `COMPLETED`, `FAILED`, `CANCELED`, `REJECTED`, serta status jeda `INPUT_REQUIRED` dan `AUTH_REQUIRED`. [1]
@@ -38,7 +38,7 @@ permalink: /catatan/agent-to-agent-protocol/
 
 ---
 
-## Perubahan v1.0
+## Perubahan v1.0 {#perubahan-v1-0}
 
 - **Penamaan:** Metode seperti `message/send` dan `tasks/get` diganti `SendMessage` dan `GetTask`; enum memakai `SCREAMING_SNAKE_CASE`. [6]
 - **Antarmuka:** `protocolVersion` pindah ke tiap AgentInterface dan digabung dalam `supportedInterfaces[]`, sehingga satu agen dapat melayani v0.3 dan v1.0 sekaligus. [6]
@@ -47,7 +47,7 @@ permalink: /catatan/agent-to-agent-protocol/
 
 ---
 
-## Keamanan
+## Keamanan {#keamanan}
 
 - **Skema Autentikasi:** API key, HTTP auth, OAuth 2.0, OpenID Connect, dan mutual TLS; server hanya boleh menampilkan task yang terlihat bagi pemanggil. [1][6]
 - **Spoofing Kartu:** Pemodelan ancaman MAESTRO menyorot Agent Card palsu di domain jahat yang dapat membajak task dan mencuri data. [8]
@@ -60,21 +60,21 @@ permalink: /catatan/agent-to-agent-protocol/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **SDK:** Tersedia SDK resmi untuk Python, Go, JavaScript, Java, .NET, dan Rust. [2]
 - **Microsoft:** Agent Framework untuk .NET mendukung A2A v1 untuk komunikasi agen lintas platform. [5]
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [AI Agent](/catatan/ai-agent/), [Multi-Agent System](/catatan/multi-agent-system/)
 - **Terkait:** [Model Context Protocol](/catatan/model-context-protocol/), [Tool Calling](/catatan/tool-calling/), [Agent Sandboxing](/catatan/agent-sandboxing/), [Prompt Injection](/catatan/prompt-injection/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **[1]:** [A2A Protocol Specification](https://a2a-protocol.org/latest/specification/) — Spesifikasi resmi v1.0.0: model data, operasi, binding JSON-RPC/gRPC/HTTP, keamanan, dan Agent Card.
 - **[2]:** [a2aproject/A2A](https://github.com/a2aproject/A2A) — Repositori resmi berisi spesifikasi, dokumentasi, dan tautan SDK multi-bahasa di bawah lisensi Apache 2.0.

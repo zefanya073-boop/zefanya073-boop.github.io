@@ -11,7 +11,7 @@ permalink: /catatan/peer-review/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Fungsi:** Membantu penerbit atau komite memutuskan penerimaan karya.
 - **Preprint:** Naskah di [arXiv](/catatan/arxiv/) dimoderasi, tetapi tidak ditelaah sejawat.
@@ -20,20 +20,20 @@ permalink: /catatan/peer-review/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [arXiv](/catatan/arxiv/) dan [Open Access](/catatan/open-access/); baca juga [Preprint](/catatan/preprint/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Open Access](/catatan/open-access/)
 - **Terkait:** [Preprint](/catatan/preprint/), [arXiv](/catatan/arxiv/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Ensiklopedia:** [Scholarly peer review (Wikipedia)](https://en.wikipedia.org/wiki/Scholarly_peer_review) — Ensiklopedia tentang penelaahan metode dan temuan riset oleh pakar sebidang sebelum publikasi.
 - **Ensiklopedia:** [ArXiv (Wikipedia)](https://en.wikipedia.org/wiki/ArXiv) — Ensiklopedia tentang arXiv, repositori preprint akses terbuka yang dimoderasi tetapi tidak ditelaah sejawat.

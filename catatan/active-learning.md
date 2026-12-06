@@ -11,7 +11,7 @@ permalink: /catatan/active-learning/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Pakar:** Pelabel manusia harus menguasai domain masalah.
 - **Istilah Lain:** Dalam statistika disebut juga optimal experimental design.
@@ -20,20 +20,20 @@ permalink: /catatan/active-learning/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [Phasonaut](/catatan/phasonaut/) dan [Autonomous Experiment](/catatan/autonomous-experiment/); baca juga [Supervised Learning](/catatan/supervised-learning/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Machine Learning](/catatan/machine-learning/)
 - **Terkait:** [Supervised Learning](/catatan/supervised-learning/), [Human In The Loop](/catatan/human-in-the-loop/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Ensiklopedia:** [Active learning (machine learning) (Wikipedia)](https://en.wikipedia.org/wiki/Active_learning_%28machine_learning%29) — Ikhtisar active learning sebagai metode pembelajaran interaktif yang meminta pakar melabeli sampel terpilih.
 - **Konteks:** [A Survey of Deep Active Learning](https://arxiv.org/abs/2009.00236v2) — Survei metode deep active learning untuk memaksimalkan kinerja model dengan jumlah sampel berlabel seminimal mungkin.

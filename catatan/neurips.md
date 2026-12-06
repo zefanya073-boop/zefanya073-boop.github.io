@@ -11,26 +11,26 @@ permalink: /catatan/neurips/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Posisi:** Bersama [ICLR](/catatan/iclr/) dan [ICML](/catatan/icml/), termasuk tiga konferensi utama berdampak tinggi di bidangnya.
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Makalah 2026:** [AI Agents Push Humans Out of the Loop](/catatan/ai-agents-push-humans-out-of-the-loop/) dan [Prompt Optimization Makes Reward Hacking Legible](/catatan/prompt-optimization-makes-reward-hacking-legible/) tercantum diterima di NeurIPS 2026 pada halaman arXiv masing-masing.
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Machine Learning](/catatan/machine-learning/)
 - **Terkait:** [ICLR](/catatan/iclr/), [ICML](/catatan/icml/), [arXiv](/catatan/arxiv/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Ensiklopedia:** [NeurIPS (Wikipedia)](https://en.wikipedia.org/wiki/Conference_on_Neural_Information_Processing_Systems) — Ensiklopedia tentang NeurIPS, konferensi ML dan neurosains komputasional tahunan setiap Desember.
 - **Situs:** [NeurIPS](https://neurips.cc/) — Situs resmi NeurIPS berisi informasi konferensi tahunan dan kebijakannya.

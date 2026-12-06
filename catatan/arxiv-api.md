@@ -11,7 +11,7 @@ permalink: /catatan/arxiv-api/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Kueri:** Mendukung pencarian menurut bidang seperti judul dan kategori, serta pengurutan menurut tanggal.
 - **Hasil:** Dikembalikan dalam format Atom 1.0 (berbasis XML) berisi metadata kueri dan entri hasil.
@@ -20,20 +20,20 @@ permalink: /catatan/arxiv-api/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [arXiv](/catatan/arxiv/); baca juga [Preprint](/catatan/preprint/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [arXiv](/catatan/arxiv/)
 - **Terkait:** [Preprint](/catatan/preprint/), [Open Access](/catatan/open-access/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Situs Resmi:** [arXiv API Access](https://info.arxiv.org/help/api/index.html) — Halaman akses API arXiv untuk mengambil metadata e-print secara terprogram.
 - **Dokumentasi:** [arXiv API User's Manual](https://info.arxiv.org/help/api/user-manual.html) — Manual pengguna API arXiv tentang format kueri, parameter, dan respons Atom.

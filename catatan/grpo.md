@@ -11,7 +11,7 @@ permalink: /catatan/grpo/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Hasil:** DeepSeekMath 7B mencapai 51,7% pada MATH.
 - **Biaya:** Metode semacam ini kerap membutuhkan ribuan rollout, alasan yang diajukan [GEPA](/catatan/gepa/).
@@ -20,20 +20,20 @@ permalink: /catatan/grpo/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [MedPACT](/catatan/medpact/) dan [Reinforcement Learning](/catatan/reinforcement-learning/); baca juga [Proximal Policy Optimization](/catatan/proximal-policy-optimization/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Reinforcement Learning](/catatan/reinforcement-learning/)
 - **Terkait:** [Proximal Policy Optimization](/catatan/proximal-policy-optimization/), [Reasoning Model](/catatan/reasoning-model/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Makalah:** [DeepSeekMath](https://arxiv.org/abs/2402.03300v3) — Makalah yang memperkenalkan DeepSeekMath 7B dan algoritma GRPO untuk meningkatkan penalaran matematis model bahasa.
 - **Makalah:** [GEPA](https://arxiv.org/abs/2507.19457v2) — Optimizer prompt berbasis refleksi bahasa alami yang dibandingkan kinerjanya terhadap reinforcement learning seperti GRPO.

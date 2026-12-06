@@ -11,7 +11,7 @@ permalink: /catatan/computer-use/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Awal:** Anthropic merilis beta publik pada 22 Oktober 2024; OpenAI menyusul dengan Computer-Using Agent (CUA) pada 23 Januari 2025. [1][2]
 - **Cara Kerja:** Pada Claude, aplikasi menjalankan setiap panggilan dari 17 alat anggota, seperti screenshot dan klik, melalui [Tool Calling](/catatan/tool-calling/). [3]
@@ -25,21 +25,21 @@ permalink: /catatan/computer-use/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Kegagalan Senyap:** CommitJIT memindahkan verifikasi ke batas perubahan state dan kebijakan serta menurunkan galat senyap di HealthAdminBench dari 61,5% ke 1,9% (N=52), relevan bagi [Human Oversight](/catatan/human-oversight/). [7]
 - **Tugas Panjang:** Harness openJiuwen memakai pengelolaan state dan konteks, pemeriksaan sebelum aksi, serta verifikasi sesudah aksi; lihat [Context Management](/catatan/context-management/). [8]
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [AI Agent](/catatan/ai-agent/)
 - **Terkait:** [Model Context Protocol](/catatan/model-context-protocol/), [Vision-Language Model](/catatan/vision-language-model/), [Keamanan Computer Use dan AI Agent](/catatan/keamanan-computer-use-dan-ai-agent/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **[1]:** [Introducing computer use (Anthropic)](https://www.anthropic.com/news/3-5-models-and-computer-use) — Pengumuman rilis Claude 3.5 Sonnet yang diperbarui dan kapabilitas eksperimental computer use dari Anthropic.
 - **[2]:** [Computer-Using Agent (OpenAI)](https://openai.com/index/computer-using-agent/) — Pengumuman OpenAI mengenai agen Computer-Using Agent (CUA) yang mengoperasikan antarmuka grafis layaknya pengguna manusia.

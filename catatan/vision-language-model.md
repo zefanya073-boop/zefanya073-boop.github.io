@@ -11,7 +11,7 @@ permalink: /catatan/vision-language-model/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Multimodal:** Merupakan contoh pembelajaran multimodal.
 - **Temuan:** Finetuning sempit dapat mengurangi perhatian pada gambar menurut [ActDiff](/catatan/actdiff/).
@@ -20,20 +20,20 @@ permalink: /catatan/vision-language-model/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [MedPACT](/catatan/medpact/); baca juga [Medical Visual Question Answering](/catatan/medical-visual-question-answering/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Large Language Model](/catatan/large-language-model/)
 - **Terkait:** [Medical Visual Question Answering](/catatan/medical-visual-question-answering/), [ActDiff](/catatan/actdiff/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Ensiklopedia:** [Vision-language model (Wikipedia)](https://en.wikipedia.org/wiki/Vision-language_model) — Ensiklopedia tentang VLM yang menafsirkan dan menghasilkan informasi dari gambar dan teks sekaligus.
 - **Makalah:** [The Illusion of Expertise](https://arxiv.org/abs/2611.39855v1) — Menunjukkan fine-tuning domain sempit membuat VLM terdengar ahli tetapi kurang memperhatikan gambar.

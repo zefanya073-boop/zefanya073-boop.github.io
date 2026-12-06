@@ -11,7 +11,7 @@ permalink: /catatan/phase-diagram/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Kondisi:** Contohnya tekanan dan suhu untuk fase padat, cair, atau gas.
 - **Otomasi:** [Phasonaut](/catatan/phasonaut/) menyusunnya dengan agen LLM dan [Active Learning](/catatan/active-learning/).
@@ -19,20 +19,20 @@ permalink: /catatan/phase-diagram/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [Phasonaut](/catatan/phasonaut/); baca juga [Spin System](/catatan/spin-system/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [AI For Science](/catatan/ai-for-science/)
 - **Terkait:** [Spin System](/catatan/spin-system/), [Phasonaut](/catatan/phasonaut/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Ensiklopedia:** [Phase diagram (Wikipedia)](https://en.wikipedia.org/wiki/Phase_diagram) — Ensiklopedia tentang diagram fase yang menunjukkan kondisi fase termodinamika berbeda terjadi dan berdampingan.
 - **Makalah:** [Fully Automated Discovery of Phase Diagrams](https://arxiv.org/abs/2611.26749) — Phasonaut, kerangka dua agen LLM yang menemukan dan memetakan diagram fase secara otomatis.

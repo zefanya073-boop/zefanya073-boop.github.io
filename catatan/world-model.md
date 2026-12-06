@@ -11,7 +11,7 @@ permalink: /catatan/world-model/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Manfaat:** Membantu agen merencanakan tanpa terus mencoba di dunia nyata.
 - **Pelatihan:** Agen dapat dilatih dalam lingkungan buatan world model, lalu dipindahkan ke lingkungan asli.
@@ -20,20 +20,20 @@ permalink: /catatan/world-model/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [Riset AI Terbaru arXiv Oktober-November 2026](/catatan/riset-ai-terbaru-arxiv-oktober-november-2026/); baca juga [SafeWebWorld](/catatan/safewebworld/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Artificial Intelligence](/catatan/artificial-intelligence/)
 - **Terkait:** [SafeWebWorld](/catatan/safewebworld/), [Reinforcement Learning](/catatan/reinforcement-learning/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Ensiklopedia:** [World model (artificial intelligence) (Wikipedia)](https://en.wikipedia.org/wiki/World_model_%28artificial_intelligence%29) — Ensiklopedia tentang world model, sistem ML yang merepresentasikan lingkungan dan memprediksi perubahannya akibat aksi.
 - **Makalah:** [World Models](https://arxiv.org/abs/1803.10122v4) — World Models melatih model generatif lingkungan RL secara tak terawasi lalu memakai fiturnya untuk kebijakan ringkas.

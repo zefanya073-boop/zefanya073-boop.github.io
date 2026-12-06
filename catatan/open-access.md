@@ -11,7 +11,7 @@ permalink: /catatan/open-access/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Libre:** Hambatan penyalinan dan pemakaian ulang dikurangi melalui lisensi terbuka.
 - **Contoh Repositori:** [arXiv](/catatan/arxiv/) menyediakan [Preprint](/catatan/preprint/) dan postprint.
@@ -19,20 +19,20 @@ permalink: /catatan/open-access/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [arXiv](/catatan/arxiv/) dan [Peer Review](/catatan/peer-review/); baca juga [Preprint](/catatan/preprint/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Beranda](/catatan/)
 - **Terkait:** [arXiv](/catatan/arxiv/), [Preprint](/catatan/preprint/), [Peer Review](/catatan/peer-review/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Ensiklopedia:** [Open access (Wikipedia)](https://en.wikipedia.org/wiki/Open_access) — Artikel tentang prinsip dan praktik penyediaan publikasi ilmiah secara gratis serta bebas hambatan penggunaan ulang melalui lisensi terbuka.
 - **Situs Resmi:** [About arXiv](https://info.arxiv.org/about/index.html) — Halaman informasi mengenai tata kelola, kebijakan operasional, dan layanan repositori akses terbuka arXiv.

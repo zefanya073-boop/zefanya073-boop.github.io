@@ -11,7 +11,7 @@ permalink: /catatan/riset-ai-arxiv-1-28-oktober-2026/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Favoritisme Agen:** [In-Group Favoritism](/catatan/in-group-favoritism/) pada agen LLM terutama mengikuti perilaku kelompok yang diamati, bukan label kelompok; rekam jejak individu dapat mengalahkannya. [1]
 - **Keamanan LoopLM:** Pada [Looped Language Model](/catatan/looped-language-model/), keberhasilan [Jailbreak](/catatan/jailbreak/) dapat naik di kedalaman inferensi lebih besar; [SafeBridge](/catatan/safebridge/) menguranginya secara substansial. [2]
@@ -23,20 +23,20 @@ permalink: /catatan/riset-ai-arxiv-1-28-oktober-2026/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **[Audio-Visual Question Answering](/catatan/audio-visual-question-answering/):** Agen dua alat setara atau lebih akurat daripada agen beralat khusus, dengan biaya [inferensi](/catatan/inference/) turun sekitar 70%. [8]
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Artificial Intelligence](/catatan/artificial-intelligence/)
 - **Terkait:** [Riset AI Terbaru arXiv Oktober-November 2026](/catatan/riset-ai-terbaru-arxiv-oktober-november-2026/), [Large Language Model](/catatan/large-language-model/), [AI Safety](/catatan/ai-safety/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **[1]:** [Why LLM Agents Favor Their Group: Stakes, Observed Norms, and Reputation](https://arxiv.org/abs/2610.11008v1) — Eksperimen sosial pada agen LLM yang menunjukkan favoritisme kelompok dipicu oleh perilaku teramati rekan kelompok, bukan label semata.
 - **[2]:** [Safe at One Loop, Risky at Another: Aligning Safety Across Recurrent Depths in Looped Language Models](https://arxiv.org/abs/2610.10625v2) — Pengujian konsistensi keamanan di berbagai kedalaman komputasi berulang pada Looped Language Models.

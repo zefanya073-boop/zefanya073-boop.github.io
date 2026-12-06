@@ -11,7 +11,7 @@ permalink: /catatan/audio-visual-question-answering/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Tantangan:** Bukti tersebar jarang sehingga perlu penentuan waktu yang tepat.
 - **Hasil:** Agen dua alat setara atau lebih akurat daripada agen beralat khusus dengan biaya inferensi turun sekitar 70%.
@@ -20,20 +20,20 @@ permalink: /catatan/audio-visual-question-answering/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [Riset AI arXiv 1-28 Oktober 2026](/catatan/riset-ai-arxiv-1-28-oktober-2026/); baca juga [Tool Calling](/catatan/tool-calling/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Artificial Intelligence](/catatan/artificial-intelligence/)
 - **Terkait:** [Tool Calling](/catatan/tool-calling/), [Vision-Language Model](/catatan/vision-language-model/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Makalah:** [Efficient Agentic Audio-Visual Question Answering through Toolset Pruning and Modality Consolidation](https://arxiv.org/abs/2610.38960v2) — Meneliti efisiensi agen omni-modal untuk AVQA melalui pemangkasan perangkat alat dan konsolidasi modalitas.
 - **Konteks:** [Learning to Answer Questions in Dynamic Audio-Visual Scenarios](https://arxiv.org/abs/2203.14072v2) — Memperkenalkan tugas dan benchmark MUSIC-AVQA untuk menjawab pertanyaan tentang objek, suara, dan relasinya dalam video.

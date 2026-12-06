@@ -11,7 +11,7 @@ permalink: /catatan/gpt-6-1-sol/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Juri:** Dipakai sebagai [LLM Judge](/catatan/llm-judge/) untuk 90 tugas.
 - **Penyaringan:** Dipakai pula menyaring klaster kueri pengguna saat penyusunan tugas.
@@ -20,20 +20,20 @@ permalink: /catatan/gpt-6-1-sol/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [ShellBench](/catatan/shellbench/); baca juga [GPT-6 Astra](/catatan/gpt-6-astra/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Large Language Model](/catatan/large-language-model/)
 - **Terkait:** [GPT-6 Astra](/catatan/gpt-6-astra/), [LLM Judge](/catatan/llm-judge/), [ShellBench](/catatan/shellbench/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Makalah:** [ShellBench](https://arxiv.org/html/2611.32946v1) — ShellBench: 100 tugas harian dari lebih dari 10 juta permintaan pengguna untuk membandingkan konfigurasi model dan harness agen.
 - **Situs Resmi:** [GPT-6.1 Sol Model (OpenAI API)](https://developers.openai.com/api/docs/models/gpt-6.1-sol) — Halaman dokumentasi model GPT-6.1 Sol di API OpenAI.

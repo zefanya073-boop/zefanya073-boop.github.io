@@ -11,7 +11,7 @@ permalink: /catatan/latent-memory/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **TIMA:** Memperbarui representasi memori laten secara bertahap dari trajektori agen selama interaksi berlangsung.
 - **Titans:** Modul memori saraf jangka panjang yang belajar menghafal dan mengingat konteks historis saat waktu [Inference](/catatan/inference/).
@@ -24,21 +24,21 @@ permalink: /catatan/latent-memory/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Agen Jangka Panjang:** Memungkinkan [AI Agent](/catatan/ai-agent/) mempertahankan pola pengalaman lintas tugas tanpa terus-menerus menjalankan [Context Compaction](/catatan/context-compaction/).
 - **Di Wiki Ini:** Dirujuk oleh [Agentic Memory dan Context Management](/catatan/agentic-memory-dan-context-management/); bandingkan dengan [Self-Evolving Memory](/catatan/self-evolving-memory/) dan [GraphRAG](/catatan/graphrag/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Agentic Memory](/catatan/agentic-memory/)
 - **Terkait:** [Context Management](/catatan/context-management/), [Self-Evolving Memory](/catatan/self-evolving-memory/), [Context Compaction](/catatan/context-compaction/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Makalah:** [TIMA](https://arxiv.org/abs/2611.35707v1) — TIMA menginternalisasi pengalaman agen ke memori laten yang diperbarui saat uji.
 - **Makalah:** [Titans: Learning to Memorize at Test Time](https://arxiv.org/abs/2501.00663v1) — Titans menambahkan modul memori jangka panjang neural yang belajar menghafal saat uji di samping attention.

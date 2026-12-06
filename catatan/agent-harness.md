@@ -11,7 +11,7 @@ permalink: /catatan/agent-harness/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Tujuh Subsistem Kanonis:** Studi kode sumber sebelas [Coding Agent](/catatan/coding-agent/) produksi memetakan tujuh subsistem harness (loop eksekusi, [Tool Calling](/catatan/tool-calling/), [Context Management](/catatan/context-management/), kontrol keamanan, orkestrasi, state/memori, dan titik ekstensi), menghasilkan 13 observasi lintas sistem dan katalog 29 pola desain. [1]
 - **Lapisan Vendor vs Pengguna:** Harness vendor menyediakan system prompt, skema alat, dan memori bawaan, sedangkan harness pengguna menambahkan aturan proyek (`AGENTS.md`), linter, tes, dan CI. [1][5]
@@ -27,7 +27,7 @@ permalink: /catatan/agent-harness/
 
 ---
 
-## Pengaruh Kinerja dan Optimasi
+## Pengaruh Kinerja dan Optimasi {#pengaruh-kinerja-dan-optimasi}
 
 - **Model vs Harness (ShellBench):** Pada 100 tugas sehari-hari (53.100 rollout pada 12 model × 5 harness), pilihan model mendominasi variasi kinerja, sementara pilihan harness hanya menjelaskan 0,36% variasi antarkonfigurasi. [4]
 - **Harness Tax pada Agen GUI:** Memindahkan model tetap dari harness khusus ke harness lain dapat menurunkan kinerja secara tajam; kerangka evaluasi Harness² menguji 126 konfigurasi dan merangkum sensitivitasnya lewat *Harness Index*. [7]
@@ -36,7 +36,7 @@ permalink: /catatan/agent-harness/
 
 ---
 
-## Pola Arsitektur Jangka Panjang
+## Pola Arsitektur Jangka Panjang {#pola-arsitektur-jangka-panjang}
 
 - **Agen Penyiap & Inkremental:** Panduan Anthropic memisahkan agen penyiap lingkungan dari agen pengkodean inkremental agar kemajuan kerja bertahan stabil lintas banyak jendela konteks. [6]
 - **Harness Berbasis Git (`git-harness`):** Menyimpan setiap giliran, snapshot workspace, keluaran alat, dan cabang subagen sebagai objek Git tak berubah di namespace terisolasi; mendukung rewind atomik kode-dan-percakapan serta mempertahankan *KV-cache* prefix, menyamai Pi pada 89 tugas Terminal-Bench v2.1. [9]
@@ -48,21 +48,21 @@ permalink: /catatan/agent-harness/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Sebelas Sistem Produksi:** Studi kode sumber 2026 membedah Claude Code, Codex CLI, Gemini CLI, Mistral Vibe, OpenHands, Aider, Mini-SWE-Agent, Hermes, Pi, [OpenCode](/catatan/opencode/), dan OpenClaw, dengan Omnigent sebagai pembanding meta-harness pertama. [1]
 - **Di Wiki Ini:** Dirujuk oleh [AI Agent](/catatan/ai-agent/), [ShellBench](/catatan/shellbench/), [Computer Use](/catatan/computer-use/), dan [Standar dan Praktik AI Agent 2026](/catatan/standar-dan-praktik-ai-agent-2026/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [AI Agent](/catatan/ai-agent/)
 - **Terkait:** [Tool Calling](/catatan/tool-calling/), [Context Management](/catatan/context-management/), [Agent Sandboxing](/catatan/agent-sandboxing/), [Agent-to-Agent Protocol](/catatan/agent-to-agent-protocol/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **[1]:** [Harness Engineering: Anatomy, Architecture, and Evolution of Coding Agents](https://arxiv.org/abs/2609.00006) — Studi kode sumber sebelas coding agent produksi yang memetakan tujuh subsistem harness, 13 observasi lintas sistem, dan 29 pola desain.
 - **[2]:** [What Makes a Harness a Harness](https://arxiv.org/abs/2606.10106) — Analisis konseptual yang merumuskan syarat perlu dan cukup untuk membakukan definisi agent harness di luar kerangka evaluasi dan SDK.

@@ -11,7 +11,7 @@ permalink: /catatan/computational-neuroscience/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Cakupan:** Meliputi perkembangan, struktur, fisiologi, dan kemampuan kognitif.
 - **Konferensi:** Merupakan salah satu bidang [NeurIPS](/catatan/neurips/).
@@ -20,20 +20,20 @@ permalink: /catatan/computational-neuroscience/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [NeurIPS](/catatan/neurips/); baca juga [Machine Learning](/catatan/machine-learning/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Computer Science](/catatan/computer-science/)
 - **Terkait:** [NeurIPS](/catatan/neurips/), [Machine Learning](/catatan/machine-learning/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Ensiklopedia:** [Computational neuroscience (Wikipedia)](https://en.wikipedia.org/wiki/Computational_neuroscience) — Ikhtisar ilmu saraf komputasional yang menggunakan matematika, ilmu komputer, dan abstraksi otak untuk memahami prinsip kerja sistem saraf.
 - **Konteks:** [NeurIPS (Wikipedia)](https://en.wikipedia.org/wiki/Conference_on_Neural_Information_Processing_Systems) — Artikel tentang konferensi tahunan machine learning dan ilmu saraf komputasional yang menjadi salah satu forum utama bidang ini.

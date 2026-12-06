@@ -11,7 +11,7 @@ permalink: /catatan/standar-dan-praktik-ai-agent-2026/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Arsitektur:** Anthropic membedakan workflow (jalur kode yang ditetapkan) dari agen (LLM mengarahkan proses dan alatnya sendiri), serta menyarankan solusi sesederhana mungkin. [1]
 - **SDK:** OpenAI Agents SDK memiliki primitif agen, agen sebagai alat atau handoff, dan guardrail, ditambah tracing bawaan. [2]
@@ -27,21 +27,21 @@ permalink: /catatan/standar-dan-praktik-ai-agent-2026/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Kegagalan Agen:** Tanpa [Agent Harness](/catatan/agent-harness/) yang tepat, agen cenderung mengerjakan terlalu banyak sekaligus atau menyatakan tugas selesai terlalu dini. [3]
 - **Standar Pemerintah:** NIST menjalankan prakarsa standar agen untuk interoperabilitas dan [keamanan](/catatan/ai-security/). [9]
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [AI Agent](/catatan/ai-agent/)
 - **Terkait:** [Agent Harness](/catatan/agent-harness/), [Agent-to-Agent Protocol](/catatan/agent-to-agent-protocol/), [Agentic Memory](/catatan/agentic-memory/), [Tool Calling](/catatan/tool-calling/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **[1]:** [Building effective agents (Anthropic)](https://www.anthropic.com/engineering/building-effective-agents) — Panduan rekayasa Anthropic tentang pola arsitektur workflow versus agen otonom yang sederhana dan andal.
 - **[2]:** [OpenAI Agents SDK](https://openai.github.io/openai-agents-python/) — Dokumentasi resmi OpenAI Agents SDK yang menyediakan primitif agen, handoff, guardrail, dan tracing bawaan.

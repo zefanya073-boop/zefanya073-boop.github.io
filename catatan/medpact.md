@@ -11,7 +11,7 @@ permalink: /catatan/medpact/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Masalah:** Reward jawaban akhir tidak menunjukkan observasi mana yang mendukung jawaban atau memandu pemeriksaan berikutnya.
 - **Metode:** Kredit langsung (dukungan jawaban) dan prospektif (panduan langkah berikutnya) digabung dalam [GRPO](/catatan/grpo/) dan diberikan pada token [tool-call](/catatan/tool-calling/).
@@ -19,21 +19,21 @@ permalink: /catatan/medpact/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Evaluasi:** Pada backbone 4B dan 8B di enam [benchmark](/catatan/benchmark/), akurasi membaik, generalisasi [Out-Of-Distribution](/catatan/out-of-distribution/) kuat, dan biaya inferensi jauh lebih rendah (angka tidak disebut di abstrak).
 - **Fondasi Algoritma:** Memanfaatkan pembaruan kebijakan [GRPO](/catatan/grpo/) dalam paradigma [Agentic Reinforcement Learning](/catatan/agentic-reinforcement-learning/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Reinforcement Learning](/catatan/reinforcement-learning/)
 - **Terkait:** [Credit Assignment](/catatan/credit-assignment/), [Vision-Language Model](/catatan/vision-language-model/), [AI Agent](/catatan/ai-agent/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Makalah:** [Agentic Reinforcement Learning with Immediate and Prospective Credit Assignment for Medical Visual Reasoning](https://arxiv.org/abs/2611.33777) — MedPACT melatih kebijakan observasi selektif untuk VQA medis dengan kredit langsung dan prospektif.
 - **Konteks:** [Medical Visual Question Answering: A Survey](https://arxiv.org/abs/2111.10056v3) — Survei VQA medis: dataset, metode, dan tantangan menjawab pertanyaan klinis atas citra medis.

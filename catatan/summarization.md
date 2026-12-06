@@ -11,7 +11,7 @@ permalink: /catatan/summarization/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Teks:** Lazim diterapkan dengan metode [Natural Language Processing](/catatan/natural-language-processing/).
 - **Agen:** [Context Compaction](/catatan/context-compaction/) memadatkan trajektori interaksi menjadi ringkasan singkat.
@@ -19,20 +19,20 @@ permalink: /catatan/summarization/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Baca juga [Context Compaction](/catatan/context-compaction/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Natural Language Processing](/catatan/natural-language-processing/)
 - **Terkait:** [Context Compaction](/catatan/context-compaction/), [Large Language Model](/catatan/large-language-model/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Ensiklopedia:** [Automatic summarization (Wikipedia)](https://en.wikipedia.org/wiki/Automatic_summarization) — Ensiklopedia tentang peringkasan otomatis yang memendekkan data menjadi subset berisi informasi terpenting.
 - **Makalah:** [MMPact](https://arxiv.org/abs/2611.36644v1) — MMPact memadatkan konteks agen multimodal tanpa membuang detail visual yang sulit dideskripsikan.

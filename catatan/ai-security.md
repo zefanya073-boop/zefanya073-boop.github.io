@@ -11,7 +11,7 @@ permalink: /catatan/ai-security/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Taksonomi Serangan (NIST AI 100-2):** Mengelompokkan serangan *adversarial machine learning* dalam hierarki konseptual berdasarkan jenis metode ML, tahap siklus hidup serangan, serta tujuan, sasaran, kemampuan, dan pengetahuan penyerang.
 - **Permukaan Serangan LLM (OWASP):** Aplikasi berbasis [Large Language Model](/catatan/large-language-model/) menghadapi risiko spesifik seperti [Prompt Injection](/catatan/prompt-injection/) langsung maupun tidak langsung, kebocoran data sensitif, keluaran tak aman, serta wewenang agen berlebih.
@@ -30,7 +30,7 @@ permalink: /catatan/ai-security/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Kerangka Ancaman Industri:** MITRE ATLAS menyediakan basis pengetahuan taktik dan teknik serangan AI dunia nyata, sedangkan OWASP Top 10 for LLM Applications memandu audit keamanan aplikasi generatif.
 - **Pertahanan Berlapis Agen:** Pada [AI Agent](/catatan/ai-agent/) dan [Computer Use](/catatan/computer-use/), isolasi lingkungan melalui [Agent Sandboxing](/catatan/agent-sandboxing/) serta kebijakan egress jaringan menahan dampak meski model berhasil dibajak oleh masukan tak tepercaya.
@@ -38,14 +38,14 @@ permalink: /catatan/ai-security/
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [AI Safety](/catatan/ai-safety/)
 - **Terkait:** [Prompt Injection](/catatan/prompt-injection/), [Jailbreak](/catatan/jailbreak/), [Memory Poisoning](/catatan/memory-poisoning/), [Agent Sandboxing](/catatan/agent-sandboxing/), [Instruction Hierarchy](/catatan/instruction-hierarchy/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **[1]:** [AI 100-2 E2025: Adversarial Machine Learning — A Taxonomy and Terminology of Attacks and Mitigations (NIST)](https://csrc.nist.gov/pubs/ai/100/2/e2025/final) — Publikasi resmi NIST yang membakukan taksonomi serangan adversarial machine learning dan strategi mitigasinya.
 - **[2]:** [OWASP Top 10 for LLM Applications](https://genai.owasp.org/llm-top-10/) — Daftar risiko keamanan utama aplikasi berbasis Large Language Model beserta panduan mitigasi dari OWASP GenAI Security Project.

@@ -11,7 +11,7 @@ permalink: /catatan/automation/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Sarana:** Mekanis, hidraulik, elektrik, elektronik, dan komputer, umumnya dikombinasikan.
 - **Risiko:** Pemakaian berkepanjangan dapat memicu [Skill Atrophy](/catatan/skill-atrophy/).
@@ -20,20 +20,20 @@ permalink: /catatan/automation/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [AI Agents Push Humans Out of the Loop](/catatan/ai-agents-push-humans-out-of-the-loop/) dan [Autonomous Experiment](/catatan/autonomous-experiment/); baca juga [Human Oversight](/catatan/human-oversight/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Computer Science](/catatan/computer-science/)
 - **Terkait:** [Human Oversight](/catatan/human-oversight/), [Human In The Loop](/catatan/human-in-the-loop/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Ensiklopedia:** [Automation (Wikipedia)](https://en.wikipedia.org/wiki/Automation) — Ensiklopedia tentang teknologi yang mengurangi campur tangan manusia dengan menetapkan kriteria keputusan dan tindakan ke mesin.
 - **Makalah:** [AI Agents Push Humans Out of the Loop](https://arxiv.org/abs/2608.23642) — Makalah posisi yang berargumen desain agen saat ini menggerus pengawasan manusia dan kapasitas kognitif pengawas.

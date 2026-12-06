@@ -11,7 +11,7 @@ permalink: /catatan/goal-directed-behavior/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Rentang:** Dari termostat sederhana hingga manusia dapat dipandang sebagai agen cerdas.
 - **Belajar:** Kinerjanya dapat meningkat melalui perolehan pengetahuan.
@@ -20,20 +20,20 @@ permalink: /catatan/goal-directed-behavior/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [Artificial Intelligence](/catatan/artificial-intelligence/); baca juga [AI Agent](/catatan/ai-agent/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Artificial Intelligence](/catatan/artificial-intelligence/)
 - **Terkait:** [AI Agent](/catatan/ai-agent/), [Reward Signal](/catatan/reward-signal/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Ensiklopedia:** [Intelligent agent (Wikipedia)](https://en.wikipedia.org/wiki/Intelligent_agent) — Definisi agen cerdas sebagai entitas otonom yang mempersepsi lingkungan dan bertindak untuk mencapai tujuan.
 - **Konteks:** [AI agent (Wikipedia)](https://en.wikipedia.org/wiki/AI_agent) — Artikel ensiklopedia mengenai sistem kecerdasan buatan yang mampu mengejar tujuan, mengambil keputusan, dan bertindak secara otonom.

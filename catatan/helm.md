@@ -11,7 +11,7 @@ permalink: /catatan/helm/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Metrik:** Mengukur akurasi, kalibrasi, ketangguhan, keadilan, bias, toksisitas, dan efisiensi.
 - **Cakupan:** Tujuh metrik untuk 16 skenario inti, terukur 87,5% dari waktu.
@@ -20,20 +20,20 @@ permalink: /catatan/helm/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [Benchmark](/catatan/benchmark/); baca juga [MMLU](/catatan/mmlu/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Benchmark](/catatan/benchmark/)
 - **Terkait:** [MMLU](/catatan/mmlu/), [Large Language Model](/catatan/large-language-model/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Makalah:** [Holistic Evaluation of Language Models](https://arxiv.org/abs/2211.09110) — HELM: evaluasi holistik model bahasa lintas skenario dan metrik demi transparansi.
 - **Situs Resmi:** [HELM](https://crfm.stanford.edu/helm/) — Situs HELM sebagai benchmark hidup dengan cakupan luas, pengukuran multi-metrik, dan data terbuka.

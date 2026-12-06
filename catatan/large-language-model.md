@@ -11,7 +11,7 @@ permalink: /catatan/large-language-model/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Arsitektur:** [Transformer](/catatan/transformer/) hanya memakai mekanisme attention tanpa rekurensi dan konvolusi, sehingga mudah diparalelkan; BERT memakai encoder dua arah, sedangkan keluarga GPT memakai decoder autoregresif.
 - **Hukum Skala:** Loss turun mengikuti power-law terhadap ukuran model, data, dan komputasi; Chinchilla menunjukkan model dan jumlah token harus diskalakan setara agar optimal-komputasi.
@@ -31,21 +31,21 @@ permalink: /catatan/large-language-model/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Penalaran:** Prompt [Chain-of-Thought](/catatan/chain-of-thought/) dengan delapan contoh membuat model 540B mencapai akurasi terbaik di GSM8K, melampaui GPT-3 yang di-fine-tune dengan verifier.
 - **Produk:** LLM menjadi dasar [Chatbot](/catatan/chatbot/), [AI Agent](/catatan/ai-agent/), dan [Reasoning Model](/catatan/reasoning-model/) untuk meringkas, menerjemahkan, menulis kode, dan menganalisis teks.
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Artificial Intelligence](/catatan/artificial-intelligence/)
 - **Terkait:** [Transformer](/catatan/transformer/), [Hallucination](/catatan/hallucination/), [System Prompt](/catatan/system-prompt/), [LLM Judge](/catatan/llm-judge/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **[1]:** [Large language model (Wikipedia)](https://en.wikipedia.org/wiki/Large_language_model) — Ensiklopedia tentang LLM yang dilatih pada teks skala besar dan menjadi dasar chatbot modern.
 - **[2]:** [Attention Is All You Need](https://arxiv.org/abs/1706.03762) — Memperkenalkan Transformer, arsitektur berbasis attention tanpa rekurensi atau konvolusi.

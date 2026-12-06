@@ -11,7 +11,7 @@ permalink: /catatan/memory-poisoning/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **AgentPoison:** Serangan backdoor terhadap memori atau basis pengetahuan [Retrieval-Augmented Generation](/catatan/retrieval-augmented-generation/).
 - **Pertahanan:** Penegakan label asal-usul menghentikan serangan kecuali konfirmasi buruk disetujui pengguna simulasi.
@@ -20,20 +20,20 @@ permalink: /catatan/memory-poisoning/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [Agentic Memory dan Context Management](/catatan/agentic-memory-dan-context-management/); baca juga [Agentic Memory](/catatan/agentic-memory/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [AI Security](/catatan/ai-security/)
 - **Terkait:** [Agentic Memory](/catatan/agentic-memory/), [Prompt Injection](/catatan/prompt-injection/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Makalah:** [AgentPoison: Red-teaming LLM Agents via Poisoning Memory or Knowledge Bases](https://arxiv.org/abs/2407.12784v1) — AgentPoison: serangan red-team yang meracuni memori atau basis pengetahuan agen LLM dengan pemicu tersembunyi.
 - **Makalah:** [Ask, Forget, Repair: What Provenance-Gated Agent Memory Costs Across Six Language Models](https://arxiv.org/abs/2611.36401v1) — Mengukur biaya pertahanan memori berbasis asal-usul terhadap peracunan memori pada enam model bahasa.

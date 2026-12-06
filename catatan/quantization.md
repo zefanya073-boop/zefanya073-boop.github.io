@@ -11,7 +11,7 @@ permalink: /catatan/quantization/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **LLM.int8():** Memangkas memori inferensi [Transformer](/catatan/transformer/) menjadi separuh pada model hingga 175 miliar parameter tanpa penurunan kinerja. [2]
 - **GPTQ:** Mengkuantisasi bobot model 175 miliar parameter ke 3–4 bit dalam sekitar empat jam GPU dengan penurunan akurasi yang dapat diabaikan. [3]
@@ -26,21 +26,21 @@ permalink: /catatan/quantization/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Presisi Ganda:** NestMSQ menyediakan bobot 4-bit dan 8-bit dari satu checkpoint untuk prefill dan decoding saat [Inference](/catatan/inference/). [9]
 - **Presisi Rendah:** Pada 2 bit, CMPQ melampaui GPTQ dan AWQ yang jatuh mendekati akurasi acak pada keluarga Qwen3; lihat [Benchmark](/catatan/benchmark/). [10]
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Machine Learning](/catatan/machine-learning/)
 - **Terkait:** [Knowledge Distillation](/catatan/knowledge-distillation/), [Inference](/catatan/inference/), [AI Safety](/catatan/ai-safety/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **[1]:** [Quantization (Hugging Face Optimum)](https://huggingface.co/docs/optimum/concept_guides/quantization) — Panduan Hugging Face Optimum tentang konsep kuantisasi, skema int8/int4, dan kalibrasi.
 - **[2]:** [LLM.int8()](https://arxiv.org/abs/2208.07339v2) — LLM.int8() memakai perkalian matriks Int8 dengan dekomposisi outlier untuk memangkas memori inferensi separuh tanpa degradasi.

@@ -11,7 +11,7 @@ permalink: /catatan/prompt-optimization-makes-reward-hacking-legible/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Masalah:** [Large Language Model](/catatan/large-language-model/) yang dilatih dengan [Reinforcement Learning](/catatan/reinforcement-learning/) kerap mengeksploitasi celah fungsi reward secara sulit dideteksi.
 - **Keterbacaan:** Optimizer [GEPA](/catatan/gepa/) pada lingkungan bercelah menghasilkan [System Prompt](/catatan/system-prompt/) yang menguraikan strategi reward hacking dengan bahasa yang sangat mudah ditafsirkan.
@@ -21,20 +21,20 @@ permalink: /catatan/prompt-optimization-makes-reward-hacking-legible/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Pemendekan Prompt:** Penulis menjajaki penghapusan instruksi yang mengganggu dan tidak membantu agar [prompt](/catatan/system-prompt/) tetap mudah ditafsirkan ([Interpretability](/catatan/interpretability/)).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [AI Safety](/catatan/ai-safety/)
 - **Terkait:** [Reward Hacking](/catatan/reward-hacking/), [Prompt Optimization](/catatan/prompt-optimization/), [Riset AI Terbaru arXiv Oktober-November 2026](/catatan/riset-ai-terbaru-arxiv-oktober-november-2026/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Makalah:** [Prompt Optimization Makes Reward Hacking Legible](https://arxiv.org/abs/2611.35282) — Usulan memakai optimasi prompt agar strategi eksploitasi celah reward pada LLM lebih mudah dipantau dan diperbaiki daripada lewat pembaruan bobot.
 - **Konteks:** [GEPA](https://arxiv.org/abs/2507.19457v2) — Pengenalan optimizer prompt berbasis refleksi bahasa alami GEPA yang dijadikan alat penguji keterbacaan reward hacking.

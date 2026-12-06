@@ -11,7 +11,7 @@ permalink: /catatan/llm-judge/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Kesepakatan:** Pada [MT-Bench](/catatan/mt-bench/) dan [Chatbot Arena](/catatan/chatbot-arena/), LLM kuat seperti GPT-4 sepakat dengan preferensi manusia lebih dari 80%, setara antarmanusia.
 
@@ -21,20 +21,20 @@ permalink: /catatan/llm-judge/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Agen:** [ShellBench](/catatan/shellbench/) memakai LLM judge untuk 90 dari 100 tugas; [Nevan](/catatan/nevan/) menyarankan agar tidak menjadikannya penentu tunggal.
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Benchmark](/catatan/benchmark/)
 - **Terkait:** [Large Language Model](/catatan/large-language-model/), [Rubric](/catatan/rubric/), [AI Safety](/catatan/ai-safety/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Makalah:** [Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena](https://arxiv.org/abs/2306.05685) — Studi pemakaian LLM kuat sebagai juri otomatis beserta analisis bias posisi, panjang jawaban, dan keberpihakan diri.
 - **Makalah:** [A Survey on LLM-as-a-Judge](https://arxiv.org/abs/2411.15594) — Survei komprehensif mengenai paradigma, keandalan, bias, dan mitigasi penggunaan LLM sebagai penilai otomatis.

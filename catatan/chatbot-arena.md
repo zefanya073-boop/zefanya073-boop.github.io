@@ -11,7 +11,7 @@ permalink: /catatan/chatbot-arena/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Metode:** Perbandingan berpasangan dari pengguna beragam melalui crowdsourcing.
 - **Skala:** Mengumpulkan lebih dari 240 ribu suara saat makalahnya terbit.
@@ -20,20 +20,20 @@ permalink: /catatan/chatbot-arena/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [LLM Judge](/catatan/llm-judge/); baca juga [Human Evaluation](/catatan/human-evaluation/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Benchmark](/catatan/benchmark/)
 - **Terkait:** [Human Evaluation](/catatan/human-evaluation/), [MT-Bench](/catatan/mt-bench/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Makalah:** [Chatbot Arena](https://arxiv.org/abs/2403.04132v1) — Platform terbuka yang menilai LLM dari preferensi manusia melalui perbandingan berpasangan hasil crowdsourcing.
 - **Konteks:** [Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena](https://arxiv.org/abs/2306.05685) — Mengkaji LLM sebagai juri, termasuk biasnya, dan memperkenalkan MT-Bench serta data Chatbot Arena.

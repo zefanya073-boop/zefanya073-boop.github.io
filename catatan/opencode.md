@@ -11,7 +11,7 @@ permalink: /catatan/opencode/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Agnostik Model:** Mendukung model dari berbagai penyedia termasuk Claude, GPT, Gemini, dan ratusan model lewat integrasi bawaan [OpenRouter](/catatan/openrouter/).
 - **Konfigurasi Fleksibel:** Pengaturan penyedia, perutean, dan fallback dapat ditetapkan pada berkas proyek `opencode.json` tanpa terkunci pada satu vendor.
@@ -24,21 +24,21 @@ permalink: /catatan/opencode/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Alur Coding Harian:** Pengembang menjalankan `opencode` di terminal proyek lalu memilih penyedia lewat `/connect` dan daftar model lewat `/models`.
 - **Di Wiki Ini:** Dirujuk oleh [Nevan](/catatan/nevan/); pelengkap praktis bagi [Agent Harness](/catatan/agent-harness/) dan [OpenRouter](/catatan/openrouter/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Coding Agent](/catatan/coding-agent/)
 - **Terkait:** [OpenRouter](/catatan/openrouter/), [Agent Harness](/catatan/agent-harness/), [Model Context Protocol](/catatan/model-context-protocol/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Situs Resmi:** [OpenCode](https://opencode.ai/) — Situs resmi OpenCode, coding agent sumber terbuka yang terhubung dengan model dari lebih dari 200 penyedia.
 - **Dokumentasi:** [OpenCode Documentation](https://opencode.ai/docs/) — Panduan instalasi OpenCode sebagai CLI, aplikasi desktop, web, atau Docker serta konfigurasi penyedia modelnya.

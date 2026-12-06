@@ -11,7 +11,7 @@ permalink: /catatan/interpretability/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **XAI:** Metode agar manusia dapat mengawasi algoritma AI secara intelektual.
 - **Mekanistik:** Menganalisis struktur, algoritma, dan sirkuit jaringan saraf seperti rekayasa balik.
@@ -20,20 +20,20 @@ permalink: /catatan/interpretability/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [Prompt Optimization Makes Reward Hacking Legible](/catatan/prompt-optimization-makes-reward-hacking-legible/); baca juga [Human Oversight](/catatan/human-oversight/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [AI Safety](/catatan/ai-safety/)
 - **Terkait:** [Human Oversight](/catatan/human-oversight/), [Chain-of-Thought](/catatan/chain-of-thought/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Ensiklopedia:** [Explainable artificial intelligence (Wikipedia)](https://en.wikipedia.org/wiki/Explainable_artificial_intelligence) — Ensiklopedia tentang XAI, metode yang memungkinkan manusia memahami dan mengawasi keputusan sistem AI.
 - **Ensiklopedia:** [Mechanistic interpretability (Wikipedia)](https://en.wikipedia.org/wiki/Mechanistic_interpretability) — Ensiklopedia tentang interpretabilitas mekanistik yang menganalisis struktur, algoritma, dan sirkuit internal jaringan saraf.

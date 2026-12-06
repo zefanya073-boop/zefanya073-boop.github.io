@@ -11,7 +11,7 @@ permalink: /catatan/inference/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Jenis:** Deduksi dan induksi, serta abduksi sebagai jenis ketiga yang diusulkan.
 - **Efisiensi:** [BELT](/catatan/belt/) mengurangi token yang dibangkitkan rata-rata 41–51% pada dua model di lima benchmark matematika.
@@ -19,20 +19,20 @@ permalink: /catatan/inference/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [Riset AI arXiv 1-28 Oktober 2026](/catatan/riset-ai-arxiv-1-28-oktober-2026/); baca juga [Reasoning Model](/catatan/reasoning-model/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Machine Learning](/catatan/machine-learning/)
 - **Terkait:** [Reasoning Model](/catatan/reasoning-model/), [Context Management](/catatan/context-management/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Ensiklopedia:** [Inference (Wikipedia)](https://en.wikipedia.org/wiki/Inference) — Ensiklopedia tentang inferensi sebagai langkah penalaran dari premis ke kesimpulan, termasuk deduksi, induksi, dan abduksi.
 - **Situs Resmi:** [What is AI inference? (IBM)](https://www.ibm.com/think/topics/ai-inference) — Artikel IBM tentang inferensi AI, yaitu memakai model terlatih untuk memprediksi data baru.

@@ -11,7 +11,7 @@ permalink: /catatan/iclr/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Posisi:** Termasuk tiga konferensi utama bersama [NeurIPS](/catatan/neurips/) dan [ICML](/catatan/icml/).
 - **Kegiatan:** Memuat ceramah undangan serta presentasi lisan dan poster.
@@ -19,20 +19,20 @@ permalink: /catatan/iclr/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [NeurIPS](/catatan/neurips/); baca juga [ICML](/catatan/icml/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Machine Learning](/catatan/machine-learning/)
 - **Terkait:** [NeurIPS](/catatan/neurips/), [ICML](/catatan/icml/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Ensiklopedia:** [International Conference on Learning Representations (Wikipedia)](https://en.wikipedia.org/wiki/International_Conference_on_Learning_Representations) — Ensiklopedia tentang ICLR, salah satu tiga konferensi ML paling berpengaruh yang digelar akhir April atau awal Mei.
 - **Situs Resmi:** [ICLR](https://iclr.cc/) — Situs resmi ICLR berisi informasi konferensi, prosiding, dan acara tahunan.

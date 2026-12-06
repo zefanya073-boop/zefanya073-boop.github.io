@@ -11,7 +11,7 @@ permalink: /catatan/safebridge/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Komponen:** Kontrol ringan per kedalaman, penjembatanan state selektif, dan supervisi keamanan bersama.
 - **Hasil:** Mengurangi keberhasilan serangan [Jailbreak](/catatan/jailbreak/) secara substansial.
@@ -20,20 +20,20 @@ permalink: /catatan/safebridge/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [Jailbreak](/catatan/jailbreak/) dan [Riset AI arXiv 1-28 Oktober 2026](/catatan/riset-ai-arxiv-1-28-oktober-2026/); baca juga [Looped Language Model](/catatan/looped-language-model/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [AI Alignment](/catatan/ai-alignment/)
 - **Terkait:** [Jailbreak](/catatan/jailbreak/), [Looped Language Model](/catatan/looped-language-model/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Makalah:** [Safe at One Loop, Risky at Another](https://arxiv.org/abs/2610.10625v2) — Menunjukkan keselamatan LoopLM berbeda antar kedalaman rekuren dan mengusulkan SafeBridge untuk menyelaraskannya.
 - **Konteks:** [Jailbroken: How Does LLM Safety Training Fail?](https://arxiv.org/abs/2307.02483) — Menjelaskan keberhasilan jailbreak lewat dua mode kegagalan: tujuan yang bersaing dan generalisasi yang tidak sepadan.

@@ -11,7 +11,7 @@ permalink: /catatan/perkembangan-ai-agent-november-2026/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Arsitektur:** git-harness menyimpan giliran dan snapshot sebagai objek Git; hasilnya 79/89 dibanding 76/89 milik Pi di Terminal-Bench v2.1 (tidak berbeda signifikan, p = 0,549) dengan biaya API rata-rata 16% lebih rendah. [1]
 - **Multi-Agen:** MASH mengoptimalkan [Agent Harness](/catatan/agent-harness/) pada tiga tingkat: individu (node), kolaborasi (edge), dan kelompok (graph). [2]
@@ -26,21 +26,21 @@ permalink: /catatan/perkembangan-ai-agent-november-2026/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Ketergantungan Skill:** Pada kontrak proxy ClawShiftBench, rata-rata keberhasilan [AI Agent](/catatan/ai-agent/) 0,413 tanpa skill, 0,418 dengan skill salah, dan 0,988 dengan skill benar. [8]
 - **Lintas Harness:** Evaluasi lintas [Agent Harness](/catatan/agent-harness/) penting karena harness mengubah cara model bertindak. [6]
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [AI Agent](/catatan/ai-agent/)
 - **Terkait:** [Agentic Memory dan Context Management](/catatan/agentic-memory-dan-context-management/), [ShellBench](/catatan/shellbench/), [Tool Calling](/catatan/tool-calling/), [Standar dan Praktik AI Agent 2026](/catatan/standar-dan-praktik-ai-agent-2026/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **[1]:** [Everything Is a Commit: git-harness, a Git-Native Coding Agent Harness](https://arxiv.org/abs/2611.40368v1) — git-harness menyatukan riwayat sesi, snapshot file, pemadatan, worktree subagen, dan memori agen ke dalam Git.
 - **[2]:** [Multi-Agent Harness Optimization Across Node, Edge, and Graph](https://arxiv.org/abs/2611.38998v1) — MASH mengoptimalkan harness multi-agen secara otomatis pada tingkat node, edge, dan graph.

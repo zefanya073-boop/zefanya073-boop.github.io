@@ -11,7 +11,7 @@ permalink: /catatan/prompt-optimization/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **GEPA:** Memakai refleksi bahasa alami untuk memperbaiki prompt.
 - **Alignment:** Menghapus uraian perilaku buruk dari prompt dapat memperbaiki [AI Alignment](/catatan/ai-alignment/).
@@ -20,20 +20,20 @@ permalink: /catatan/prompt-optimization/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [Prompt Optimization Makes Reward Hacking Legible](/catatan/prompt-optimization-makes-reward-hacking-legible/) dan [Context Engineering](/catatan/context-engineering/); baca juga [System Prompt](/catatan/system-prompt/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Context Engineering](/catatan/context-engineering/)
 - **Terkait:** [System Prompt](/catatan/system-prompt/), [Reward Hacking](/catatan/reward-hacking/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Makalah:** [GEPA](https://arxiv.org/abs/2507.19457v2) — GEPA mengoptimasi prompt lewat refleksi bahasa alami dan seleksi Pareto, melampaui GRPO dengan rollout jauh lebih sedikit.
 - **Makalah:** [Prompt Optimization Makes Reward Hacking Legible](https://arxiv.org/abs/2611.35282) — Mengusulkan optimasi prompt agar strategi reward hacking tertulis eksplisit sehingga mudah dipantau.

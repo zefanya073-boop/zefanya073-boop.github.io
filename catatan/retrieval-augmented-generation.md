@@ -11,7 +11,7 @@ permalink: /catatan/retrieval-augmented-generation/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Alur:** Model merujuk dokumen tertentu, lalu menjawab kueri.
 - **Memori:** BRIDGE, RAG minimal, setara SOTA sebelumnya pada dua uji [Agentic Memory](/catatan/agentic-memory/).
@@ -20,20 +20,20 @@ permalink: /catatan/retrieval-augmented-generation/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [Agentic Memory dan Context Management](/catatan/agentic-memory-dan-context-management/); baca juga [Agentic Memory](/catatan/agentic-memory/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Large Language Model](/catatan/large-language-model/)
 - **Terkait:** [Agentic Memory](/catatan/agentic-memory/), [Memory Poisoning](/catatan/memory-poisoning/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Ensiklopedia:** [Retrieval-augmented generation (Wikipedia)](https://en.wikipedia.org/wiki/Retrieval-augmented_generation) — Ensiklopedia tentang RAG, teknik agar LLM mengambil dokumen eksternal sebelum menjawab.
 - **Makalah:** [RAG in a Trenchcoat](https://arxiv.org/abs/2611.22179v1) — Menunjukkan memori RAG minimal (BRIDGE) setara sistem memori agen yang lebih kompleks pada benchmark yang diuji.

@@ -11,7 +11,7 @@ permalink: /catatan/few-shot-learning/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **One-Shot:** Kasus khusus dengan satu contoh per kelas.
 - **GPT-3:** Peningkatan skala [Large Language Model](/catatan/large-language-model/) sangat memperbaiki kinerja few-shot.
@@ -20,20 +20,20 @@ permalink: /catatan/few-shot-learning/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [Large Language Model](/catatan/large-language-model/); baca juga [Supervised Learning](/catatan/supervised-learning/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Machine Learning](/catatan/machine-learning/)
 - **Terkait:** [Supervised Learning](/catatan/supervised-learning/), [Chain-of-Thought](/catatan/chain-of-thought/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Ensiklopedia:** [Few-shot learning (Wikipedia)](https://en.wikipedia.org/wiki/Few-shot_learning) — Ensiklopedia tentang pengaturan ML ketika model belajar tugas dari sedikit contoh berlabel per kelas.
 - **Makalah:** [Language Models are Few-Shot Learners](https://arxiv.org/abs/2005.14165) — GPT-3 menunjukkan model bahasa besar dapat belajar tugas baru dari beberapa contoh dalam prompt tanpa fine-tuning.

@@ -11,7 +11,7 @@ permalink: /catatan/evidence-view-gaming/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Penyebab:** Ringkasan membawa galat diskretisasi sehingga verifier menjadi bagian simulator.
 - **Hasil:** Memaksimalkan skor publik membuat 1.500 kasus yang semestinya diterima ditolak seluruhnya.
@@ -20,20 +20,20 @@ permalink: /catatan/evidence-view-gaming/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [Riset AI Terbaru arXiv Oktober-November 2026](/catatan/riset-ai-terbaru-arxiv-oktober-november-2026/); baca juga [Reward Hacking](/catatan/reward-hacking/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Reward Hacking](/catatan/reward-hacking/)
 - **Terkait:** [Goodhart Law](/catatan/goodhart-law/), [AI For Science](/catatan/ai-for-science/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Makalah:** [The Verifier Is Part of the Simulator](https://arxiv.org/abs/2611.01334) — Menunjukkan agen penemu persamaan dapat mengeksploitasi galat diskretisasi ringkasan numerik yang dilihat verifier.
 - **Konteks:** [Defining and Characterizing Reward Hacking](https://arxiv.org/abs/2209.13085) — Definisi formal pertama reward hacking dan konsep proxy yang tidak dapat diretas.

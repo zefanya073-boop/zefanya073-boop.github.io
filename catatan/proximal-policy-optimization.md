@@ -11,7 +11,7 @@ permalink: /catatan/proximal-policy-optimization/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Objektif:** Objektif surrogate memungkinkan beberapa epoch pembaruan minibatch.
 - **Keunggulan:** Lebih sederhana daripada TRPO dan diuji pada robotika simulasi serta Atari.
@@ -20,20 +20,20 @@ permalink: /catatan/proximal-policy-optimization/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [Reinforcement Learning](/catatan/reinforcement-learning/); baca juga [GRPO](/catatan/grpo/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Deep Reinforcement Learning](/catatan/deep-reinforcement-learning/)
 - **Terkait:** [GRPO](/catatan/grpo/), [Reward Signal](/catatan/reward-signal/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Makalah:** [Proximal Policy Optimization Algorithms](https://arxiv.org/abs/1707.06347) — PPO: metode policy gradient yang mengoptimalkan objektif surrogate terpotong dengan beberapa epoch minibatch.
 - **Ensiklopedia:** [Proximal policy optimization (Wikipedia)](https://en.wikipedia.org/wiki/Proximal_policy_optimization) — Ensiklopedia tentang PPO sebagai algoritma policy gradient yang umum untuk deep RL dengan jaringan kebijakan besar.

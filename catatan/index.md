@@ -11,7 +11,7 @@ Basis pengetahuan terkurasi berbahasa Indonesia yang merangkum konsep inti, arsi
 
 ---
 
-## ⭐ Bacaan Utama (Mendalam)
+## ⭐ Bacaan Utama (Mendalam) {#bacaan-utama-mendalam}
 
 - **[Agent Harness](/catatan/agent-harness/)**
 - **[Agent Sandboxing](/catatan/agent-sandboxing/)**
@@ -30,13 +30,13 @@ Basis pengetahuan terkurasi berbahasa Indonesia yang merangkum konsep inti, arsi
 
 ---
 
-## 🗂️ Katalog Kategori
+## 🗂️ Katalog Kategori {#katalog-kategori}
 
-[🤖 AI Agent](#-ai-agent) · [🛡️ Keamanan AI](#-keamanan-ai) · [🔬 Riset & Arsitektur AI](#-riset-arsitektur-ai) · [🧠 Machine Learning](#-machine-learning) · [📊 Benchmark & Evaluasi](#-benchmark-evaluasi)
+[🤖 AI Agent](#ai-agent) · [🛡️ Keamanan AI](#keamanan-ai) · [🔬 Riset & Arsitektur AI](#riset-arsitektur-ai) · [🧠 Machine Learning](#machine-learning) · [📊 Benchmark & Evaluasi](#benchmark-evaluasi)
 
 ---
 
-## 🤖 AI Agent
+## 🤖 AI Agent {#ai-agent}
 
 *26 catatan*
 
@@ -69,7 +69,7 @@ Basis pengetahuan terkurasi berbahasa Indonesia yang merangkum konsep inti, arsi
 
 ---
 
-## 🛡️ Keamanan AI
+## 🛡️ Keamanan AI {#keamanan-ai}
 
 *25 catatan*
 
@@ -101,7 +101,7 @@ Basis pengetahuan terkurasi berbahasa Indonesia yang merangkum konsep inti, arsi
 
 ---
 
-## 🔬 Riset & Arsitektur AI
+## 🔬 Riset & Arsitektur AI {#riset-arsitektur-ai}
 
 *41 catatan*
 
@@ -149,7 +149,7 @@ Basis pengetahuan terkurasi berbahasa Indonesia yang merangkum konsep inti, arsi
 
 ---
 
-## 🧠 Machine Learning
+## 🧠 Machine Learning {#machine-learning}
 
 *25 catatan*
 
@@ -181,7 +181,7 @@ Basis pengetahuan terkurasi berbahasa Indonesia yang merangkum konsep inti, arsi
 
 ---
 
-## 📊 Benchmark & Evaluasi
+## 📊 Benchmark & Evaluasi {#benchmark-evaluasi}
 
 *14 catatan*
 
@@ -202,6 +202,6 @@ Basis pengetahuan terkurasi berbahasa Indonesia yang merangkum konsep inti, arsi
 
 ---
 
-## 📜 Lisensi
+## 📜 Lisensi {#lisensi}
 
 Isi wiki ini dilisensikan di bawah [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Anda bebas menyalin, membagikan, dan mengadaptasi materi ini untuk tujuan apa pun, termasuk komersial, asalkan mencantumkan atribusi ke **Pengetahuan Tentang AI** (zefanya073-boop) beserta tautan ke lisensi. Ringkasan sumber eksternal ditulis ulang; hak atas karya aslinya tetap milik penulis masing-masing.

@@ -11,7 +11,7 @@ permalink: /catatan/mixture-of-experts/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Asal:** Lapisan sparsely-gated 2017 memakai hingga ribuan subjaringan dan gerbang yang dapat dilatih. [3]
 - **Switch Transformer:** Menyederhanakan routing dan menskalakan pra-pelatihan hingga satu triliun parameter. [4]
@@ -26,21 +26,21 @@ permalink: /catatan/mixture-of-experts/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Kuantisasi:** RTAQ mempertahankan presisi sekitar 2% expert terkait penghentian penalaran dan menjaga 94–98% kinerja presisi penuh pada rata-rata 2 bit; lihat [Quantization](/catatan/quantization/) dan [Reasoning Model](/catatan/reasoning-model/). [10]
 - **Penyajian:** RankCast menaikkan throughput prefill hingga 19% dan memangkas waktu decode per token hingga 10%. [9]
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Transformer](/catatan/transformer/)
 - **Terkait:** [Quantization](/catatan/quantization/), [Large Language Model](/catatan/large-language-model/), [Looped Language Model](/catatan/looped-language-model/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **[1]:** [A Survey on Mixture of Experts in Large Language Models](https://arxiv.org/abs/2407.06204v3) — Survei arsitektur, algoritma, dan aplikasi Mixture of Experts pada LLM.
 - **[2]:** [Mixture of Experts Explained (Hugging Face)](https://huggingface.co/blog/moe) — Penjelasan Hugging Face tentang cara kerja MoE, pelatihan, dan kompromi inferensinya.

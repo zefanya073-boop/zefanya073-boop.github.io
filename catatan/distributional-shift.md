@@ -11,7 +11,7 @@ permalink: /catatan/distributional-shift/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Keamanan:** Termasuk lima masalah konkret dalam [AI Safety](/catatan/ai-safety/).
 - **Adaptasi:** Domain adaptation melatih model di domain sumber untuk diterapkan di domain target.
@@ -20,20 +20,20 @@ permalink: /catatan/distributional-shift/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [AI Safety](/catatan/ai-safety/); baca juga [Out-Of-Distribution](/catatan/out-of-distribution/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Machine Learning](/catatan/machine-learning/)
 - **Terkait:** [Out-Of-Distribution](/catatan/out-of-distribution/), [AI Safety](/catatan/ai-safety/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Makalah:** [Concrete Problems in AI Safety](https://arxiv.org/abs/1606.06565) — Mengidentifikasi lima masalah riset praktis tentang kecelakaan pada sistem ML, termasuk ketahanan terhadap pergeseran distribusi.
 - **Ensiklopedia:** [Domain adaptation (Wikipedia)](https://en.wikipedia.org/wiki/Domain_adaptation) — Ensiklopedia tentang adaptasi domain: melatih model pada satu distribusi dan menerapkannya pada distribusi terkait yang berbeda.

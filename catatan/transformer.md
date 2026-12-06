@@ -11,7 +11,7 @@ permalink: /catatan/transformer/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Token:** Masukan diubah menjadi token, lalu vektor melalui lapisan embedding.
 - **Keunggulan:** Lebih mudah diparalelkan daripada recurrence dan menjadi dasar [Large Language Model](/catatan/large-language-model/).
@@ -20,20 +20,20 @@ permalink: /catatan/transformer/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [Large Language Model](/catatan/large-language-model/); baca juga [Looped Language Model](/catatan/looped-language-model/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Machine Learning](/catatan/machine-learning/)
 - **Terkait:** [Looped Language Model](/catatan/looped-language-model/), [Natural Language Processing](/catatan/natural-language-processing/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Makalah:** [Attention Is All You Need](https://arxiv.org/abs/1706.03762) — Memperkenalkan Transformer, arsitektur berbasis attention tanpa rekurensi atau konvolusi.
 - **Ensiklopedia:** [Transformer (deep learning) (Wikipedia)](https://en.wikipedia.org/wiki/Transformer_%28deep_learning%29) — Ensiklopedia tentang keluarga arsitektur Transformer berbasis multi-head attention atas token.

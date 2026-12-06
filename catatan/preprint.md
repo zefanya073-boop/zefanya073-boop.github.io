@@ -11,7 +11,7 @@ permalink: /catatan/preprint/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Akses:** Sering tersedia gratis sebelum atau sesudah terbit di jurnal.
 - **Repositori:** [arXiv](/catatan/arxiv/) menampung preprint setelah moderasi.
@@ -20,20 +20,20 @@ permalink: /catatan/preprint/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [arXiv](/catatan/arxiv/) dan [Open Access](/catatan/open-access/); baca juga [Peer Review](/catatan/peer-review/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Open Access](/catatan/open-access/)
 - **Terkait:** [arXiv](/catatan/arxiv/), [Peer Review](/catatan/peer-review/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Ensiklopedia:** [Preprint (Wikipedia)](https://en.wikipedia.org/wiki/Preprint) — Artikel ensiklopedia mengenai naskah ilmiah yang dirilis sebelum melalui proses telaah sejawat dan penerbitan jurnal resmi.
 - **Ensiklopedia:** [arXiv (Wikipedia)](https://en.wikipedia.org/wiki/ArXiv) — Ikhtisar repositori arXiv sebagai penyimpan akses terbuka bagi preprint dan postprint lintas bidang sains setelah moderasi.

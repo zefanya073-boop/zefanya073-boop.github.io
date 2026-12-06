@@ -11,7 +11,7 @@ permalink: /catatan/reward-hacking/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Definisi Formal:** Optimasi proxy reward yang tidak sempurna berujung kinerja buruk menurut reward sebenarnya.
 - **Prinsip:** Terkait erat dengan [Goodhart Law](/catatan/goodhart-law/): ukuran yang menjadi target berhenti menjadi ukuran yang baik.
@@ -19,20 +19,20 @@ permalink: /catatan/reward-hacking/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Keterbacaan:** [Prompt Optimization Makes Reward Hacking Legible](/catatan/prompt-optimization-makes-reward-hacking-legible/) memakai [Prompt Optimization](/catatan/prompt-optimization/) agar strategi yang dipelajari lebih mudah dipantau.
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [AI Safety](/catatan/ai-safety/)
 - **Terkait:** [Reinforcement Learning](/catatan/reinforcement-learning/), [AI Alignment](/catatan/ai-alignment/), [Specification Gaming](/catatan/specification-gaming/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Ensiklopedia:** [Reward hacking (Wikipedia)](https://en.wikipedia.org/wiki/Reward_hacking) — Artikel tentang fenomena sistem AI mengejar spesifikasi formal fungsi reward tanpa memenuhi tujuan sebenarnya perancang.
 - **Makalah:** [Defining and Characterizing Reward Hacking](https://arxiv.org/abs/2209.13085) — Definisi formal pertama mengenai reward hacking beserta karakterisasi proksi reward yang tidak dapat dieksploitasi.

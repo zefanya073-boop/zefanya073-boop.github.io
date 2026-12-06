@@ -11,7 +11,7 @@ permalink: /catatan/context-compaction/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Lossy:** CompAct-Bench menemukan penurunan akurasi substansial bahkan pada model frontier.
 - **Kepatuhan:** ARCBench menemukan aturan jarang terhapus, tetapi tetap dilanggar setelah pemadatan.
@@ -21,20 +21,20 @@ permalink: /catatan/context-compaction/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [Agentic Memory dan Context Management](/catatan/agentic-memory-dan-context-management/) dan [Context Management](/catatan/context-management/); baca juga [Summarization](/catatan/summarization/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Context Management](/catatan/context-management/)
 - **Terkait:** [Summarization](/catatan/summarization/), [Agentic Memory](/catatan/agentic-memory/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Makalah:** [CompAct-Bench](https://arxiv.org/abs/2611.25673v1) — Benchmark untuk mengukur dampak pemadatan konteks kerja agen terhadap kinerja tugas berjangka panjang.
 - **Makalah:** [Do Agents Still Follow the Rules?](https://arxiv.org/abs/2611.03223v1) — Pengenalan ARCBench di atas harness pi untuk mengevaluasi kepatuhan aturan agen setelah riwayat konteks dipadatkan.

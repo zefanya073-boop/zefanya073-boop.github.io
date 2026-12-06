@@ -11,7 +11,7 @@ permalink: /catatan/deep-reinforcement-learning/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Keunggulan:** Agen dapat memutuskan dari data tak terstruktur tanpa rekayasa manual ruang state.
 - **Atari:** Model berbasis piksel mengungguli pendekatan sebelumnya pada enam dari tujuh gim.
@@ -20,20 +20,20 @@ permalink: /catatan/deep-reinforcement-learning/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [Reinforcement Learning](/catatan/reinforcement-learning/); baca juga [Proximal Policy Optimization](/catatan/proximal-policy-optimization/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Reinforcement Learning](/catatan/reinforcement-learning/)
 - **Terkait:** [Proximal Policy Optimization](/catatan/proximal-policy-optimization/), [Reward Signal](/catatan/reward-signal/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Ensiklopedia:** [Deep reinforcement learning (Wikipedia)](https://en.wikipedia.org/wiki/Deep_reinforcement_learning) — Ensiklopedia tentang gabungan RL dan deep learning untuk mengambil keputusan dari masukan berdimensi tinggi.
 - **Makalah:** [Playing Atari with Deep Reinforcement Learning](https://arxiv.org/abs/1312.5602) — DQN: jaringan konvolusional yang dilatih dengan varian Q-learning untuk bermain game Atari langsung dari piksel.

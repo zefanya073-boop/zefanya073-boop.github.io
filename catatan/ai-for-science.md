@@ -11,7 +11,7 @@ permalink: /catatan/ai-for-science/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Agentic Science:** Tahap ketika AI bergerak dari bantuan parsial menuju keagenan ilmiah penuh.
 - **Kemampuan:** Meliputi pembuatan hipotesis, rancangan dan pelaksanaan eksperimen, analisis, serta perbaikan iteratif.
@@ -20,21 +20,21 @@ permalink: /catatan/ai-for-science/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [Phasonaut](/catatan/phasonaut/); baca juga [Autonomous Experiment](/catatan/autonomous-experiment/).
 - **AI Scientist:** Sistem otomatis menghasilkan ide, menjalankan eksperimen, dan menulis makalah riset machine learning.
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Artificial Intelligence](/catatan/artificial-intelligence/)
 - **Terkait:** [Autonomous Experiment](/catatan/autonomous-experiment/), [AI Agent](/catatan/ai-agent/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Makalah:** [From AI for Science to Agentic Science](https://arxiv.org/abs/2508.14111v2) — Memposisikan Agentic Science sebagai tahap ketika AI berkembang dari bantuan parsial menuju keagenan ilmiah penuh.
 - **Konteks:** [Artificial Intelligence for Science in Quantum, Atomistic, and Continuum Systems](https://arxiv.org/abs/2307.08423v6) — Survei AI4Science pada sistem kuantum, atomistik, dan kontinum beserta tantangan teknisnya.

@@ -11,7 +11,7 @@ permalink: /catatan/capture-the-flag/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Tujuan:** Digunakan untuk kompetisi dan pendidikan.
 - **Format:** Umumnya berupa tantangan mandiri (jeopardy) atau mempertahankan sistem sendiri.
@@ -20,20 +20,20 @@ permalink: /catatan/capture-the-flag/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [Nevan](/catatan/nevan/); baca juga [Prompt Injection](/catatan/prompt-injection/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [AI Security](/catatan/ai-security/)
 - **Terkait:** [Nevan](/catatan/nevan/), [Prompt Injection](/catatan/prompt-injection/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Ensiklopedia:** [Capture the flag (cybersecurity) (Wikipedia)](https://en.wikipedia.org/wiki/Capture_the_flag_%28cybersecurity%29) — Ensiklopedia tentang latihan keamanan untuk menemukan string flag tersembunyi dalam sistem yang sengaja dibuat rentan.
 - **Konteks:** [Eight in Ten LLMs Leak System-Prompt Secrets](https://arxiv.org/abs/2611.21956) — Audit penegakan hierarki instruksi pada 363 model OpenRouter yang menjaga flag rahasia di system prompt.

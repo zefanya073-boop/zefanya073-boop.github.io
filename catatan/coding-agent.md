@@ -11,7 +11,7 @@ permalink: /catatan/coding-agent/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Dari Pelengkap ke Agen:** Codex (model GPT yang di-fine-tune pada kode GitHub, dasar GitHub Copilot) menyelesaikan 28,8% soal HumanEval; agen generasi berikutnya tidak hanya melengkapi kode, tetapi bertindak di lingkungan eksekusi.
 - **Antarmuka Agen-Komputer:** SWE-agent menunjukkan desain antarmuka khusus untuk mengedit file, menavigasi repositori, dan menjalankan tes sangat menaikkan kinerja agen.
@@ -31,7 +31,7 @@ permalink: /catatan/coding-agent/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Platform Terbuka:** OpenHands menyediakan platform agen pengembang yang menulis kode, memakai command line, dan menjelajah web dalam [sandbox](/catatan/agent-sandboxing/), dievaluasi pada 15 tugas termasuk SWE-bench.
 - **Di Alam Liar:** Studi 37.623 PR dari lima agen komersial membandingkan mutu kode dan pemeliharaan pasca-merge terhadap baseline manusia.
@@ -39,14 +39,14 @@ permalink: /catatan/coding-agent/
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [AI Agent](/catatan/ai-agent/)
 - **Terkait:** [SWE-bench Pro](/catatan/swe-bench-pro/), [Specification Satisficing](/catatan/specification-satisficing/), [Eliciting and Mitigating Specification Satisficing in Coding Agents](/catatan/eliciting-and-mitigating-specification-satisficing-in-coding-agents/), [Boundary Contracts](/catatan/boundary-contracts/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **[1]:** [AI-assisted software development (Wikipedia)](https://en.wikipedia.org/wiki/AI-assisted_software_development) — Ensiklopedia tentang penggunaan LLM dan agen AI untuk menulis, men-debug, menguji, dan mendokumentasikan perangkat lunak.
 - **[2]:** [Evaluating Large Language Models Trained on Code](https://arxiv.org/abs/2107.03374) — Memperkenalkan Codex dan HumanEval; Codex menyelesaikan 28,8% soal, naik menjadi 70,2% dengan 100 sampel per soal.

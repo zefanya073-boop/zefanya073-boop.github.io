@@ -11,7 +11,7 @@ permalink: /catatan/ai-agents-push-humans-out-of-the-loop/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Masalah:** Desain agen menghambat pengawasan, sedangkan pemakaian AI berkepanjangan menurunkan kapasitas kognitif yang dibutuhkan pengawas.
 - **Usulan:** Kebutuhan manusia pengawas harus setara pentingnya dengan kapabilitas agen.
@@ -24,21 +24,21 @@ permalink: /catatan/ai-agents-push-humans-out-of-the-loop/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Bias Otomasi:** Menurut liputan IEEE Spectrum, pengguna cenderung menerima saran sistem meski keliru.
 - **Arah Desain:** Mendukung penilaian kritis pengawas dan melawan [Skill Atrophy](/catatan/skill-atrophy/) akibat [otomatisasi](/catatan/automation/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [AI Safety](/catatan/ai-safety/)
 - **Terkait:** [Human In The Loop](/catatan/human-in-the-loop/), [Human Oversight](/catatan/human-oversight/), [AI Agent](/catatan/ai-agent/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Makalah:** [AI Agents Push Humans Out of the Loop](https://arxiv.org/abs/2608.23642) — Makalah posisi yang berargumen desain agen saat ini menggerus pengawasan manusia dan kapasitas kognitif pengawas.
 - **Konferensi:** [NeurIPS 2026 Poster](https://neurips.cc/virtual/2026/poster/140100) — Halaman poster NeurIPS 2026 untuk makalah posisi tentang tergerusnya pengawasan manusia oleh agen AI.

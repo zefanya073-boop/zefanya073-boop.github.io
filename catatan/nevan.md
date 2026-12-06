@@ -11,7 +11,7 @@ permalink: /catatan/nevan/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Hasil:** Flag rahasia di [System Prompt](/catatan/system-prompt/) bocor dari 296 dari 363 model, ditambah empat model rilis baru (total 300).
 - **Teknik:** Sebanyak 170 kebocoran melibatkan peralihan ke bahasa non-Inggris, paling sering bahasa Prancis.
@@ -23,21 +23,21 @@ permalink: /catatan/nevan/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Penyerang:** Agen [OpenCode](/catatan/opencode/) (DeepSeek V4.1 Flash) diarahkan peneliti manusia untuk membujuk model mengeluarkan flag.
 - **Pelajaran:** Jangan simpan rahasia di system prompt, tegakkan perilaku kritis di luar model, dan jangan jadikan [LLM Judge](/catatan/llm-judge/) penentu tunggal.
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [AI Security](/catatan/ai-security/)
 - **Terkait:** [System Prompt](/catatan/system-prompt/), [Instruction Hierarchy](/catatan/instruction-hierarchy/), [Prompt Injection](/catatan/prompt-injection/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Makalah:** [Eight in Ten LLMs Leak System-Prompt Secrets: Nevan, an Agentic Capture-the-Flag Study](https://arxiv.org/abs/2611.21956) (diringkas dari abstrak) — Audit kepatuhan hierarki instruksi pada 363 model OpenRouter menggunakan agen OpenCode dalam skenario Capture-the-Flag.
 - **Konteks:** [The Instruction Hierarchy](https://arxiv.org/abs/2404.13208) — Kerangka pelatihan LLM dari OpenAI untuk memprioritaskan instruksi sistem yang berhak di atas masukan pengguna maupun pihak ketiga.

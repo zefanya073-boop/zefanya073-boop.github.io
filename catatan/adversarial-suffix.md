@@ -11,7 +11,7 @@ permalink: /catatan/adversarial-suffix/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Otomatis:** Akhiran dibuat otomatis, bukan rekayasa manual seperti kebanyakan [Jailbreak](/catatan/jailbreak/) sebelumnya.
 - **Kuantisasi:** Ada akhiran yang tidak berbahaya bagi model penuh tetapi menembus model terkuantisasi.
@@ -20,20 +20,20 @@ permalink: /catatan/adversarial-suffix/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [Jailbreak](/catatan/jailbreak/); baca juga [AI Security](/catatan/ai-security/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Jailbreak](/catatan/jailbreak/)
 - **Terkait:** [AI Security](/catatan/ai-security/), [Prompt Injection](/catatan/prompt-injection/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Makalah:** [Universal and Transferable Adversarial Attacks on Aligned Language Models](https://arxiv.org/abs/2307.15043) — Usulan metode optimasi otomatis akhiran adversarial yang dapat menembus dan berpindah lintas LLM terselaras.
 - **Makalah:** [Jagged Robustness](https://arxiv.org/abs/2611.27424) — Audit ketidakmerataan transfer keamanan dan ketahanan LLM di bawah kompresi kuantisasi parameter.

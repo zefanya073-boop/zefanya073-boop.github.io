@@ -11,7 +11,7 @@ permalink: /catatan/keamanan-computer-use-dan-ai-agent/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Injeksi Lintas Halaman:** [Prompt Injection](/catatan/prompt-injection/) tak langsung menanam instruksi dalam data yang diambil agen; pada WASP, serangan berhasil sebagian hingga 86% kasus. [1][2]
 - **Injeksi Visual:** Serangan adaptif AdaptiveVPI rata-rata berhasil 91,87% pada 10 konfigurasi pertahanan agen komputer dan 91,99% pada 11 konfigurasi agen peramban. [3]
@@ -26,21 +26,21 @@ permalink: /catatan/keamanan-computer-use-dan-ai-agent/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Bahaya Lintas Layar:** Pada SEAM, agen menjalankan bahaya gabungan hingga 92% run meski tiap layar tampak aman, tetapi menolak jika disebut dalam satu kalimat; relevan bagi [AI Safety](/catatan/ai-safety/). [9]
 - **Praktik Pengguna:** OpenAI menyarankan mode tanpa login, meninjau konfirmasi, dan memberi instruksi spesifik; lihat [Computer Use](/catatan/computer-use/). [10]
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [AI Security](/catatan/ai-security/)
 - **Terkait:** [Computer Use](/catatan/computer-use/), [Prompt Injection](/catatan/prompt-injection/), [Model Context Protocol](/catatan/model-context-protocol/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **[1]:** [Not what you've signed up for: Indirect Prompt Injection](https://arxiv.org/abs/2302.12173v2) — Demonstrasi serangan indirect prompt injection yang membajak aplikasi berbasis LLM melalui konten eksternal tak tepercaya.
 - **[2]:** [WASP](https://arxiv.org/abs/2504.18575v3) — Benchmark keamanan agen UI web terhadap serangan prompt injection dalam skenario interaksi yang realistis.

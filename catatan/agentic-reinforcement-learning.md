@@ -11,7 +11,7 @@ permalink: /catatan/agentic-reinforcement-learning/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Formalisasi:** Berbasis POMDP berjangka panjang, berbeda dari MDP satu langkah pada RL untuk LLM biasa.
 - **Kemampuan:** Mencakup perencanaan, [Tool Calling](/catatan/tool-calling/), memori, penalaran, perbaikan diri, dan persepsi.
@@ -20,20 +20,20 @@ permalink: /catatan/agentic-reinforcement-learning/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [MedPACT](/catatan/medpact/); baca juga [AI Agent](/catatan/ai-agent/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Reinforcement Learning](/catatan/reinforcement-learning/)
 - **Terkait:** [AI Agent](/catatan/ai-agent/), [Credit Assignment](/catatan/credit-assignment/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Makalah:** [The Landscape of Agentic Reinforcement Learning for LLMs: A Survey](https://arxiv.org/abs/2509.02547v5) — Survei yang membedakan RL agentik dari RL LLM satu langkah dengan merumuskan LLM sebagai agen pengambil keputusan dalam MDP.
 - **Konteks:** [Agentic Reinforcement Learning with Immediate and Prospective Credit Assignment for Medical Visual Reasoning](https://arxiv.org/abs/2611.33777) — MedPACT melatih kebijakan observasi selektif untuk VQA medis dengan kredit langsung dan prospektif.

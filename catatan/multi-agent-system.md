@@ -11,7 +11,7 @@ permalink: /catatan/multi-agent-system/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Pola:** OpenAI membedakan agen sebagai alat (manajer memegang kendali) dan handoff ke spesialis; Anthropic memakai pola orchestrator-worker. [1][2]
 - **Kinerja:** Pada evaluasi riset internal Anthropic, sistem multi-agen mengungguli agen tunggal Claude Opus 4 sebesar 90,2%, dengan token sekitar 15 kali percakapan biasa. [2]
@@ -23,7 +23,7 @@ permalink: /catatan/multi-agent-system/
 
 ---
 
-## Topologi dan Koordinasi
+## Topologi dan Koordinasi {#topologi-dan-koordinasi}
 
 | Topologi | Ciri | Kompromi |
 |---|---|---|
@@ -39,7 +39,7 @@ permalink: /catatan/multi-agent-system/
 
 ---
 
-## Keamanan Antaragen
+## Keamanan Antaragen {#keamanan-antaragen}
 
 - **Prompt Infection:** Prompt jahat dapat mereplikasi diri antaragen seperti virus; LLM Tagging diusulkan sebagai pertahanan. [12]
 - **Eksploitasi Kepercayaan:** Dari 18 LLM, model yang menolak injeksi langsung tetap dapat menjalankan muatan yang sama bila dikirim agen sejawat. [13]
@@ -52,21 +52,21 @@ permalink: /catatan/multi-agent-system/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Protokol:** [Model Context Protocol](/catatan/model-context-protocol/) menghubungkan agen dengan alat dan data, sedangkan [A2A](/catatan/agent-to-agent-protocol/) menghubungkan agen dengan agen lain. [8]
 - **Tugas Cocok:** Riset yang dapat diparalelkan lebih cocok daripada kebanyakan tugas [coding](/catatan/coding-agent/) yang saling bergantung. [2]
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [AI Agent](/catatan/ai-agent/)
 - **Terkait:** [Model Context Protocol](/catatan/model-context-protocol/), [Agent-to-Agent Protocol](/catatan/agent-to-agent-protocol/), [Agent Harness](/catatan/agent-harness/), [Prompt Injection](/catatan/prompt-injection/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **[1]:** [Agent orchestration (OpenAI Agents SDK)](https://openai.github.io/openai-agents-python/multi_agent/) — Dokumentasi OpenAI Agents SDK tentang pola orkestrasi agen, termasuk agen sebagai alat dan handoff.
 - **[2]:** [How we built our multi-agent research system (Anthropic)](https://www.anthropic.com/research/multi-agent-research-system) — Pelajaran rekayasa Anthropic dalam membangun sistem riset multi-agen orchestrator-worker untuk Claude.

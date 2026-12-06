@@ -11,7 +11,7 @@ permalink: /catatan/chatbot/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Sejarah:** Sudah ada selama puluhan tahun.
 - **Modern:** Versi deep learning populer sejak 2020-an, banyak yang berbasis [Large Language Model](/catatan/large-language-model/).
@@ -20,21 +20,21 @@ permalink: /catatan/chatbot/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [Artificial Intelligence](/catatan/artificial-intelligence/) dan [Large Language Model](/catatan/large-language-model/); baca juga [Natural Language Processing](/catatan/natural-language-processing/).
 - **ChatGPT:** Model percakapan yang dilatih dengan RLHF dan dirilis publik oleh OpenAI pada November 2022.
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Artificial Intelligence](/catatan/artificial-intelligence/)
 - **Terkait:** [Natural Language Processing](/catatan/natural-language-processing/), [System Prompt](/catatan/system-prompt/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Ensiklopedia:** [Chatbot (Wikipedia)](https://en.wikipedia.org/wiki/Chatbot) — Ensiklopedia tentang aplikasi percakapan teks atau suara, dari sistem lama hingga chatbot berbasis deep learning.
 - **Konteks:** [Large language model (Wikipedia)](https://en.wikipedia.org/wiki/Large_language_model) — Ensiklopedia tentang LLM yang dilatih pada teks skala besar dan menjadi dasar chatbot modern.

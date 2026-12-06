@@ -11,7 +11,7 @@ permalink: /catatan/programming/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Kegiatan:** Merancang dan menerapkan algoritma dalam bahasa pemrograman.
 - **Agen:** [Coding Agent](/catatan/coding-agent/) dapat membantu menulis, men-debug, dan menguji kode.
@@ -20,20 +20,20 @@ permalink: /catatan/programming/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [Reasoning Model](/catatan/reasoning-model/); baca juga [Coding Agent](/catatan/coding-agent/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Computer Science](/catatan/computer-science/)
 - **Terkait:** [Coding Agent](/catatan/coding-agent/), [SWE-bench Pro](/catatan/swe-bench-pro/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Ensiklopedia:** [Computer programming (Wikipedia)](https://en.wikipedia.org/wiki/Computer_programming) — Penjelasan pemrograman komputer sebagai penyusunan algoritma menjadi urutan instruksi dalam bahasa pemrograman.
 - **Ensiklopedia:** [AI-assisted software development (Wikipedia)](https://en.wikipedia.org/wiki/AI-assisted_software_development) — Tinjauan pemakaian LLM dan agen AI untuk membantu penulisan kode, debugging, pengujian, serta risiko mutunya.

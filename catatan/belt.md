@@ -11,7 +11,7 @@ permalink: /catatan/belt/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Cara Kerja:** Mempelajari keyakinan tentang jawaban kini dan mendatang dari hidden state LLM beku.
 - **Hasil:** Memangkas token 41% pada Qwen3-1.7B dan 51% pada OLMo-3-7B-Think tanpa kehilangan akurasi.
@@ -20,20 +20,20 @@ permalink: /catatan/belt/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [Reasoning Model](/catatan/reasoning-model/); baca juga [Inference](/catatan/inference/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Reasoning Model](/catatan/reasoning-model/)
 - **Terkait:** [Inference](/catatan/inference/), [Chain-of-Thought](/catatan/chain-of-thought/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Makalah:** [Same Beliefs, Different Policies](https://arxiv.org/abs/2610.30450v2) — Memperlakukan kapan berhenti bernalar sebagai masalah metareasoning dan memisahkan prediksi hasil dari kebijakan berhenti.
 - **Konteks:** [Do NOT Think That Much for 2+3=?](https://arxiv.org/abs/2412.21187v2) — Mengkaji overthinking pada model mirip o1 yang menghabiskan komputasi berlebih untuk soal sederhana.

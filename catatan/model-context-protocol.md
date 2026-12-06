@@ -11,7 +11,7 @@ permalink: /catatan/model-context-protocol/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Arsitektur:** Host mengelola satu klien untuk setiap server; pesan memakai JSON-RPC 2.0 berenkode UTF-8. [1][2]
 - **Fitur Server:** Resources (data), Prompts (templat), dan Tools (fungsi yang dijalankan model); `tools/list` sebaiknya berurutan deterministik agar cache prompt efektif. [1][9]
@@ -30,7 +30,7 @@ permalink: /catatan/model-context-protocol/
 
 ---
 
-## Otorisasi dan Keamanan
+## Otorisasi dan Keamanan {#otorisasi-dan-keamanan}
 
 - **Otorisasi:** Opsional; untuk transport HTTP mengikuti subset OAuth 2.1 dengan PKCE dan Resource Indicators (RFC 8707), sedangkan stdio mengambil kredensial dari lingkungan. [12]
 - **Elicitation Aman:** Server dilarang meminta kata sandi, API key, atau token lewat mode form dan wajib memakai mode URL. [13]
@@ -43,7 +43,7 @@ permalink: /catatan/model-context-protocol/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Host:** Claude Code, Claude Desktop, dan Visual Studio Code bertindak sebagai host bagi [AI Agent](/catatan/ai-agent/). [2]
 - **Tata Kelola:** Pada 9 Desember 2025 Anthropic menyerahkan MCP ke Agentic AI Foundation di Linux Foundation, bersama goose (Block) dan AGENTS.md (OpenAI). [15][16]
@@ -51,14 +51,14 @@ permalink: /catatan/model-context-protocol/
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Tool Calling](/catatan/tool-calling/)
 - **Terkait:** [Agent Harness](/catatan/agent-harness/), [Agent-to-Agent Protocol](/catatan/agent-to-agent-protocol/), [Prompt Injection](/catatan/prompt-injection/), [Standar dan Praktik AI Agent 2026](/catatan/standar-dan-praktik-ai-agent-2026/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **[1]:** [MCP Specification 2026-07-28](https://modelcontextprotocol.io/specification/2026-07-28) — Spesifikasi resmi MCP versi 2026-07-28 yang mendefinisikan pesan, kapabilitas, dan alur protokol.
 - **[2]:** [Architecture overview (MCP)](https://modelcontextprotocol.io/docs/2026-07-28/learn/architecture) — Dokumentasi arsitektur MCP yang menjelaskan peran host, klien, dan server serta lapisan data dan transport.

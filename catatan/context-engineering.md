@@ -11,7 +11,7 @@ permalink: /catatan/context-engineering/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **ACE:** Memperlakukan konteks sebagai playbook yang berkembang melalui pembuatan, refleksi, dan kurasi.
 - **Kendala:** Pendekatan lama kerap mengalami brevity bias dan context collapse.
@@ -21,20 +21,20 @@ permalink: /catatan/context-engineering/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [Agentic Memory dan Context Management](/catatan/agentic-memory-dan-context-management/); baca juga [Prompt Optimization](/catatan/prompt-optimization/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [AI Agent](/catatan/ai-agent/)
 - **Terkait:** [Prompt Optimization](/catatan/prompt-optimization/), [Context Management](/catatan/context-management/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Makalah:** [Agentic Context Engineering](https://arxiv.org/abs/2510.04618v3) — ACE memperlakukan konteks sebagai playbook yang berkembang untuk menghindari brevity bias dan context collapse.
 - **Survei:** [Memory in the Age of AI Agents](https://arxiv.org/abs/2512.13564) — Survei yang merapikan bentuk, fungsi, dan dinamika memori agen serta membedakannya dari RAG dan context engineering.

@@ -11,7 +11,7 @@ permalink: /catatan/human-evaluation/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Platform:** [Chatbot Arena](/catatan/chatbot-arena/) memakai perbandingan berpasangan dari kerumunan pengguna.
 - **Alternatif:** [LLM Judge](/catatan/llm-judge/) kuat sepakat dengan manusia lebih dari 80%.
@@ -19,20 +19,20 @@ permalink: /catatan/human-evaluation/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [LLM Judge](/catatan/llm-judge/); baca juga [Human Oversight](/catatan/human-oversight/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Benchmark](/catatan/benchmark/)
 - **Terkait:** [LLM Judge](/catatan/llm-judge/), [Human Oversight](/catatan/human-oversight/), [Chatbot Arena](/catatan/chatbot-arena/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Makalah:** [Chatbot Arena](https://arxiv.org/abs/2403.04132v1) — Platform terbuka yang menilai LLM dari preferensi manusia melalui perbandingan berpasangan hasil crowdsourcing.
 - **Makalah:** [Judging LLM-as-a-Judge](https://arxiv.org/abs/2306.05685) — Mengkaji LLM sebagai juri, termasuk biasnya, dan memperkenalkan MT-Bench serta data Chatbot Arena.

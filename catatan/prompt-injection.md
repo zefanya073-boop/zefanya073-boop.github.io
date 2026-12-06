@@ -11,7 +11,7 @@ permalink: /catatan/prompt-injection/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Akar Masalah:** LLM memproses instruksi pengembang ([System Prompt](/catatan/system-prompt/)) dan data masukan dalam satu aliran token yang sama tanpa batas pemisah keras antara kontrol dan data.
 - **Langsung vs Tidak Langsung:** *Direct prompt injection* terjadi saat pengguna mengetikkan instruksi berbahaya secara langsung (misalnya *goal hijacking* atau *prompt leaking*), sedangkan *indirect prompt injection* menyisipkan perintah tersembunyi di halaman web, dokumen, atau keluaran alat yang dibaca [AI Agent](/catatan/ai-agent/).
@@ -31,7 +31,7 @@ permalink: /catatan/prompt-injection/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Evaluasi Serangan & Pertahanan:** Kerangka *PromptInject* menguji pembajakan tujuan dan kebocoran prompt pada GPT-3, sedangkan *AgentDojo* menyediakan lingkungan dinamis untuk mengevaluasi serangan dan pertahanan *prompt injection* pada agen pengguna alat.
 - **Keamanan Agen Produksi:** OWASP LLM01:2025 merekomendasikan segregasi konten eksternal, hak istimewa minimal (*least privilege*), validasi keluaran, serta [Agent Sandboxing](/catatan/agent-sandboxing/) untuk menahan dampak bila agen terbajak.
@@ -39,14 +39,14 @@ permalink: /catatan/prompt-injection/
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [AI Security](/catatan/ai-security/)
 - **Terkait:** [Instruction Hierarchy](/catatan/instruction-hierarchy/), [System Prompt](/catatan/system-prompt/), [Agent Sandboxing](/catatan/agent-sandboxing/), [Keamanan Computer Use dan AI Agent](/catatan/keamanan-computer-use-dan-ai-agent/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **[1]:** [Prompt injection (Wikipedia)](https://en.wikipedia.org/wiki/Prompt_injection) — Artikel ensiklopedia mengenai eksploitasi prompt injection ketika LLM gagal memisahkan instruksi pengembang dari masukan pengguna.
 - **[2]:** [LLM01:2025 Prompt Injection (OWASP)](https://genai.owasp.org/llmrisk/llm01-prompt-injection/) — Panduan OWASP tentang kerentanan teratas LLM01 Prompt Injection beserta mekanisme serangan dan strategi mitigasinya.

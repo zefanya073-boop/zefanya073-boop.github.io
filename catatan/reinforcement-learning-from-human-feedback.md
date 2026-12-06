@@ -11,7 +11,7 @@ permalink: /catatan/reinforcement-learning-from-human-feedback/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Asal:** Preferensi nonpakar atas pasangan trajektori cukup untuk tugas RL kompleks dengan umpan balik pada kurang dari 1% interaksi. [1]
 - **InstructGPT:** GPT-3 di-finetune dengan [Supervised Learning](/catatan/supervised-learning/), lalu RL berdasarkan peringkat manusia; model 1,3B lebih disukai penilai daripada GPT-3 175B. [2]
@@ -25,21 +25,21 @@ permalink: /catatan/reinforcement-learning-from-human-feedback/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Hemat Label:** AERO hanya meminta umpan balik untuk konteks yang estimasi reward-nya belum andal dan memberi label sintetis pada sisanya; berkaitan dengan [Active Learning](/catatan/active-learning/). [7]
 - **Prediksi Dampak:** Arah respons policy terhadap suntingan reward model dapat diramal sebelum pelatihan (54 run RL), relevan bagi [Reward Hacking](/catatan/reward-hacking/). [8]
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Reinforcement Learning](/catatan/reinforcement-learning/)
 - **Terkait:** [AI Alignment](/catatan/ai-alignment/), [Human Evaluation](/catatan/human-evaluation/), [Reward Signal](/catatan/reward-signal/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **[1]:** [Deep reinforcement learning from human preferences](https://arxiv.org/abs/1706.03741v4) — Melatih agen RL dari preferensi manusia non-ahli atas pasangan potongan lintasan.
 - **[2]:** [Training language models to follow instructions with human feedback](https://arxiv.org/abs/2203.02155v1) — InstructGPT: menyelaraskan model bahasa dengan maksud pengguna melalui fine-tuning dan RLHF dari umpan balik manusia.

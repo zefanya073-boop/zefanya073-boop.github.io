@@ -11,7 +11,7 @@ permalink: /catatan/supervised-learning/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Data:** Tiap masukan disertai keluaran yang benar.
 - **Nama:** Istilah supervised merujuk peran guru yang menyediakan data latih.
@@ -20,20 +20,20 @@ permalink: /catatan/supervised-learning/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [Reinforcement Learning](/catatan/reinforcement-learning/); baca juga [Unsupervised Learning](/catatan/unsupervised-learning/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Machine Learning](/catatan/machine-learning/)
 - **Terkait:** [Unsupervised Learning](/catatan/unsupervised-learning/), [Few-Shot Learning](/catatan/few-shot-learning/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Ensiklopedia:** [Supervised learning (Wikipedia)](https://en.wikipedia.org/wiki/Supervised_learning) — Ensiklopedia tentang supervised learning yang memetakan masukan ke keluaran dari pasangan data berlabel.
 - **Situs Resmi:** [What Is Supervised Learning? (IBM)](https://www.ibm.com/think/topics/supervised-learning) — Artikel IBM tentang supervised learning yang memakai data berlabel untuk mempelajari pola masukan-keluaran.

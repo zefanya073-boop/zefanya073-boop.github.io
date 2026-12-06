@@ -11,27 +11,27 @@ permalink: /catatan/jailbreak/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Penyebab:** Dua hipotesis kegagalan: tujuan yang bersaing dan [Mismatched Generalization](/catatan/mismatched-generalization/).
 - **Otomatisasi:** [Adversarial Suffix](/catatan/adversarial-suffix/) yang dibuat otomatis dapat mendorong respons afirmatif untuk beragam kueri.
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Kedalaman Loop:** Pada [Looped Language Model](/catatan/looped-language-model/), keberhasilan serangan dapat naik di kedalaman lebih besar; [SafeBridge](/catatan/safebridge/) menguranginya.
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [AI Security](/catatan/ai-security/)
 - **Terkait:** [Prompt Injection](/catatan/prompt-injection/), [System Prompt](/catatan/system-prompt/), [Instruction Hierarchy](/catatan/instruction-hierarchy/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Makalah:** [Jailbroken: How Does LLM Safety Training Fail?](https://arxiv.org/abs/2307.02483) — Analisis dua mode kegagalan pelatihan keamanan LLM yang memicu jailbreak, yaitu tujuan yang saling bersaing dan generalisasi tak sepadan.
 - **Makalah:** [Universal and Transferable Adversarial Attacks on Aligned Language Models](https://arxiv.org/abs/2307.15043) — Usulan serangan optimasi otomatis untuk menghasilkan akhiran adversarial yang menembus dan berpindah lintas LLM terselaras.

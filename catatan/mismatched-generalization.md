@@ -11,7 +11,7 @@ permalink: /catatan/mismatched-generalization/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Pasangan:** Satu dari dua hipotesis penyebab [Jailbreak](/catatan/jailbreak/), bersama tujuan yang bersaing.
 - **Temuan:** Kerentanan bertahan meskipun model telah dilatih keamanannya.
@@ -20,20 +20,20 @@ permalink: /catatan/mismatched-generalization/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [Jailbreak](/catatan/jailbreak/); baca juga [AI Safety](/catatan/ai-safety/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Jailbreak](/catatan/jailbreak/)
 - **Terkait:** [AI Safety](/catatan/ai-safety/), [Out-Of-Distribution](/catatan/out-of-distribution/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Makalah:** [Jailbroken](https://arxiv.org/abs/2307.02483) — Menjelaskan keberhasilan jailbreak lewat dua mode kegagalan: tujuan yang bersaing dan generalisasi yang tidak sepadan.
 - **Konteks:** [Universal and Transferable Adversarial Attacks on Aligned Language Models](https://arxiv.org/abs/2307.15043) — Serangan akhiran adversarial otomatis yang universal dan dapat ditransfer untuk membobol model yang telah diselaraskan.

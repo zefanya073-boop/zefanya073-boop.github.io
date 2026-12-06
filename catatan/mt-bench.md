@@ -11,7 +11,7 @@ permalink: /catatan/mt-bench/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Hasil:** GPT-4 mencapai kesepakatan lebih dari 80%, setara antarmanusia.
 - **Bias:** Makalahnya memeriksa bias posisi, verbosity, dan [Self-Enhancement Bias](/catatan/self-enhancement-bias/).
@@ -20,20 +20,20 @@ permalink: /catatan/mt-bench/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [LLM Judge](/catatan/llm-judge/); baca juga [Chatbot Arena](/catatan/chatbot-arena/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Benchmark](/catatan/benchmark/)
 - **Terkait:** [LLM Judge](/catatan/llm-judge/), [Chatbot Arena](/catatan/chatbot-arena/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Makalah:** [Judging LLM-as-a-Judge](https://arxiv.org/abs/2306.05685) — Mengkaji LLM sebagai juri, termasuk biasnya, dan memperkenalkan MT-Bench serta data Chatbot Arena.
 - **Konteks:** [Chatbot Arena](https://arxiv.org/abs/2403.04132v1) — Platform terbuka yang menilai LLM dari preferensi manusia melalui perbandingan berpasangan hasil crowdsourcing.

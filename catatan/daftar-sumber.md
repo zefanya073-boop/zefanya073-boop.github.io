@@ -5,12 +5,12 @@ permalink: /catatan/daftar-sumber/
 ---
 > **💡 Navigasi**
 >
-> [📄 Makalah & Preprint](#-makalah-preprint) · [📘 Dokumentasi, Standar & Repositori](#-dokumentasi-standar-repositori) · [📝 Blog Riset & Artikel](#-blog-riset-artikel) · [🌐 Ensiklopedia](#-ensiklopedia)
+> [📄 Makalah & Preprint](#makalah-preprint) · [📘 Dokumentasi, Standar & Repositori](#dokumentasi-standar-repositori) · [📝 Blog Riset & Artikel](#blog-riset-artikel) · [🌐 Ensiklopedia](#ensiklopedia)
 > **430 sumber unik** (**620 rujukan** dari **131 catatan**) · Kembali ke [Beranda](/catatan/)
 
 ---
 
-## 📄 Makalah & Preprint
+## 📄 Makalah & Preprint {#makalah-preprint}
 
 > **🔬 255 sumber**
 >
@@ -273,7 +273,7 @@ permalink: /catatan/daftar-sumber/
 
 ---
 
-## 📘 Dokumentasi, Standar & Repositori
+## 📘 Dokumentasi, Standar & Repositori {#dokumentasi-standar-repositori}
 
 > **ℹ️ 76 sumber**
 >
@@ -357,7 +357,7 @@ permalink: /catatan/daftar-sumber/
 
 ---
 
-## 📝 Blog Riset & Artikel
+## 📝 Blog Riset & Artikel {#blog-riset-artikel}
 
 > **📌 38 sumber**
 >
@@ -403,7 +403,7 @@ permalink: /catatan/daftar-sumber/
 
 ---
 
-## 🌐 Ensiklopedia
+## 🌐 Ensiklopedia {#ensiklopedia}
 
 > **📝 61 sumber**
 >

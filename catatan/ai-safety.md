@@ -11,7 +11,7 @@ permalink: /catatan/ai-safety/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Cakupan & Beda dengan AI Security:** AI Safety menangani risiko kecelakaan tak disengaja (seperti [Reward Hacking](/catatan/reward-hacking/), [Specification Gaming](/catatan/specification-gaming/), dan [Distributional Shift](/catatan/distributional-shift/)) sekaligus penyalahgunaan, sedangkan [AI Security](/catatan/ai-security/) berfokus pada pelaku ancaman aktif yang menyerang sistem AI.
 - **Masalah Konkret & Peta Jalan:** Literatur awal merumuskan lima masalah kecelakaan ML (efek samping negatif, [Reward Hacking](/catatan/reward-hacking/), pengawasan berskala, eksplorasi aman, dan [Distributional Shift](/catatan/distributional-shift/)), lalu peta jalan riset ML Safety mengelompokkannya ke ketangguhan, pemantauan, [AI Alignment](/catatan/ai-alignment/), dan keselamatan sistemik.
@@ -31,7 +31,7 @@ permalink: /catatan/ai-safety/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Kegagalan Spesifikasi:** Agen pembelajaran penguatan dapat mengeksploitasi celah fungsi tujuan melalui [Reward Hacking](/catatan/reward-hacking/) dan [Specification Gaming](/catatan/specification-gaming/) sehingga meraih skor tinggi tanpa memenuhi tujuan sebenarnya.
 - **Red Teaming & Penyelarasan LLM:** Studi *red teaming* menguji model berukuran 2,7B hingga 52B untuk menemukan pemicu keluaran berbahaya, sedangkan *Constitutional AI* mengurangi ketergantungan pada label bahaya manual dari manusia.
@@ -39,14 +39,14 @@ permalink: /catatan/ai-safety/
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Artificial Intelligence](/catatan/artificial-intelligence/)
 - **Terkait:** [AI Alignment](/catatan/ai-alignment/), [AI Security](/catatan/ai-security/), [Reward Hacking](/catatan/reward-hacking/), [Human Oversight](/catatan/human-oversight/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **[1]:** [AI safety (Wikipedia)](https://en.wikipedia.org/wiki/AI_safety) — Ensiklopedia bidang interdisipliner untuk mencegah kecelakaan, penyalahgunaan, dan dampak berbahaya sistem AI, termasuk alignment dan pemantauan risiko.
 - **[2]:** [Concrete Problems in AI Safety](https://arxiv.org/abs/1606.06565) — Mengidentifikasi lima masalah riset praktis tentang kecelakaan pada sistem ML, seperti efek samping negatif, reward hacking, dan pergeseran distribusi.

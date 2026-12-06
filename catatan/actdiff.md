@@ -11,7 +11,7 @@ permalink: /catatan/actdiff/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Temuan:** Finetuning domain sempit memasang prior domain yang menetap dan membuat [Vision-Language Model](/catatan/vision-language-model/) kurang memperhatikan gambar.
 - **Hasil:** Mengurangi jejak saat inferensi memulihkan 54% penurunan akurasi MMStar pada BIOMED.
@@ -20,20 +20,20 @@ permalink: /catatan/actdiff/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [Riset AI Terbaru arXiv Oktober-November 2026](/catatan/riset-ai-terbaru-arxiv-oktober-november-2026/); baca juga [Interpretability](/catatan/interpretability/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Vision-Language Model](/catatan/vision-language-model/)
 - **Terkait:** [Interpretability](/catatan/interpretability/), [Out-Of-Distribution](/catatan/out-of-distribution/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Makalah:** [The Illusion of Expertise](https://arxiv.org/abs/2611.39855v1) — Menunjukkan finetuning domain sempit membuat VLM terdengar ahli tetapi kurang memperhatikan gambar, dan memperkenalkan diagnostik ActDiff.
 - **Konteks:** [Narrow Finetuning Leaves Clearly Readable Traces in Activation Differences](https://arxiv.org/abs/2510.13900v3) — Menunjukkan finetuning sempit meninggalkan bias aktivasi yang dapat dibaca dengan alat model diffing untuk mengenali domain finetuning.

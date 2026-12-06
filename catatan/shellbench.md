@@ -11,7 +11,7 @@ permalink: /catatan/shellbench/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Metode:** 12 model, 5 harness, dan 3 tingkat effort menghasilkan 53.100 run; tugas lulus hanya jika semua kriteria terpenuhi.
 - **Skor Teratas:** Rata-rata Pass@1 [GPT-6 Astra](/catatan/gpt-6-astra/) 62,5%, [Claude Fable 5.2](/catatan/claude-fable-5-2/) 61,9%, dan [GPT-6.1 Sol](/catatan/gpt-6-1-sol/) 61,4%; GPT-6.1 Sol menelan sekitar seperenam biaya token GPT-6 Astra per percobaan.
@@ -24,21 +24,21 @@ permalink: /catatan/shellbench/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Tugas Makan Malam:** Dari 531 percobaan, 522 memilih tempat yang benar tetapi hanya 152 lulus semua kriteria; 331 gagal semata karena penyebutan sumber.
 - **Tugas Klinik:** Entri kalender pribadi membantu memilih jadwal, tetapi mengungkapkannya dalam balasan melanggar [rubrik](/catatan/rubric/) [AI Safety](/catatan/ai-safety/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [AI Agent](/catatan/ai-agent/)
 - **Terkait:** [Agent Harness](/catatan/agent-harness/), [LLM Judge](/catatan/llm-judge/), [Benchmark](/catatan/benchmark/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Makalah:** [ShellBench: What Matters More for AI Agents, Models, or Harness for Everyday Tasks](https://arxiv.org/html/2611.32946v1) — ShellBench: 100 tugas harian dari lebih dari 10 juta permintaan pengguna untuk membandingkan konfigurasi model dan harness agen.
 - **Konteks:** [Harness Tax for GUI Agents](https://arxiv.org/abs/2611.36377v1) — Mengukur harness tax pada agen GUI, yaitu pergeseran skor besar akibat perbedaan antarmuka aksi harness.

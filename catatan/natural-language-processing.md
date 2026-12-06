@@ -11,7 +11,7 @@ permalink: /catatan/natural-language-processing/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Kaitan:** Dekat dengan temu balik informasi dan representasi pengetahuan.
 - **Model:** [Large Language Model](/catatan/large-language-model/) dilatih untuk tugas bidang ini.
@@ -20,20 +20,20 @@ permalink: /catatan/natural-language-processing/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [Large Language Model](/catatan/large-language-model/); baca juga [Summarization](/catatan/summarization/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Artificial Intelligence](/catatan/artificial-intelligence/)
 - **Terkait:** [Summarization](/catatan/summarization/), [Chatbot](/catatan/chatbot/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Ensiklopedia:** [Natural language processing (Wikipedia)](https://en.wikipedia.org/wiki/Natural_language_processing) — Ensiklopedia tentang pemrosesan bahasa alami oleh komputer di irisan linguistik komputasional dan ilmu komputer.
 - **Ensiklopedia:** [Large language model (Wikipedia)](https://en.wikipedia.org/wiki/Large_language_model) — Ensiklopedia tentang LLM yang dilatih pada teks skala besar dan menjadi dasar chatbot modern.

@@ -11,7 +11,7 @@ permalink: /catatan/riset-ai-terbaru-arxiv-oktober-november-2026/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Memori Agen:** Pada [Self-Evolving Memory](/catatan/self-evolving-memory/), sedikitnya separuh peningkatan satu langkah yang diterima masih berada dalam derau evaluasi. [1]
 - **Otonomi Coding Agent:** [Boundary Contracts](/catatan/boundary-contracts/) menaikkan tambalan yang diterima secara ketat dari 9 menjadi 18 dari 40 tugas (studi pilot). [2]
@@ -23,21 +23,21 @@ permalink: /catatan/riset-ai-terbaru-arxiv-oktober-november-2026/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **[SafeWebWorld](/catatan/safewebworld/):** Dari 3.000 prediksi [World Model](/catatan/world-model/) web, 86,1% dinilai masuk akal, tetapi itu tidak menjamin keputusan keamanan yang benar. [8]
 - **[ActDiff](/catatan/actdiff/):** Mengurangi jejak finetuning saat inferensi memulihkan 54% penurunan akurasi MMStar pada BIOMED. [6]
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Artificial Intelligence](/catatan/artificial-intelligence/)
 - **Terkait:** [Riset AI arXiv 1-28 Oktober 2026](/catatan/riset-ai-arxiv-1-28-oktober-2026/), [Large Language Model](/catatan/large-language-model/), [AI Safety](/catatan/ai-safety/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **[1]:** [Where Self-Evolving Memory Systems Lose Their Gains: Failure Modes of the Evolution Loop](https://arxiv.org/abs/2611.39847) — Audit tiga asumsi dasar sistem memori berevolusi mandiri yang mengungkap penyebab stagnasi dan regresi lintas tugas.
 - **[2]:** [Toward Bounding Coding-Agent Autonomy in Software Maintenance: A Pilot Study of Boundary Contracts](https://arxiv.org/abs/2611.01265) — Usulan kontrak batas wewenang eksplisit sebelum pemeliharaan repositori agar coding agent tidak menyunting artefak terlarang.

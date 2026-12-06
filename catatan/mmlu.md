@@ -11,7 +11,7 @@ permalink: /catatan/mmlu/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Bidang:** Mulai matematika dasar, sejarah AS, ilmu komputer, hingga hukum.
 - **Turunan:** MMLU-Pro, MMMLU, dan MMLU-Redux.
@@ -20,20 +20,20 @@ permalink: /catatan/mmlu/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [Benchmark](/catatan/benchmark/); baca juga [HELM](/catatan/helm/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Benchmark](/catatan/benchmark/)
 - **Terkait:** [HELM](/catatan/helm/), [Large Language Model](/catatan/large-language-model/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Makalah:** [Measuring Massive Multitask Language Understanding](https://arxiv.org/abs/2009.03300) — MMLU: uji akurasi multitugas pada 57 bidang, dari matematika dasar hingga hukum.
 - **Ensiklopedia:** [MMLU (Wikipedia)](https://en.wikipedia.org/wiki/MMLU) — Ensiklopedia tentang MMLU sebagai benchmark populer LLM dan turunannya seperti MMLU-Pro dan MMLU-Redux.

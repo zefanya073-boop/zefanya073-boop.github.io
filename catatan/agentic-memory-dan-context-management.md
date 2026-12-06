@@ -11,7 +11,7 @@ permalink: /catatan/agentic-memory-dan-context-management/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Kelola Mandiri:** CTXAgent memberi model dua alat untuk memutuskan kapan dan apa yang dipadatkan. Sebagian besar model terkuat mampu melakukannya, dan skor umumnya tidak turun signifikan. [1]
 - **Compaction Terlatih:** MEMENTO (Qwen3-8B) menaikkan akurasi tanya jawab buku dari 36,9% ke 67,8% dengan maksimal 20 ribu token konteks melalui [Context Compaction](/catatan/context-compaction/). [2]
@@ -26,21 +26,21 @@ permalink: /catatan/agentic-memory-dan-context-management/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Kepatuhan Aturan:** ARCBench mendapati [Context Compaction](/catatan/context-compaction/) jarang menghapus aturan; kebanyakan pelanggaran terjadi saat aturan masih ada di riwayat. [8]
 - **Otorisasi:** Ringkasan buatan model dapat terbaca sebagai ucapan pengguna, sehingga melemahkan pertahanan [Prompt Injection](/catatan/prompt-injection/) yang menurunkan izin dari permintaan pengguna. [9]
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [AI Agent](/catatan/ai-agent/)
 - **Terkait:** [Self-Evolving Memory](/catatan/self-evolving-memory/), [Context Engineering](/catatan/context-engineering/), [Context Management](/catatan/context-management/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **[1]:** [CTXAgent - Self-Controlled Context Management of LLM Agents](https://arxiv.org/abs/2610.34425v1) — Menguji model yang mengelola konteksnya sendiri dengan dua alat untuk memutuskan kapan dan apa yang dipadatkan.
 - **[2]:** [MEMENTO: Learning Context Management for Long Context Processing Agents](https://arxiv.org/abs/2611.00244v1) — MEMENTO melatih model menulis catatan pemadatan yang efektif untuk agen pemroses konteks panjang.

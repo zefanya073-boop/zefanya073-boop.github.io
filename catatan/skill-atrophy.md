@@ -11,7 +11,7 @@ permalink: /catatan/skill-atrophy/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **AI:** Pengawasan manusia melemah karena kapasitas kognitifnya menurun.
 - **Penangkal:** Rancangan dan protokol organisasi dapat mendukung [Human Oversight](/catatan/human-oversight/).
@@ -21,20 +21,20 @@ permalink: /catatan/skill-atrophy/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [AI Agents Push Humans Out of the Loop](/catatan/ai-agents-push-humans-out-of-the-loop/); baca juga [Automation](/catatan/automation/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Human Oversight](/catatan/human-oversight/)
 - **Terkait:** [Automation](/catatan/automation/), [Human In The Loop](/catatan/human-in-the-loop/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Makalah:** [AI Agents Push Humans Out of the Loop](https://arxiv.org/abs/2608.23642) — Makalah posisi yang berargumen desain agen saat ini menggerus pengawasan manusia dan kapasitas kognitif pengawas.
 - **Konteks:** [Deskilling (Wikipedia)](https://en.wikipedia.org/wiki/Deskilling) — Ensiklopedia tentang deskilling, hilangnya tenaga kerja terampil akibat teknologi yang dioperasikan tenaga kurang terampil.

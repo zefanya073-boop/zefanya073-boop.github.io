@@ -11,7 +11,7 @@ permalink: /catatan/agentic-memory/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Episodik vs Semantik:** Memori episodik merekam pengalaman konkret, lalu dikonsolidasi menjadi memori semantik berupa pengetahuan abstrak.
 - **Taksonomi:** Survei 2026 membagi struktur memori menjadi semantik ringan, berbasis entitas/personal, episodik-reflektif, serta terstruktur-hierarkis.
@@ -24,21 +24,21 @@ permalink: /catatan/agentic-memory/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Dukungan Pelanggan:** Episode percakapan berulang dikonsolidasi menjadi aturan kebijakan semantik.
 - **Di Wiki Ini:** Dirujuk oleh [Agentic Memory dan Context Management](/catatan/agentic-memory-dan-context-management/) dan [Self-Evolving Memory](/catatan/self-evolving-memory/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [AI Agent](/catatan/ai-agent/)
 - **Terkait:** [Memory Poisoning](/catatan/memory-poisoning/), [Context Management](/catatan/context-management/), [Agentic Memory dan Context Management](/catatan/agentic-memory-dan-context-management/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Makalah:** [A-MEM](https://arxiv.org/abs/2502.12110v11) — A-MEM mengorganisasi memori agen LLM secara dinamis sebagai jaringan catatan tertaut ala Zettelkasten.
 - **Makalah:** [TIMA: Test-Time Internalization for Agentic Memory](https://arxiv.org/abs/2611.35707v1) — TIMA menginternalisasi pengalaman agen ke memori laten yang diperbarui saat uji.

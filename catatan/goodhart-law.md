@@ -11,7 +11,7 @@ permalink: /catatan/goodhart-law/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Asal:** Dinamai dari Charles Goodhart, ekonom Inggris, dari artikel kebijakan moneter 1975.
 - **RLHF:** Mengoptimalkan reward model berlebihan dapat menurunkan kinerja sebenarnya.
@@ -20,20 +20,20 @@ permalink: /catatan/goodhart-law/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [Reward Hacking](/catatan/reward-hacking/); baca juga [Specification Gaming](/catatan/specification-gaming/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Reward Hacking](/catatan/reward-hacking/)
 - **Terkait:** [Specification Gaming](/catatan/specification-gaming/), [Unhackable Proxy](/catatan/unhackable-proxy/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Ensiklopedia:** [Goodhart's law (Wikipedia)](https://en.wikipedia.org/wiki/Goodhart%27s_law) — Penjelasan adagium Charles Goodhart bahwa ukuran yang dijadikan target kendali cenderung kehilangan keandalannya.
 - **Makalah:** [Scaling Laws for Reward Model Overoptimization](https://arxiv.org/abs/2210.10760v1) — Pengukuran empiris penurunan kinerja sejati akibat optimasi berlebihan terhadap model reward proksi dalam RLHF.

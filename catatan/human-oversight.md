@@ -11,7 +11,7 @@ permalink: /catatan/human-oversight/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Masalah:** Desain agen saat ini dinilai menggerus pengawasan yang efektif.
 - **Usulan:** Kebutuhan pengawas harus setara penting dengan kapabilitas agen.
@@ -20,20 +20,20 @@ permalink: /catatan/human-oversight/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [AI Agent](/catatan/ai-agent/) dan [AI Agents Push Humans Out of the Loop](/catatan/ai-agents-push-humans-out-of-the-loop/); baca juga [Human In The Loop](/catatan/human-in-the-loop/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [AI Safety](/catatan/ai-safety/)
 - **Terkait:** [Human In The Loop](/catatan/human-in-the-loop/), [Skill Atrophy](/catatan/skill-atrophy/), [AI Agents Push Humans Out of the Loop](/catatan/ai-agents-push-humans-out-of-the-loop/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Makalah:** [AI Agents Push Humans Out of the Loop](https://arxiv.org/abs/2608.23642) — Makalah posisi yang berargumen desain agen saat ini menggerus pengawasan manusia dan kapasitas kognitif pengawas.
 - **Regulasi:** [EU AI Act, Article 14: Human Oversight](https://artificialintelligenceact.eu/article/14/) — Pasal 14 EU AI Act mewajibkan sistem AI berisiko tinggi dirancang agar dapat diawasi manusia secara efektif.

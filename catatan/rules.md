@@ -11,7 +11,7 @@ permalink: /catatan/rules/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Skenario:** Terdiri atas 14 skenario teks dengan aturan yang harus dipatuhi.
 - **Penilaian:** Tiap skenario memiliki fungsi evaluasi terprogram.
@@ -20,20 +20,20 @@ permalink: /catatan/rules/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [System Prompt](/catatan/system-prompt/); baca juga [Jailbreak](/catatan/jailbreak/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Benchmark](/catatan/benchmark/)
 - **Terkait:** [System Prompt](/catatan/system-prompt/), [Jailbreak](/catatan/jailbreak/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Makalah:** [Can LLMs Follow Simple Rules?](https://arxiv.org/abs/2311.04235) — RuLES menguji apakah LLM dapat mengikuti aturan sederhana dari pengembang dalam skenario terprogram.
 - **Konteks:** [The Instruction Hierarchy](https://arxiv.org/abs/2404.13208) — Melatih LLM memprioritaskan instruksi berprivilese agar tahan terhadap prompt injection dan jailbreak.

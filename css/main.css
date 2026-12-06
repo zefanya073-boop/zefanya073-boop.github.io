@@ -584,3 +584,4 @@ a:visited { color: #205caa; }
 .note-content th { background: #f7f7f9; font-weight: 600; }
 .note-content li { margin-bottom: 4px; }
 .note-content hr { border: 0; border-top: 1px solid #e8e8e8; }
+.note-content strong, .post-content strong { font-weight: 600; }

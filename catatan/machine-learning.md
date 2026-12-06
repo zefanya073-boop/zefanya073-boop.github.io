@@ -11,7 +11,7 @@ permalink: /catatan/machine-learning/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Fondasi:** Statistika dan optimasi matematis; model dilatih meminimalkan *loss* pada data latih, umumnya dengan *stochastic gradient descent*.
 - **Paradigma:** [Supervised Learning](/catatan/supervised-learning/) belajar dari data berlabel, [Unsupervised Learning](/catatan/unsupervised-learning/) mencari struktur tanpa label, dan [Reinforcement Learning](/catatan/reinforcement-learning/) belajar dari imbalan interaksi dengan lingkungan.
@@ -30,7 +30,7 @@ permalink: /catatan/machine-learning/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Visi Komputer:** ResNet memakai *residual learning* untuk melatih jaringan hingga 152 lapisan, delapan kali lebih dalam dari VGG, dan memenangi ImageNet 2015.
 - **Kendali dari Piksel:** DQN mempelajari kebijakan langsung dari piksel mentah dan mengungguli pakar manusia pada tiga game Atari 2600 (lihat [Deep Reinforcement Learning](/catatan/deep-reinforcement-learning/)).
@@ -38,14 +38,14 @@ permalink: /catatan/machine-learning/
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Artificial Intelligence](/catatan/artificial-intelligence/)
 - **Terkait:** [Deep Reinforcement Learning](/catatan/deep-reinforcement-learning/), [Large Language Model](/catatan/large-language-model/), [Computer Science](/catatan/computer-science/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **[1]:** [Machine learning (Wikipedia)](https://en.wikipedia.org/wiki/Machine_learning) — Ensiklopedia tentang ML sebagai algoritma statistik yang mempelajari pola data dan menggeneralisasi ke data baru.
 - **[2]:** [What is Machine Learning? (IBM)](https://www.ibm.com/think/topics/machine-learning) — Artikel IBM tentang ML sebagai cabang AI yang mempelajari pola data latih untuk inferensi akurat.

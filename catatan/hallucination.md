@@ -11,7 +11,7 @@ permalink: /catatan/hallucination/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Penyebab:** Pelatihan dan evaluasi memberi imbalan untuk menebak daripada mengakui ketidakpastian. [3]
 - **Saran Evaluasi:** Penskoran [Benchmark](/catatan/benchmark/) dominan perlu diubah agar tidak menghukum jawaban yang mengakui ketidakpastian. [3]
@@ -26,21 +26,21 @@ permalink: /catatan/hallucination/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Mitigasi Prompt:** Anthropic menyarankan mengizinkan model menjawab "tidak tahu", mengutip langsung dokumen, dan memverifikasi klaim dengan sitasi; lihat [Context Engineering](/catatan/context-engineering/). [2]
 - **Multimodal:** HalluWord menyediakan 91.869 respons dari enam [Vision-Language Model](/catatan/vision-language-model/) dengan anotasi halusinasi tingkat kata. [9]
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [AI Safety](/catatan/ai-safety/)
 - **Terkait:** [Large Language Model](/catatan/large-language-model/), [Retrieval-Augmented Generation](/catatan/retrieval-augmented-generation/), [LLM Judge](/catatan/llm-judge/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **[1]:** [Why language models hallucinate (OpenAI)](https://openai.com/index/why-language-models-hallucinate/) — Riset OpenAI yang menjelaskan halusinasi model bahasa dan bagaimana evaluasi yang lebih baik meningkatkan keandalan.
 - **[2]:** [Reduce hallucinations (Claude Platform Docs)](https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations) — Panduan Anthropic untuk menekan halusinasi dengan mengizinkan ketidakpastian, kutipan langsung, dan verifikasi sitasi.

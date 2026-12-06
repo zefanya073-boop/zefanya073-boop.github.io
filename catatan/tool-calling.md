@@ -11,7 +11,7 @@ permalink: /catatan/tool-calling/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Toolformer:** Menunjukkan LLM dapat belajar mandiri memutuskan API mana yang dipanggil, kapan dipanggil, serta argumen apa yang diteruskan ke keluaran.
 - **Model Teraugmentasi:** Survei *Augmented Language Models* memetakan pemanggilan alat (kalkulator, pencarian, penerjemah kode) sebagai cara mengatasi batas penalaran dan pengetahuan statis.
@@ -24,21 +24,21 @@ permalink: /catatan/tool-calling/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Loop Agen:** Dipakai dalam pola [ReAct](/catatan/react/) untuk menjalankan pencarian web, kueri basis data, dan eksekusi kode pada [Coding Agent](/catatan/coding-agent/).
 - **Di Wiki Ini:** Dirujuk oleh [MedPACT](/catatan/medpact/), [Model Context Protocol](/catatan/model-context-protocol/), dan [Perkembangan AI Agent November 2026](/catatan/perkembangan-ai-agent-november-2026/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [AI Agent](/catatan/ai-agent/)
 - **Terkait:** [ReAct](/catatan/react/), [Agent Harness](/catatan/agent-harness/), [Model Context Protocol](/catatan/model-context-protocol/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Makalah:** [Toolformer: Language Models Can Teach Themselves to Use Tools](https://arxiv.org/abs/2302.04761v1) — Toolformer: model bahasa belajar sendiri kapan dan bagaimana memanggil API eksternal secara self-supervised.
 - **Survei:** [Augmented Language Models: a Survey](https://arxiv.org/abs/2302.07842v1) — Survei model bahasa yang diperkuat kemampuan penalaran dan penggunaan alat eksternal.

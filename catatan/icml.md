@@ -11,7 +11,7 @@ permalink: /catatan/icml/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Posisi:** Tertua di antara tiga konferensi utama bersama [NeurIPS](/catatan/neurips/) dan [ICLR](/catatan/iclr/).
 - **Penyelenggara:** Diadakan oleh International [Machine Learning](/catatan/machine-learning/) Society.
@@ -19,20 +19,20 @@ permalink: /catatan/icml/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [NeurIPS](/catatan/neurips/); baca juga [ICLR](/catatan/iclr/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Machine Learning](/catatan/machine-learning/)
 - **Terkait:** [NeurIPS](/catatan/neurips/), [ICLR](/catatan/iclr/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Ensiklopedia:** [International Conference on Machine Learning (Wikipedia)](https://en.wikipedia.org/wiki/International_Conference_on_Machine_Learning) — Ensiklopedia tentang ICML, konferensi ML tahunan sejak 1980 dan yang tertua di antara tiga konferensi utama.
 - **Situs Resmi:** [ICML](https://icml.cc/) — Situs resmi ICML berisi informasi konferensi tahunan dan arsip tahun-tahun sebelumnya.

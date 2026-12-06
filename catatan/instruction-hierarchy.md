@@ -11,7 +11,7 @@ permalink: /catatan/instruction-hierarchy/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Masalah:** LLM kerap menyamakan prioritas [System Prompt](/catatan/system-prompt/) dengan teks tak tepercaya.
 - **Hasil:** Pelatihan pada GPT-3.5 meningkatkan ketangguhan secara drastis.
@@ -20,20 +20,20 @@ permalink: /catatan/instruction-hierarchy/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [Jailbreak](/catatan/jailbreak/) dan [Nevan](/catatan/nevan/); baca juga [System Prompt](/catatan/system-prompt/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [AI Security](/catatan/ai-security/)
 - **Terkait:** [System Prompt](/catatan/system-prompt/), [Prompt Injection](/catatan/prompt-injection/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Makalah:** [The Instruction Hierarchy: Training LLMs to Prioritize Privileged Instructions](https://arxiv.org/abs/2404.13208) — Melatih LLM memprioritaskan instruksi berprivilese agar tahan terhadap prompt injection dan jailbreak.
 - **Konteks:** [Can LLMs Follow Simple Rules?](https://arxiv.org/abs/2311.04235) — RuLES menguji apakah LLM dapat mengikuti aturan sederhana dari pengembang dalam skenario terprogram.

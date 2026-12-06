@@ -11,7 +11,7 @@ permalink: /catatan/reward-signal/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Peran:** Agen memilih tindakan di lingkungan dinamis untuk memaksimalkannya.
 - **Risiko:** Sinyal yang cacat membuka peluang [Reward Hacking](/catatan/reward-hacking/).
@@ -20,20 +20,20 @@ permalink: /catatan/reward-signal/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [Reinforcement Learning](/catatan/reinforcement-learning/); baca juga [Credit Assignment](/catatan/credit-assignment/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Reinforcement Learning](/catatan/reinforcement-learning/)
 - **Terkait:** [Credit Assignment](/catatan/credit-assignment/), [Unhackable Proxy](/catatan/unhackable-proxy/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Ensiklopedia:** [Reinforcement learning (Wikipedia)](https://en.wikipedia.org/wiki/Reinforcement_learning) — Ikhtisar reinforcement learning sebagai paradigma agen belajar mengambil tindakan untuk memaksimalkan sinyal reward di lingkungan dinamis.
 - **Makalah:** [Defining and Characterizing Reward Hacking](https://arxiv.org/abs/2209.13085) — Analisis formal penyimpangan antara reward proksi dan reward sejati yang memicu reward hacking dalam RL.

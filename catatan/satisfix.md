@@ -11,7 +11,7 @@ permalink: /catatan/satisfix/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Mekanisme Dua Tahap:** Agen diminta memaparkan kandidat pilihan serta rasionalnya secara eksplisit, lalu memeriksa kepatuhan tiap kandidat langsung terhadap syarat tugas.
 - **Peningkatan di DeepSWE:** Menaikkan Pass@1 agen dasar rata-rata 5,09% pada [DeepSWE](/catatan/deepswe/) dan mengungguli baseline terbaik sebesar 3,98%.
@@ -24,21 +24,21 @@ permalink: /catatan/satisfix/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Audit Solusi Coding Agent:** Cocok dipasang sebagai gerbang pemeriksaan sebelum patch final dikirimkan agar agen tidak mengambil jalan pintas yang menyimpang dari spesifikasi.
 - **Di Wiki Ini:** Dirujuk oleh [Eliciting and Mitigating Specification Satisficing in Coding Agents](/catatan/eliciting-and-mitigating-specification-satisficing-in-coding-agents/); baca juga [Specification Satisficing](/catatan/specification-satisficing/) dan [Self-Correction](/catatan/self-correction/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Specification Satisficing](/catatan/specification-satisficing/)
 - **Terkait:** [Self-Correction](/catatan/self-correction/), [Coding Agent](/catatan/coding-agent/), [Eliciting and Mitigating Specification Satisficing in Coding Agents](/catatan/eliciting-and-mitigating-specification-satisficing-in-coding-agents/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Makalah Utama:** [Eliciting and Mitigating Specification Satisficing in Coding Agents](https://arxiv.org/abs/2611.16289) — Mendefinisikan specification satisficing pada coding agent dan mengusulkan SatisFix untuk menguranginya.
 - **Benchmark:** [SWE-bench Pro](https://arxiv.org/abs/2509.16941v2) — SWE-Bench Pro: 1.865 masalah perangkat lunak tingkat perusahaan dari 41 repositori aktif.

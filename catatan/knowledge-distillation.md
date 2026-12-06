@@ -11,7 +11,7 @@ permalink: /catatan/knowledge-distillation/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Asal:** Makalah 2015 memampatkan pengetahuan ansambel model menjadi satu model yang lebih mudah diterapkan. [1]
 - **DistilBERT:** Ukuran BERT berkurang 40% dan kecepatan naik 60% dengan 97% kemampuan pemahaman bahasa dipertahankan. [2]
@@ -26,21 +26,21 @@ permalink: /catatan/knowledge-distillation/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Penalaran:** Pola penalaran DeepSeek-R1 dapat dipakai meningkatkan kemampuan model lebih kecil; lihat [Reasoning Model](/catatan/reasoning-model/). [8]
 - **Beda Pendekatan:** Distilasi melatih model lain, sedangkan [Quantization](/catatan/quantization/) menurunkan presisi bobot dan aktivasi. [4][9]
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Machine Learning](/catatan/machine-learning/)
 - **Terkait:** [Quantization](/catatan/quantization/), [Inference](/catatan/inference/), [Large Language Model](/catatan/large-language-model/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **[1]:** [Distilling the Knowledge in a Neural Network](https://arxiv.org/abs/1503.02531v1) — Makalah klasik yang memperkenalkan distilasi pengetahuan untuk memampatkan ansambel model besar ke satu model ringkas.
 - **[2]:** [DistilBERT](https://arxiv.org/abs/1910.01108v4) — Penerapan distilasi pada BERT yang menghasilkan model bahasa lebih kecil, lebih cepat, dan lebih ringan untuk inferensi terbatas.

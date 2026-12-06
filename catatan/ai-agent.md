@@ -11,7 +11,7 @@ permalink: /catatan/ai-agent/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Definisi Survei:** Agen dipandang sebagai entitas buatan yang mengindra lingkungan, mengambil keputusan, dan bertindak; survei 2026 menyebutnya gabungan model fondasi dengan penalaran, perencanaan, memori, dan penggunaan alat.
 - **Agen vs Workflow:** *Workflow* mengorkestrasi LLM dan alat lewat jalur kode yang sudah ditentukan, sedangkan agen mengarahkan proses dan pemakaian alatnya sendiri secara dinamis dalam loop umpan balik lingkungan.
@@ -31,7 +31,7 @@ permalink: /catatan/ai-agent/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Evaluasi Harian:** [ShellBench](/catatan/shellbench/) (53.100 rollout, 12 model, 5 harness) menemukan pilihan model menjelaskan 95,7% variansi tingkat lulus, sedangkan harness hanya 0,36%.
 - **Coding:** [Coding Agent](/catatan/coding-agent/) memakai loop agen untuk membaca, mengubah, dan menguji kode dalam [sandbox](/catatan/agent-sandboxing/).
@@ -39,14 +39,14 @@ permalink: /catatan/ai-agent/
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Artificial Intelligence](/catatan/artificial-intelligence/)
 - **Terkait:** [Large Language Model](/catatan/large-language-model/), [Agent Harness](/catatan/agent-harness/), [Goal-Directed Behavior](/catatan/goal-directed-behavior/), [Human Oversight](/catatan/human-oversight/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **[1]:** [AI agent (Wikipedia)](https://en.wikipedia.org/wiki/AI_agent) — Ensiklopedia yang mendefinisikan agen AI sebagai sistem otonom pengejar tujuan dan membedakan agen, harness, serta workflow.
 - **[2]:** [Building effective AI agents (Anthropic)](https://www.anthropic.com/engineering/building-effective-agents) — Panduan Anthropic yang membedakan workflow berjalur tetap dari agen yang mengarahkan prosesnya sendiri dan menganjurkan solusi paling sederhana.

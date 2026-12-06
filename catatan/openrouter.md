@@ -11,7 +11,7 @@ permalink: /catatan/openrouter/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Akses Terpadu:** Menyediakan satu titik akhir API dan kunci tunggal untuk memanggil ratusan model komersial maupun sumber terbuka dari banyak infrastruktur.
 - **Perutean & Failover:** Mendukung pengaturan prioritas penyedia (*provider routing*) serta *fallback* otomatis saat terjadi batas laju (*rate limit*) atau gangguan layanan.
@@ -24,21 +24,21 @@ permalink: /catatan/openrouter/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Integrasi Coding Agent:** Dipakai sebagai penyedia bawaan di [OpenCode](/catatan/opencode/) untuk berpindah model cepat atau mengatur fallback otomatis saat sesi coding panjang.
 - **Di Wiki Ini:** Dirujuk oleh [Nevan](/catatan/nevan/) dan [OpenCode](/catatan/opencode/); terkait keamanan [System Prompt](/catatan/system-prompt/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Large Language Model](/catatan/large-language-model/)
 - **Terkait:** [OpenCode](/catatan/opencode/), [System Prompt](/catatan/system-prompt/), [Inference](/catatan/inference/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Dokumentasi:** [OpenRouter Quickstart](https://openrouter.ai/docs/quickstart) — Panduan memulai OpenRouter untuk mengakses banyak model lewat satu API yang kompatibel.
 - **Dokumentasi:** [Provider Routing (OpenRouter)](https://openrouter.ai/docs/features/provider-routing) — Dokumentasi pengaturan perutean permintaan ke berbagai penyedia model, termasuk urutan dan fallback.

@@ -11,7 +11,7 @@ permalink: /catatan/chain-of-thought/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Prompting:** Delapan contoh cukup membuat model 540B mencapai SOTA di GSM8K saat itu.
 - **Kausalitas:** CRoS mengacak urutan langkah untuk mengukur peran kausal CoT.
@@ -20,21 +20,21 @@ permalink: /catatan/chain-of-thought/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [Reasoning Model](/catatan/reasoning-model/) dan [BELT](/catatan/belt/); baca juga [Few-Shot Learning](/catatan/few-shot-learning/).
 - **Self-Consistency:** Mengambil beberapa jalur penalaran lalu memilih jawaban yang paling konsisten meningkatkan akurasi CoT.
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Reasoning Model](/catatan/reasoning-model/)
 - **Terkait:** [Few-Shot Learning](/catatan/few-shot-learning/), [Interpretability](/catatan/interpretability/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Makalah:** [Chain-of-Thought Prompting](https://arxiv.org/abs/2201.11903) — Menunjukkan rangkaian langkah penalaran antara dalam prompt meningkatkan penalaran kompleks pada LLM besar.
 - **Makalah:** [CRoS](https://arxiv.org/abs/2610.42054) — CRoS memberi reward agar CoT benar-benar berkontribusi kausal pada jawaban akhir dalam pelatihan RLVR.

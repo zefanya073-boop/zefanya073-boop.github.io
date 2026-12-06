@@ -11,7 +11,7 @@ permalink: /catatan/unhackable-proxy/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Syarat:** Linearitas reward membuat sifat ini sangat ketat.
 - **Teori:** Untuk semua kebijakan stokastik, salah satu fungsi reward harus konstan.
@@ -20,20 +20,20 @@ permalink: /catatan/unhackable-proxy/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [Reward Hacking](/catatan/reward-hacking/); baca juga [Goodhart Law](/catatan/goodhart-law/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Reward Hacking](/catatan/reward-hacking/)
 - **Terkait:** [Goodhart Law](/catatan/goodhart-law/), [Reward Signal](/catatan/reward-signal/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Makalah:** [Defining and Characterizing Reward Hacking](https://arxiv.org/abs/2209.13085) — Definisi formal pertama reward hacking dan proxy yang tidak dapat diretas, beserta syarat keberadaannya.
 - **Konteks:** [Scaling Laws for Reward Model Overoptimization](https://arxiv.org/abs/2210.10760v1) — Mengukur hukum penskalaan optimasi berlebih reward model yang menurunkan kinerja sebenarnya sesuai Hukum Goodhart.

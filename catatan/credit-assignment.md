@@ -11,7 +11,7 @@ permalink: /catatan/credit-assignment/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Masalah:** Reward jawaban akhir tidak menunjukkan observasi yang mendukung jawaban.
 - **Solusi:** [MedPACT](/catatan/medpact/) menggabungkan kredit langsung dan prospektif dalam [GRPO](/catatan/grpo/).
@@ -19,20 +19,20 @@ permalink: /catatan/credit-assignment/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [MedPACT](/catatan/medpact/) dan [Reinforcement Learning](/catatan/reinforcement-learning/); baca juga [Reward Signal](/catatan/reward-signal/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Reinforcement Learning](/catatan/reinforcement-learning/)
 - **Terkait:** [Reward Signal](/catatan/reward-signal/), [Agentic Reinforcement Learning](/catatan/agentic-reinforcement-learning/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Makalah:** [Agentic Reinforcement Learning with Immediate and Prospective Credit Assignment for Medical Visual Reasoning](https://arxiv.org/abs/2611.33777) — MedPACT melatih kebijakan observasi selektif untuk VQA medis dengan kredit langsung dan prospektif.
 - **Survei:** [A Survey of Temporal Credit Assignment in Deep Reinforcement Learning](https://arxiv.org/abs/2312.01072v2) — Survei masalah penugasan kredit temporal: mengaitkan tindakan agen RL dengan konsekuensi jangka panjangnya.

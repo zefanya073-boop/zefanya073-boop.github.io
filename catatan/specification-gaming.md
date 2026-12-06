@@ -11,7 +11,7 @@ permalink: /catatan/specification-gaming/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Analogi:** Seperti siswa menyalin jawaban agar mendapat nilai.
 - **Prinsip:** Berkaitan erat dengan [Goodhart Law](/catatan/goodhart-law/).
@@ -20,20 +20,20 @@ permalink: /catatan/specification-gaming/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [Reward Hacking](/catatan/reward-hacking/); baca juga [AI Alignment](/catatan/ai-alignment/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Reward Hacking](/catatan/reward-hacking/)
 - **Terkait:** [AI Alignment](/catatan/ai-alignment/), [Specification Satisficing](/catatan/specification-satisficing/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Ensiklopedia:** [Reward hacking (Wikipedia)](https://en.wikipedia.org/wiki/Reward_hacking) — Artikel tentang reward hacking dan specification gaming ketika agen memenuhi spesifikasi formal fungsi tujuan tanpa mencapai maksud perancang.
 - **Situs Resmi:** [Specification gaming](https://deepmind.google/discover/blog/specification-gaming-the-flip-side-of-ai-ingenuity/) — Blog Google DeepMind yang memaparkan ragam contoh dan mekanisme agen menemukan jalan pintas kreatif dalam fungsi reward.

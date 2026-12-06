@@ -11,7 +11,7 @@ permalink: /catatan/graphrag/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Ekstraksi Graf Pengetahuan:** [Large Language Model](/catatan/large-language-model/) mengekstrak entitas, relasi, dan klaim dari korpus teks mentah untuk membentuk graf pengetahuan terstruktur.
 - **Komunitas Hierarkis:** Algoritma deteksi komunitas seperti Leiden mempartisi graf menjadi komunitas yang terjamin terhubung baik secara bertingkat, mengatasi cacat konektivitas pada Louvain.
@@ -31,7 +31,7 @@ permalink: /catatan/graphrag/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Microsoft GraphRAG:** Kerangka sumber terbuka modular untuk analisis korpus privat berskala besar yang menyediakan alur pengindeksan, penyetelan prompt, serta kueri lokal dan global.
 - **Ekosistem Basis Data Graf:** Paket `neo4j-graphrag-python` memadukan graf pengetahuan Neo4j dengan pencarian vektor untuk membangun jalur pengambilan hibrida di Python.
@@ -39,14 +39,14 @@ permalink: /catatan/graphrag/
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Retrieval-Augmented Generation](/catatan/retrieval-augmented-generation/)
 - **Terkait:** [Large Language Model](/catatan/large-language-model/), [Summarization](/catatan/summarization/), [Context Engineering](/catatan/context-engineering/), [Agentic Memory](/catatan/agentic-memory/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **[1]:** [From Local to Global: A Graph RAG Approach to Query-Focused Summarization](https://arxiv.org/abs/2404.16130) — Usulan GraphRAG dari Microsoft yang memadukan ekstraksi graf pengetahuan dan ringkasan komunitas hierarkis untuk menjawab kueri global lintas korpus.
 - **[2]:** [Graph Retrieval-Augmented Generation: A Survey](https://arxiv.org/abs/2408.08921) — Survei sistematis metodologi GraphRAG yang memetakan pengindeksan berbasis graf, pengambilan *subgraph*, dan pembangkitan jawaban untuk mengatasi keterbatasan RAG standar.

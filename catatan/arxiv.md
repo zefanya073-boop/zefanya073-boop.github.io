@@ -11,27 +11,27 @@ permalink: /catatan/arxiv/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Cakupan:** Meliputi fisika, matematika, biologi kuantitatif, statistika, ekonomi, dan [Computer Science](/catatan/computer-science/).
 - **Sejarah:** Dimulai 14 Agustus 1991 dan melampaui setengah juta artikel pada 3 Oktober 2008 sebagai [Open Access](/catatan/open-access/).
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **API:** [arXiv API](/catatan/arxiv-api/) menyediakan akses terprogram, seperti yang dipakai pada [Riset AI arXiv 1-28 Oktober 2026](/catatan/riset-ai-arxiv-1-28-oktober-2026/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Open Access](/catatan/open-access/)
 - **Terkait:** [Preprint](/catatan/preprint/), [Peer Review](/catatan/peer-review/), [NeurIPS](/catatan/neurips/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Ensiklopedia:** [arXiv (Wikipedia)](https://en.wikipedia.org/wiki/ArXiv) — Ikhtisar repositori arXiv sebagai penyimpan akses terbuka bagi preprint dan postprint ilmiah setelah moderasi.
 - **Situs:** [About arXiv](https://info.arxiv.org/about/index.html) — Halaman resmi arXiv mengenai sejarah, tata kelola, dewan penasihat, dan pedoman operasional layanan.

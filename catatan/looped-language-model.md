@@ -11,7 +11,7 @@ permalink: /catatan/looped-language-model/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Efisiensi:** Menskalakan kemampuan secara hemat parameter.
 - **Keamanan:** Keberhasilan [Jailbreak](/catatan/jailbreak/) dapat naik pada kedalaman lebih besar.
@@ -20,20 +20,20 @@ permalink: /catatan/looped-language-model/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [Jailbreak](/catatan/jailbreak/) dan [Riset AI arXiv 1-28 Oktober 2026](/catatan/riset-ai-arxiv-1-28-oktober-2026/); baca juga [SafeBridge](/catatan/safebridge/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Large Language Model](/catatan/large-language-model/)
 - **Terkait:** [SafeBridge](/catatan/safebridge/), [Transformer](/catatan/transformer/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Makalah:** [Safe at One Loop, Risky at Another](https://arxiv.org/abs/2610.10625v2) — Menunjukkan keselamatan LoopLM berbeda antar kedalaman rekuren sehingga perlu penyelarasan di setiap kedalaman.
 - **Konteks:** [Looped Transformers as Optimizers](https://arxiv.org/abs/2609.37379v1) — Mengkaji prinsip desain looped Transformer sebagai pengoptimal iteratif untuk penskalaan kedalaman.

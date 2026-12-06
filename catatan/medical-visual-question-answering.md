@@ -11,7 +11,7 @@ permalink: /catatan/medical-visual-question-answering/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Sifat:** Menggabungkan AI medis dengan tantangan visual question answering.
 - **MedPACT:** Melatih observasi selektif dengan [Agentic Reinforcement Learning](/catatan/agentic-reinforcement-learning/).
@@ -20,20 +20,20 @@ permalink: /catatan/medical-visual-question-answering/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Di Wiki Ini:** Dirujuk oleh [MedPACT](/catatan/medpact/); baca juga [Artificial Intelligence](/catatan/artificial-intelligence/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Vision-Language Model](/catatan/vision-language-model/)
 - **Terkait:** [MedPACT](/catatan/medpact/), [Artificial Intelligence](/catatan/artificial-intelligence/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Makalah:** [Medical Visual Question Answering: A Survey](https://arxiv.org/abs/2111.10056v3) — Survei VQA medis: dataset, metode, dan tantangan menjawab pertanyaan klinis atas citra medis.
 - **Makalah:** [MedPACT](https://arxiv.org/abs/2611.33777) — MedPACT melatih kebijakan observasi selektif untuk VQA medis dengan kredit langsung dan prospektif.

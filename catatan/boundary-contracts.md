@@ -11,7 +11,7 @@ permalink: /catatan/boundary-contracts/
 
 ---
 
-## Poin Utama
+## Poin Utama {#poin-utama}
 
 - **Definisi:** Deskripsi batas kerja per tugas pemeliharaan yang menyatakan bagaimana artefak repositori boleh terlibat, tanpa menetapkan cara implementasi.
 - **Peran:** Artefak ditandai editable, inspect-only, required, atau protected, misalnya lewat daftar must-edit dan must-not-edit.
@@ -21,21 +21,21 @@ permalink: /catatan/boundary-contracts/
 
 ---
 
-## Contoh / Penerapan
+## Contoh / Penerapan {#contoh-penerapan}
 
 - **Pemeliharaan:** Tes regresi dapat ditandai required walau tidak disebut permintaan, sedangkan controller API cukup inspect-only.
 - **Di Wiki Ini:** Dirujuk oleh [Riset AI Terbaru arXiv Oktober-November 2026](/catatan/riset-ai-terbaru-arxiv-oktober-november-2026/); baca juga [Specification Satisficing](/catatan/specification-satisficing/).
 
 ---
 
-## Keterkaitan Konsep
+## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [Coding Agent](/catatan/coding-agent/)
 - **Terkait:** [Specification Satisficing](/catatan/specification-satisficing/), [Human Oversight](/catatan/human-oversight/), [Agent Sandboxing](/catatan/agent-sandboxing/)
 
 ---
 
-## Sumber
+## Sumber {#sumber}
 
 - **Makalah:** [Toward Bounding Coding-Agent Autonomy](https://arxiv.org/abs/2611.01265) — Studi pilot kontrak batas yang menetapkan peran artefak repositori untuk membatasi wewenang coding agent.
 - **Makalah:** [Software Delegation Contracts](https://arxiv.org/abs/2606.17099) — Mengukur kemudahan tinjau pekerjaan coding agent yang didelegasikan melalui kontrak delegasi perangkat lunak.
