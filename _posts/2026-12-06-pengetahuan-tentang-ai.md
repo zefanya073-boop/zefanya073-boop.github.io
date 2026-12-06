@@ -8,7 +8,7 @@ Basis pengetahuan terkurasi berbahasa Indonesia yang merangkum konsep inti, arsi
 
 > **📊 Ringkasan Koleksi**
 >
-> **131 catatan** dalam **5 kategori** · **392 sumber primer terverifikasi** (565 rujukan) · **[📖 Lihat Daftar Sumber Lengkap](https://github.com/zefanya073-boop/Pengetahuan-AI/blob/main/Daftar-Sumber.md)**
+> **{{ site.pengetahuan_ai.catatan }} catatan** dalam **{{ site.pengetahuan_ai.kategori }} kategori** · **{{ site.pengetahuan_ai.sumber }} sumber primer terverifikasi** ({{ site.pengetahuan_ai.rujukan }} rujukan) · **[📖 Lihat Daftar Sumber Lengkap](https://github.com/zefanya073-boop/Pengetahuan-AI/blob/main/Daftar-Sumber.md)**
 
 ---
 

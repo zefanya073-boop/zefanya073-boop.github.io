@@ -7,7 +7,7 @@ hide_chrome: true
     <img class="hero-avatar" src="https://github.com/{{ site.github_username }}.png" alt="{{ site.github_username }}">
     <div class="hero-text">
       <h1 class="hero-name">YB</h1>
-      <p class="hero-bio">YB belajar dan menulis tentang kecerdasan buatan, dengan fokus pada AI agent, sistem multi-agen, dan keamanan AI. Ia mengelola <em>Pengetahuan Tentang AI</em>, basis pengetahuan berbahasa Indonesia dengan 131 catatan, dan membangun harness koordinasi multi-agen berbasis filesystem.</p>
+      <p class="hero-bio">YB belajar dan menulis tentang kecerdasan buatan, dengan fokus pada AI agent, sistem multi-agen, dan keamanan AI. Ia mengelola <em>Pengetahuan Tentang AI</em>, basis pengetahuan berbahasa Indonesia dengan {{ site.pengetahuan_ai.catatan }} catatan, dan membangun harness koordinasi multi-agen berbasis filesystem.</p>
       <p class="hero-links">
         <a href="https://github.com/{{ site.github_username }}">GitHub</a> &middot;
         <a href="{{ "/about/" | prepend: site.baseurl }}">About</a> &middot;
@@ -23,7 +23,7 @@ hide_chrome: true
     <p>
       Basis pengetahuan terkurasi berbahasa Indonesia yang merangkum konsep inti, arsitektur,
       keamanan, riset arXiv, dan benchmark di bidang kecerdasan buatan
-      (<strong>131 catatan</strong> dalam <strong>5 kategori</strong> · <strong>392 sumber primer terverifikasi</strong>).
+      (<strong>{{ site.pengetahuan_ai.catatan }} catatan</strong> dalam <strong>{{ site.pengetahuan_ai.kategori }} kategori</strong> · <strong>{{ site.pengetahuan_ai.sumber }} sumber primer terverifikasi</strong>).
     </p>
     <ul class="project-categories">
       <li><strong>AI Agent</strong> — agen otonom, memori, pengelolaan konteks, dan protokol (MCP, A2A)</li>
