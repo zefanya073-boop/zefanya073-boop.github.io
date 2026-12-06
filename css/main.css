@@ -90,8 +90,33 @@ a:visited {
 }
 
 /* Home Posts List */
+.featured-project {
+  margin-bottom: 36px;
+  padding-bottom: 28px;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.featured-project p {
+  margin-bottom: 14px;
+  color: #333;
+}
+
+.project-categories {
+  margin: 0 0 16px 22px;
+  color: #333;
+}
+
+.project-categories li {
+  margin-bottom: 6px;
+}
+
+.project-links {
+  margin-bottom: 0;
+  font-weight: 600;
+}
+
 .home h1 {
-  margin-bottom: 24px;
+  margin-bottom: 20px;
   font-size: 28px;
 }
 
