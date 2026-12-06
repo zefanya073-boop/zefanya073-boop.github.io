@@ -330,16 +330,16 @@ a:visited { color: #205caa; }
 
 .project + .project { margin-top: 24px; }
 
-.project-body h2 a { color: inherit; }
+.project-body h3 a { color: inherit; }
 
 /* Home: section headings, project titles, one-line post list */
-.home section > h1 {
+.home section > h2 {
   font-size: 22px;
   font-weight: 600;
   margin-bottom: 18px;
 }
 
-.project-body h2 {
+.project-body h3 {
   font-size: 17px;
   font-weight: 600;
   margin-bottom: 4px;
@@ -406,7 +406,7 @@ a:visited { color: #205caa; }
 
 .project-body { min-width: 0; }
 
-.project-body h2 { margin-top: 0; }
+.project-body h3 { margin-top: 0; }
 
 /* Syntax highlighting styles */
 /* ----------------------------------------------------------*/
@@ -585,3 +585,14 @@ a:visited { color: #205caa; }
 .note-content li { margin-bottom: 4px; }
 .note-content hr { border: 0; border-top: 1px solid #e8e8e8; }
 .note-content strong, .post-content strong { font-weight: 600; }
+
+/* Header seragam untuk halaman selain beranda */
+.site-header { border-top: 0; border-bottom: 1px solid #e8e8e8; min-height: 0; }
+.header-bar { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; padding-top: 14px; padding-bottom: 14px; }
+.header-brand { display: inline-flex; align-items: center; gap: 10px; font-size: 18px; font-weight: 600; color: #111; text-decoration: none; }
+.header-brand:hover { color: #2a7ae2; text-decoration: none; }
+.header-avatar { border-radius: 50%; }
+.header-nav { display: flex; align-items: center; gap: 16px; font-size: 15px; }
+.header-nav a { color: #555; }
+.header-nav a:hover { color: #2a7ae2; }
+.header-nav svg { vertical-align: -2px; }

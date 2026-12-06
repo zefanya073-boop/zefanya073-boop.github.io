@@ -9,6 +9,7 @@ github_username: zefanya073-boop
 # Build settings
 markdown: kramdown
 permalink: pretty
+plugins: [jekyll-sitemap]
 
 highlighter: rouge
 kramdown:

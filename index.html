@@ -4,7 +4,7 @@ hide_header: true
 ---
 <div class="home">
   <section class="profile-hero">
-    <img class="hero-avatar" src="https://github.com/{{ site.github_username }}.png" alt="{{ site.github_username }}">
+    <img class="hero-avatar" src="https://github.com/{{ site.github_username }}.png" alt="Foto profil YB">
     <div class="hero-text">
       <h1 class="hero-name">YB</h1>
       <p class="hero-bio">YB belajar dan menulis tentang kecerdasan buatan, dengan fokus pada AI agent, sistem multi-agen, dan keamanan AI. Ia mengelola <em>Pengetahuan Tentang AI</em>, basis pengetahuan berbahasa Indonesia dengan {{ site.pengetahuan_ai.catatan }} catatan, dan membangun harness koordinasi multi-agen berbasis filesystem.</p>
@@ -18,12 +18,12 @@ hide_header: true
   </section>
 
   <section class="featured-project" id="proyek">
-    <h1>Proyek</h1>
+    <h2>Proyek</h2>
 
     <div class="project">
-      <a href="{{ "/catatan/" | prepend: site.baseurl }}"><img class="project-thumb" src="{{ "/assets/projects/pengetahuan-ai.svg" | prepend: site.baseurl }}" alt="" width="120" height="120"></a>
+      <a href="{{ "/catatan/" | prepend: site.baseurl }}"><img class="project-thumb" src="{{ "/assets/projects/pengetahuan-ai.svg" | prepend: site.baseurl }}" alt="Ikon buku: Pengetahuan Tentang AI" width="120" height="120"></a>
       <div class="project-body">
-        <h2><a href="{{ "/catatan/" | prepend: site.baseurl }}">Pengetahuan Tentang AI</a></h2>
+        <h3><a href="{{ "/catatan/" | prepend: site.baseurl }}">Pengetahuan Tentang AI</a></h3>
         <p>
           Basis pengetahuan terkurasi berbahasa Indonesia tentang AI agent, keamanan AI, riset arXiv,
           machine learning, dan benchmark ({{ site.pengetahuan_ai.catatan }} catatan,
@@ -33,9 +33,9 @@ hide_header: true
     </div>
 
     <div class="project">
-      <a href="https://github.com/zefanya073-boop/multi-agent-harness-showcase"><img class="project-thumb" src="{{ "/assets/projects/multi-agent-harness.svg" | prepend: site.baseurl }}" alt="" width="120" height="120"></a>
+      <a href="https://github.com/zefanya073-boop/multi-agent-harness-showcase"><img class="project-thumb" src="{{ "/assets/projects/multi-agent-harness.svg" | prepend: site.baseurl }}" alt="Ikon jaringan agen: Multi-Agent Harness" width="120" height="120"></a>
       <div class="project-body">
-        <h2><a href="https://github.com/zefanya073-boop/multi-agent-harness-showcase">Decentralized Shared-Workspace Multi-Agent Harness</a></h2>
+        <h3><a href="https://github.com/zefanya073-boop/multi-agent-harness-showcase">Decentralized Shared-Workspace Multi-Agent Harness</a></h3>
         <p>
           Koordinasi multi-agen AI lewat <em>shared filesystem</em> lokal: klaim file, antrean tugas,
           penulisan aman, dan komunikasi antar-agen. Tanpa broker, 100% pustaka standar Python.
@@ -45,7 +45,7 @@ hide_header: true
   </section>
 
   <section id="tulisan">
-    <h1>Tulisan</h1>
+    <h2>Tulisan</h2>
 
     <ul class="posts">
       {% for post in site.posts %}
