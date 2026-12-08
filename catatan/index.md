@@ -7,7 +7,7 @@ Basis pengetahuan terkurasi berbahasa Indonesia yang merangkum konsep inti, arsi
 
 > **📊 Ringkasan Koleksi**
 >
-> **133 catatan** dalam **5 kategori** · **479 sumber primer terverifikasi** (696 rujukan) · **[📖 Lihat Daftar Sumber Lengkap](/catatan/daftar-sumber/)**
+> **133 catatan** dalam **5 kategori** · **481 sumber primer terverifikasi** (701 rujukan) · **[📖 Lihat Daftar Sumber Lengkap](/catatan/daftar-sumber/)**
 
 ---
 
@@ -16,6 +16,7 @@ Basis pengetahuan terkurasi berbahasa Indonesia yang merangkum konsep inti, arsi
 - **[Agent Harness](/catatan/agent-harness/)**
 - **[Agent Sandboxing](/catatan/agent-sandboxing/)**
 - **[Agent-to-Agent Protocol](/catatan/agent-to-agent-protocol/)**
+- **[Agentic Memory](/catatan/agentic-memory/)**
 - **[AI Agent](/catatan/ai-agent/)**
 - **[AI Safety](/catatan/ai-safety/)**
 - **[AI Security](/catatan/ai-security/)**
