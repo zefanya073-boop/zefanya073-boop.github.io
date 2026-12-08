@@ -7,7 +7,7 @@ Basis pengetahuan terkurasi berbahasa Indonesia yang merangkum konsep inti, arsi
 
 > **📊 Ringkasan Koleksi**
 >
-> **133 catatan** dalam **5 kategori** · **475 sumber primer terverifikasi** (683 rujukan) · **[📖 Lihat Daftar Sumber Lengkap](/catatan/daftar-sumber/)**
+> **133 catatan** dalam **5 kategori** · **477 sumber primer terverifikasi** (690 rujukan) · **[📖 Lihat Daftar Sumber Lengkap](/catatan/daftar-sumber/)**
 
 ---
 
@@ -36,6 +36,7 @@ Basis pengetahuan terkurasi berbahasa Indonesia yang merangkum konsep inti, arsi
 - **[Reasoning Model](/catatan/reasoning-model/)**
 - **[Reinforcement Learning](/catatan/reinforcement-learning/)**
 - **[Reward Hacking](/catatan/reward-hacking/)**
+- **[Specification Satisficing](/catatan/specification-satisficing/)**
 - **[Tool Calling](/catatan/tool-calling/)**
 
 ---
