@@ -7,7 +7,7 @@ Basis pengetahuan terkurasi berbahasa Indonesia yang merangkum konsep inti, arsi
 
 > **📊 Ringkasan Koleksi**
 >
-> **133 catatan** dalam **5 kategori** · **481 sumber primer terverifikasi** (701 rujukan) · **[📖 Lihat Daftar Sumber Lengkap](/catatan/daftar-sumber/)**
+> **133 catatan** dalam **5 kategori** · **483 sumber primer terverifikasi** (706 rujukan) · **[📖 Lihat Daftar Sumber Lengkap](/catatan/daftar-sumber/)**
 
 ---
 
@@ -30,6 +30,7 @@ Basis pengetahuan terkurasi berbahasa Indonesia yang merangkum konsep inti, arsi
 - **[Large Language Model](/catatan/large-language-model/)**
 - **[Local LLM](/catatan/local-llm/)**
 - **[Machine Learning](/catatan/machine-learning/)**
+- **[Memory Poisoning](/catatan/memory-poisoning/)**
 - **[Model Context Protocol](/catatan/model-context-protocol/)**
 - **[Multi-Agent System](/catatan/multi-agent-system/)**
 - **[On-Device AI](/catatan/on-device-ai/)**
