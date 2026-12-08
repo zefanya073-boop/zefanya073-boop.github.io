@@ -7,7 +7,7 @@ Basis pengetahuan terkurasi berbahasa Indonesia yang merangkum konsep inti, arsi
 
 > **📊 Ringkasan Koleksi**
 >
-> **133 catatan** dalam **5 kategori** · **467 sumber primer terverifikasi** (672 rujukan) · **[📖 Lihat Daftar Sumber Lengkap](/catatan/daftar-sumber/)**
+> **133 catatan** dalam **5 kategori** · **475 sumber primer terverifikasi** (683 rujukan) · **[📖 Lihat Daftar Sumber Lengkap](/catatan/daftar-sumber/)**
 
 ---
 
@@ -21,7 +21,9 @@ Basis pengetahuan terkurasi berbahasa Indonesia yang merangkum konsep inti, arsi
 - **[AI Security](/catatan/ai-security/)**
 - **[Artificial Intelligence](/catatan/artificial-intelligence/)**
 - **[Benchmark](/catatan/benchmark/)**
+- **[Boundary Contracts](/catatan/boundary-contracts/)**
 - **[Coding Agent](/catatan/coding-agent/)**
+- **[Context Compaction](/catatan/context-compaction/)**
 - **[GraphRAG](/catatan/graphrag/)**
 - **[Human Oversight](/catatan/human-oversight/)**
 - **[Large Language Model](/catatan/large-language-model/)**
