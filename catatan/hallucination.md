@@ -3,7 +3,7 @@ layout: note
 title: "Hallucination"
 permalink: /catatan/hallucination/
 ---
-*Status: `draft` · Diperbarui: 2026-12-01*
+*Status: `mature` · Diperbarui: 2026-12-01*
 
 > **💡 Inti**
 >
@@ -22,7 +22,7 @@ permalink: /catatan/hallucination/
 
 > **⚠️ Batasan / Risiko**
 >
-> Isi halusinasi terbaca semeyakinkan isi yang benar, sehingga pengguna sering tidak dapat membedakannya. [8]
+> Teknik prompt seperti mengizinkan jawaban "tidak tahu" dan verifikasi sitasi mengurangi halusinasi tetapi tidak menghilangkannya. [2]
 
 ---
 

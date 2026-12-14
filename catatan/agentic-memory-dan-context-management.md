@@ -3,16 +3,19 @@ layout: note
 title: "Agentic Memory dan Context Management"
 permalink: /catatan/agentic-memory-dan-context-management/
 ---
-*Status: `draft` · Diperbarui: 2026-12-01*
+*Status: `mature` · Diperbarui: 2026-12-01*
 
 > **💡 Inti**
 >
-> [Agentic Memory](/catatan/agentic-memory/) menyimpan dan memakai ulang pengalaman [AI Agent](/catatan/ai-agent/) lintas interaksi, sedangkan [Context Management](/catatan/context-management/) menentukan isi jendela konteks yang terbatas. Catatan ini merangkum abstrak sembilan makalah arXiv terpilih (25 Oktober–27 November 2026), bukan tinjauan menyeluruh.
+> [Agentic Memory](/catatan/agentic-memory/) menyimpan dan memakai ulang pengalaman [AI Agent](/catatan/ai-agent/) lintas interaksi, sedangkan [Context Management](/catatan/context-management/) menentukan isi jendela konteks yang terbatas. Catatan ini merangkum riset terbaru (Oktober–November 2026) beserta karya fondasional tentang konteks panjang dan memori jangka panjang.
 
 ---
 
 ## Poin Utama {#poin-utama}
 
+- **Fondasi Konteks Virtual:** MemGPT meminjam hierarki memori sistem operasi untuk memindahkan data antar tingkat memori, sehingga konteks efektif melampaui jendela konteks LLM. [10]
+- **Masalah Posisi:** Kinerja model turun signifikan saat informasi relevan berada di tengah konteks panjang, bahkan pada model konteks panjang. [12]
+- **Ukuran Memori Jangka Panjang:** LongMemEval menguji lima kemampuan memori asisten (ekstraksi, penalaran multi-sesi, temporal, pembaruan pengetahuan, abstain) dan mencatat penurunan akurasi 30% pada sistem komersial. [11]
 - **Kelola Mandiri:** CTXAgent memberi model dua alat untuk memutuskan kapan dan apa yang dipadatkan. Sebagian besar model terkuat mampu melakukannya, dan skor umumnya tidak turun signifikan. [1]
 - **Compaction Terlatih:** MEMENTO (Qwen3-8B) menaikkan akurasi tanya jawab buku dari 36,9% ke 67,8% dengan maksimal 20 ribu token konteks melalui [Context Compaction](/catatan/context-compaction/). [2]
 - **Compaction Masih Lossy:** CompAct-Bench menemukan akurasi tugas lanjutan tetap turun substansial, bahkan pada model frontier. [3]
@@ -36,7 +39,7 @@ permalink: /catatan/agentic-memory-dan-context-management/
 ## Keterkaitan Konsep {#keterkaitan-konsep}
 
 - **Induk:** [AI Agent](/catatan/ai-agent/)
-- **Terkait:** [Self-Evolving Memory](/catatan/self-evolving-memory/), [Context Engineering](/catatan/context-engineering/), [Context Management](/catatan/context-management/)
+- **Terkait:** [Agentic Memory](/catatan/agentic-memory/), [Self-Evolving Memory](/catatan/self-evolving-memory/), [Context Engineering](/catatan/context-engineering/), [Context Management](/catatan/context-management/)
 
 ---
 
@@ -51,6 +54,9 @@ permalink: /catatan/agentic-memory-dan-context-management/
 - **[7]:** [Ask, Forget, Repair: What Provenance-Gated Agent Memory Costs Across Six Language Models](https://arxiv.org/abs/2611.36401v1) — Mengukur biaya pertahanan memori berbasis asal-usul terhadap peracunan memori pada enam model bahasa.
 - **[8]:** [Do Agents Still Follow the Rules? Benchmarking Rule Compliance under Agent Context Compaction](https://arxiv.org/abs/2611.03223v1) — ARCBench mengukur kepatuhan aturan agen setelah pemadatan konteks dalam harness lengkap.
 - **[9]:** [LLM Agent Authorization Across Context Compaction](https://arxiv.org/abs/2611.32194v1) — Menunjukkan ringkasan pemadatan yang ditempatkan sebagai pesan pengguna merusak otorisasi berbasis permintaan seperti Progent.
+- **[10]:** [MemGPT: Towards LLMs as Operating Systems](https://arxiv.org/abs/2310.08560) — Mengusulkan manajemen konteks virtual terinspirasi hierarki memori sistem operasi untuk memberi konteks melampaui jendela LLM.
+- **[11]:** [LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory](https://arxiv.org/abs/2410.10813) — Benchmark 500 pertanyaan untuk lima kemampuan memori jangka panjang asisten obrolan, disertai kerangka indexing, retrieval, dan reading.
+- **[12]:** [Lost in the Middle: How Language Models Use Long Contexts](https://arxiv.org/abs/2307.03172) — Menunjukkan kinerja model paling tinggi saat informasi relevan di awal atau akhir konteks dan turun saat berada di tengah.
 
 ---
 

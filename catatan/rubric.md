@@ -3,25 +3,36 @@ layout: note
 title: "Rubric"
 permalink: /catatan/rubric/
 ---
-*Status: `draft` · Diperbarui: 2026-12-01*
+*Status: `mature` · Diperbarui: 2026-12-01*
 
 > **💡 Inti**
 >
-> Panduan penilaian berisi kriteria untuk menilai mutu jawaban. Terkait dengan [Benchmark](/catatan/benchmark/) dan [LLM Judge](/catatan/llm-judge/).
+> Panduan penilaian berisi kriteria eksplisit untuk menilai mutu jawaban. Dalam evaluasi LLM, rubrik dipakai oleh [LLM Judge](/catatan/llm-judge/) dan manusia, dan kini juga dijadikan sinyal reward untuk pelatihan.
 
 ---
 
 ## Poin Utama {#poin-utama}
 
-- **Bentuk:** Memuat kriteria, definisi mutu tiap tingkat, dan strategi penskoran.
-- **ShellBench:** Memakai 721 kriteria biner, 340 kebenaran dan 381 keamanan.
-- **Kaitan:** Lihat [LLM Judge](/catatan/llm-judge/) dan [Human Evaluation](/catatan/human-evaluation/).
-- **Juri Berbasis Rubrik:** Prometheus melatih LLM evaluator yang menilai jawaban berdasarkan rubrik skor kustom.
+- **Skala Besar:** HealthBench memuat 5.000 percakapan dengan 48.562 kriteria rubrik dari 262 dokter; o3 mencapai 60%. [1]
+- **Agen:** [ShellBench](/catatan/shellbench/) memakai 721 kriteria rubrik pada 90 tugas yang dinilai juri, 340 untuk kebenaran dan 381 untuk keamanan. [2]
+- **Juri Berbasis Rubrik:** Prometheus 13B mencapai korelasi Pearson 0,897 dengan manusia pada 45 rubrik khusus. [3]
+- **Rubrik sebagai Reward:** Rubrics as Rewards unggul hingga 31% relatif di HealthBench atas baseline juri Likert [4]; checklist dari juri AI memperbaiki kelima benchmark yang diuji. [5]
+
+| Penerapan | Isi | Sumber |
+|---|---|---|
+| **PaperBench** | 8.316 tugas bernilai untuk mereplikasi 20 makalah ICML 2024 | [6] |
+| **LLM-Rubric** | Sembilan pertanyaan rubrik memprediksi kepuasan pengguna | [7] |
+| **FLASK** | Penilaian per keterampilan untuk tiap instruksi | [8] |
+
+> **⚠️ Batasan / Risiko**
+>
+> Skor rubrik tetap bergantung pada juri: agen terbaik PaperBench hanya mencapai 21,0% dan belum melampaui baseline manusia [6], dan rubrik yang tidak lengkap dapat dieksploitasi bila dipakai sebagai reward.
 
 ---
 
 ## Contoh / Penerapan {#contoh-penerapan}
 
+- **Evaluasi Medis:** Rubrik dari dokter memungkinkan penilaian percakapan kesehatan terbuka. [1]
 - **Di Wiki Ini:** Dirujuk oleh [LLM Judge](/catatan/llm-judge/) dan [ShellBench](/catatan/shellbench/); baca juga [Human Evaluation](/catatan/human-evaluation/).
 
 ---
@@ -35,9 +46,14 @@ permalink: /catatan/rubric/
 
 ## Sumber {#sumber}
 
-- **Ensiklopedia:** [Rubric (academic) (Wikipedia)](https://en.wikipedia.org/wiki/Rubric_%28academic%29) — Ensiklopedia tentang rubrik sebagai panduan skor berisi kriteria, tingkat mutu, dan strategi penilaian.
-- **Makalah:** [ShellBench](https://arxiv.org/html/2611.32946v1) — ShellBench: 100 tugas harian dari lebih dari 10 juta permintaan pengguna untuk membandingkan konfigurasi model dan harness agen.
-- **Makalah:** [Prometheus: Inducing Fine-grained Evaluation Capability in Language Models](https://arxiv.org/abs/2310.08491) — Prometheus melatih LLM evaluator terbuka yang menilai jawaban panjang berdasarkan rubrik skor kustom.
+- **[1]:** [HealthBench](https://arxiv.org/abs/2505.08775) — 5.000 percakapan dengan 48.562 kriteria rubrik dari dokter.
+- **[2]:** [ShellBench](https://arxiv.org/html/2611.32946v1) — 721 kriteria rubrik, 381 di antaranya terkait keamanan.
+- **[3]:** [Prometheus](https://arxiv.org/abs/2310.08491) — Evaluator terbuka berbasis rubrik khusus.
+- **[4]:** [Rubrics as Rewards](https://arxiv.org/abs/2507.17746) — RL dengan rubrik sebagai reward di luar domain terverifikasi.
+- **[5]:** [Checklists Are Better Than Reward Models For Aligning Language Models](https://arxiv.org/abs/2507.18624) — Reward checklist (RLCF) memperbaiki lima benchmark.
+- **[6]:** [PaperBench](https://arxiv.org/abs/2504.01848) — Rubrik bertingkat untuk replikasi riset AI.
+- **[7]:** [LLM-Rubric](https://arxiv.org/abs/2501.00274) — Evaluasi otomatis multidimensi terkalibrasi (ACL 2024).
+- **[8]:** [FLASK](https://arxiv.org/abs/2307.10928) — Evaluasi berbutir halus berbasis keterampilan (ICLR 2024).
 
 ---
 

@@ -3,7 +3,7 @@ layout: note
 title: "Computer Use"
 permalink: /catatan/computer-use/
 ---
-*Status: `draft` · Diperbarui: 2026-12-01*
+*Status: `mature` · Diperbarui: 2026-12-01*
 
 > **💡 Inti**
 >
@@ -13,7 +13,7 @@ permalink: /catatan/computer-use/
 
 ## Poin Utama {#poin-utama}
 
-- **Awal:** Anthropic merilis beta publik pada 22 Oktober 2024; OpenAI menyusul dengan Computer-Using Agent (CUA) pada 23 Januari 2025. [1][2]
+- **Awal:** Anthropic merilis computer use sebagai beta publik bersama Claude 3.5 Sonnet yang diperbarui; OpenAI menyusul dengan Computer-Using Agent (CUA) pada 23 Januari 2025. [1][2]
 - **Cara Kerja:** Pada Claude, aplikasi menjalankan setiap panggilan dari 17 alat anggota, seperti screenshot dan klik, melalui [Tool Calling](/catatan/tool-calling/). [3]
 - **OSWorld:** [Benchmark](/catatan/benchmark/) 369 tugas komputer nyata dengan evaluasi berbasis eksekusi; CUA mencapai 38,1% saat rilis. [2][4]
 - **Lintas Platform:** Pada OS-Omni v1, agen terkuat mencapai 68,5%, masih di bawah rujukan manusia 77,3%. [5]

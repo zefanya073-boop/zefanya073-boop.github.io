@@ -3,7 +3,7 @@ layout: note
 title: "Knowledge Distillation"
 permalink: /catatan/knowledge-distillation/
 ---
-*Status: `draft` · Diperbarui: 2026-12-01*
+*Status: `mature` · Diperbarui: 2026-12-01*
 
 > **💡 Inti**
 >
@@ -28,7 +28,7 @@ permalink: /catatan/knowledge-distillation/
 
 ## Contoh / Penerapan {#contoh-penerapan}
 
-- **Penalaran:** Pola penalaran DeepSeek-R1 dapat dipakai meningkatkan kemampuan model lebih kecil; lihat [Reasoning Model](/catatan/reasoning-model/). [8]
+- **Penalaran:** DeepSeek-R1 menunjukkan penalaran dapat dipicu lewat RL murni, menjadikannya teacher penalaran yang kuat; lihat [Reasoning Model](/catatan/reasoning-model/). [8]
 - **Beda Pendekatan:** Distilasi melatih model lain, sedangkan [Quantization](/catatan/quantization/) menurunkan presisi bobot dan aktivasi. [4][9]
 
 ---

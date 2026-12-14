@@ -3,7 +3,7 @@ layout: note
 title: "Standar dan Praktik AI Agent 2026"
 permalink: /catatan/standar-dan-praktik-ai-agent-2026/
 ---
-*Status: `draft` · Diperbarui: 2026-12-01*
+*Status: `mature` · Diperbarui: 2026-12-01*
 
 > **💡 Inti**
 >

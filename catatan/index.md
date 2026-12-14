@@ -7,40 +7,147 @@ Basis pengetahuan terkurasi berbahasa Indonesia yang merangkum konsep inti, arsi
 
 > **📊 Ringkasan Koleksi**
 >
-> **133 catatan** dalam **5 kategori** · **483 sumber primer terverifikasi** (706 rujukan) · **[📖 Lihat Daftar Sumber Lengkap](/catatan/daftar-sumber/)**
+> **136 catatan** dalam **5 kategori** · **765 sumber primer terverifikasi** (1223 rujukan) · **[📖 Lihat Daftar Sumber Lengkap](/catatan/daftar-sumber/)**
 
 ---
 
 ## ⭐ Bacaan Utama (Mendalam) {#bacaan-utama-mendalam}
 
+- **[ActDiff](/catatan/actdiff/)**
+- **[Active Learning](/catatan/active-learning/)**
+- **[Adversarial Suffix](/catatan/adversarial-suffix/)**
 - **[Agent Harness](/catatan/agent-harness/)**
 - **[Agent Sandboxing](/catatan/agent-sandboxing/)**
 - **[Agent-to-Agent Protocol](/catatan/agent-to-agent-protocol/)**
 - **[Agentic Memory](/catatan/agentic-memory/)**
+- **[Agentic Memory dan Context Management](/catatan/agentic-memory-dan-context-management/)**
+- **[Agentic Reinforcement Learning](/catatan/agentic-reinforcement-learning/)**
 - **[AI Agent](/catatan/ai-agent/)**
+- **[AI Agents Push Humans Out of the Loop](/catatan/ai-agents-push-humans-out-of-the-loop/)**
+- **[AI Alignment](/catatan/ai-alignment/)**
+- **[AI For Science](/catatan/ai-for-science/)**
 - **[AI Safety](/catatan/ai-safety/)**
 - **[AI Security](/catatan/ai-security/)**
+- **[ANOVA](/catatan/anova/)**
 - **[Artificial Intelligence](/catatan/artificial-intelligence/)**
+- **[arXiv](/catatan/arxiv/)**
+- **[arXiv API](/catatan/arxiv-api/)**
+- **[Audio-Visual Question Answering](/catatan/audio-visual-question-answering/)**
+- **[Automation](/catatan/automation/)**
+- **[Autonomous Experiment](/catatan/autonomous-experiment/)**
+- **[BELT](/catatan/belt/)**
 - **[Benchmark](/catatan/benchmark/)**
 - **[Boundary Contracts](/catatan/boundary-contracts/)**
+- **[Capture The Flag](/catatan/capture-the-flag/)**
+- **[Chain-of-Thought](/catatan/chain-of-thought/)**
+- **[Chatbot](/catatan/chatbot/)**
+- **[Chatbot Arena](/catatan/chatbot-arena/)**
+- **[Claude Fable 5.2](/catatan/claude-fable-5-2/)**
 - **[Coding Agent](/catatan/coding-agent/)**
+- **[Computational Neuroscience](/catatan/computational-neuroscience/)**
+- **[Computer Science](/catatan/computer-science/)**
+- **[Computer Use](/catatan/computer-use/)**
 - **[Context Compaction](/catatan/context-compaction/)**
+- **[Context Engineering](/catatan/context-engineering/)**
+- **[Context Management](/catatan/context-management/)**
+- **[Credit Assignment](/catatan/credit-assignment/)**
+- **[Deep Reinforcement Learning](/catatan/deep-reinforcement-learning/)**
+- **[DeepSWE](/catatan/deepswe/)**
+- **[Distributional Shift](/catatan/distributional-shift/)**
+- **[Eliciting and Mitigating Specification Satisficing in Coding Agents](/catatan/eliciting-and-mitigating-specification-satisficing-in-coding-agents/)**
+- **[Evidence-View Gaming](/catatan/evidence-view-gaming/)**
+- **[Few-Shot Learning](/catatan/few-shot-learning/)**
+- **[GEPA](/catatan/gepa/)**
+- **[Goal-Directed Behavior](/catatan/goal-directed-behavior/)**
+- **[Goodhart Law](/catatan/goodhart-law/)**
+- **[GPT-6 Astra](/catatan/gpt-6-astra/)**
+- **[GPT-6.1 Sol](/catatan/gpt-6-1-sol/)**
 - **[GraphRAG](/catatan/graphrag/)**
+- **[GRPO](/catatan/grpo/)**
+- **[Hallucination](/catatan/hallucination/)**
+- **[HELM](/catatan/helm/)**
+- **[Human Evaluation](/catatan/human-evaluation/)**
+- **[Human In The Loop](/catatan/human-in-the-loop/)**
 - **[Human Oversight](/catatan/human-oversight/)**
+- **[Human-Computer Interaction](/catatan/human-computer-interaction/)**
+- **[ICLR](/catatan/iclr/)**
+- **[ICML](/catatan/icml/)**
+- **[In-Group Favoritism](/catatan/in-group-favoritism/)**
+- **[Inference](/catatan/inference/)**
+- **[Instruction Hierarchy](/catatan/instruction-hierarchy/)**
+- **[Interpretability](/catatan/interpretability/)**
+- **[Jailbreak](/catatan/jailbreak/)**
+- **[Jalur Belajar AI](/catatan/jalur-belajar-ai/)**
+- **[Keamanan Computer Use dan AI Agent](/catatan/keamanan-computer-use-dan-ai-agent/)**
+- **[Knowledge Distillation](/catatan/knowledge-distillation/)**
 - **[Large Language Model](/catatan/large-language-model/)**
+- **[Latent Memory](/catatan/latent-memory/)**
+- **[LLM Judge](/catatan/llm-judge/)**
 - **[Local LLM](/catatan/local-llm/)**
+- **[Looped Language Model](/catatan/looped-language-model/)**
 - **[Machine Learning](/catatan/machine-learning/)**
+- **[Medical Visual Question Answering](/catatan/medical-visual-question-answering/)**
+- **[MedPACT](/catatan/medpact/)**
 - **[Memory Poisoning](/catatan/memory-poisoning/)**
+- **[Mismatched Generalization](/catatan/mismatched-generalization/)**
+- **[Mixture of Experts](/catatan/mixture-of-experts/)**
+- **[MMLU](/catatan/mmlu/)**
 - **[Model Context Protocol](/catatan/model-context-protocol/)**
+- **[MT-Bench](/catatan/mt-bench/)**
 - **[Multi-Agent System](/catatan/multi-agent-system/)**
+- **[Natural Language Processing](/catatan/natural-language-processing/)**
+- **[NeurIPS](/catatan/neurips/)**
+- **[Nevan](/catatan/nevan/)**
 - **[On-Device AI](/catatan/on-device-ai/)**
+- **[Open Access](/catatan/open-access/)**
+- **[OpenCode](/catatan/opencode/)**
+- **[OpenRouter](/catatan/openrouter/)**
+- **[Out-Of-Distribution](/catatan/out-of-distribution/)**
+- **[Peer Review](/catatan/peer-review/)**
+- **[Perkembangan Agent Harness Desember 2026](/catatan/perkembangan-agent-harness-desember-2026/)**
+- **[Perkembangan AI Agent November 2026](/catatan/perkembangan-ai-agent-november-2026/)**
+- **[Phase Diagram](/catatan/phase-diagram/)**
+- **[Phasonaut](/catatan/phasonaut/)**
+- **[Preprint](/catatan/preprint/)**
+- **[Programming](/catatan/programming/)**
 - **[Prompt Injection](/catatan/prompt-injection/)**
+- **[Prompt Optimization](/catatan/prompt-optimization/)**
+- **[Prompt Optimization Makes Reward Hacking Legible](/catatan/prompt-optimization-makes-reward-hacking-legible/)**
+- **[Proximal Policy Optimization](/catatan/proximal-policy-optimization/)**
+- **[Quantization](/catatan/quantization/)**
+- **[ReAct](/catatan/react/)**
 - **[Reasoning Model](/catatan/reasoning-model/)**
 - **[Reinforcement Learning](/catatan/reinforcement-learning/)**
+- **[Reinforcement Learning From Human Feedback](/catatan/reinforcement-learning-from-human-feedback/)**
+- **[Retrieval-Augmented Generation](/catatan/retrieval-augmented-generation/)**
 - **[Reward Hacking](/catatan/reward-hacking/)**
+- **[Reward Signal](/catatan/reward-signal/)**
+- **[Riset AI arXiv 1-11 Desember 2026](/catatan/riset-ai-arxiv-1-11-desember-2026/)**
+- **[Riset AI arXiv 1-28 Oktober 2026](/catatan/riset-ai-arxiv-1-28-oktober-2026/)**
+- **[Riset AI Terbaru arXiv Oktober-November 2026](/catatan/riset-ai-terbaru-arxiv-oktober-november-2026/)**
+- **[Rubric](/catatan/rubric/)**
+- **[RuLES](/catatan/rules/)**
+- **[SafeBridge](/catatan/safebridge/)**
+- **[SafeWebWorld](/catatan/safewebworld/)**
+- **[SatisFix](/catatan/satisfix/)**
+- **[Self-Correction](/catatan/self-correction/)**
+- **[Self-Enhancement Bias](/catatan/self-enhancement-bias/)**
+- **[Self-Evolving Memory](/catatan/self-evolving-memory/)**
+- **[ShellBench](/catatan/shellbench/)**
+- **[Skill Atrophy](/catatan/skill-atrophy/)**
 - **[Specification Gaming](/catatan/specification-gaming/)**
 - **[Specification Satisficing](/catatan/specification-satisficing/)**
+- **[Spin System](/catatan/spin-system/)**
+- **[Standar dan Praktik AI Agent 2026](/catatan/standar-dan-praktik-ai-agent-2026/)**
+- **[Supervised Learning](/catatan/supervised-learning/)**
+- **[SWE-bench Pro](/catatan/swe-bench-pro/)**
+- **[System Prompt](/catatan/system-prompt/)**
 - **[Tool Calling](/catatan/tool-calling/)**
+- **[Transformer](/catatan/transformer/)**
+- **[Unhackable Proxy](/catatan/unhackable-proxy/)**
+- **[Unsupervised Learning](/catatan/unsupervised-learning/)**
+- **[Vision-Language Model](/catatan/vision-language-model/)**
+- **[World Model](/catatan/world-model/)**
 
 ---
 
@@ -52,7 +159,7 @@ Basis pengetahuan terkurasi berbahasa Indonesia yang merangkum konsep inti, arsi
 
 ## 🤖 AI Agent {#ai-agent}
 
-*26 catatan*
+*27 catatan*
 
 - **[Agent Harness](/catatan/agent-harness/)** — Perangkat lunak pembungkus model agen
 - **[Agent-to-Agent Protocol](/catatan/agent-to-agent-protocol/)** — Protokol komunikasi lintas agen AI
@@ -72,6 +179,7 @@ Basis pengetahuan terkurasi berbahasa Indonesia yang merangkum konsep inti, arsi
 - **[Multi-Agent System](/catatan/multi-agent-system/)** — Koordinasi beberapa agen AI
 - **[OpenCode](/catatan/opencode/)** — Coding agent sumber terbuka
 - **[OpenRouter](/catatan/openrouter/)** — Katalog akses beragam model
+- **[Perkembangan Agent Harness Desember 2026](/catatan/perkembangan-agent-harness-desember-2026/)** — Desain, keamanan, biaya, state harness terbaru
 - **[Perkembangan AI Agent November 2026](/catatan/perkembangan-ai-agent-november-2026/)** — Arsitektur, memori, alat, evaluasi agen terbaru
 - **[ReAct](/catatan/react/)** — Penalaran berselang tindakan
 - **[SatisFix](/catatan/satisfix/)** — Pereda specification satisficing
@@ -117,7 +225,7 @@ Basis pengetahuan terkurasi berbahasa Indonesia yang merangkum konsep inti, arsi
 
 ## 🔬 Riset & Arsitektur AI {#riset-arsitektur-ai}
 
-*41 catatan*
+*42 catatan*
 
 - **[ActDiff](/catatan/actdiff/)** — Diagnostik jejak finetuning VLM
 - **[AI For Science](/catatan/ai-for-science/)** — AI untuk penemuan ilmiah
@@ -154,6 +262,7 @@ Basis pengetahuan terkurasi berbahasa Indonesia yang merangkum konsep inti, arsi
 - **[Prompt Optimization](/catatan/prompt-optimization/)** — Optimasi instruksi alih-alih bobot
 - **[Reasoning Model](/catatan/reasoning-model/)** — LLM terlatih untuk penalaran bertahap
 - **[Retrieval-Augmented Generation](/catatan/retrieval-augmented-generation/)** — Pembangkitan dengan pengambilan dokumen
+- **[Riset AI arXiv 1-11 Desember 2026](/catatan/riset-ai-arxiv-1-11-desember-2026/)** — Sampel delapan makalah awal Desember
 - **[Riset AI arXiv 1-28 Oktober 2026](/catatan/riset-ai-arxiv-1-28-oktober-2026/)** — Sampel delapan makalah arXiv awal–akhir Oktober
 - **[Riset AI Terbaru arXiv Oktober-November 2026](/catatan/riset-ai-terbaru-arxiv-oktober-november-2026/)** — Sampel delapan makalah akhir Oktober–November
 - **[Spin System](/catatan/spin-system/)** — Model fisika kemagnetan

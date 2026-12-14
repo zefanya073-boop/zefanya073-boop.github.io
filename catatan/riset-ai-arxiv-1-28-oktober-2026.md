@@ -3,7 +3,7 @@ layout: note
 title: "Riset AI arXiv 1-28 Oktober 2026"
 permalink: /catatan/riset-ai-arxiv-1-28-oktober-2026/
 ---
-*Status: `draft` · Diperbarui: 2026-12-01*
+*Status: `mature` · Diperbarui: 2026-12-01*
 
 > **💡 Inti**
 >
@@ -18,7 +18,7 @@ permalink: /catatan/riset-ai-arxiv-1-28-oktober-2026/
 - **Context Engineering:** Semantic Layer, Multi-Agent Orchestration, dan Memory Compaction hanya menaikkan akurasi bila cocok dengan perilaku agen; pada agen tipe investigator justru dapat merugikan. [3]
 - **Skill Agen Kesehatan:** CausalEvo mencapai 60,00%, dibanding 55,83% (SkillOpt) dan 51,67% (tanpa skill) pada 120 kasus uji. [4]
 - **Penghentian Dini:** BELT memangkas token 41% (Qwen3-1.7B) dan 51% (OLMo-3-7B-Think) tanpa kehilangan akurasi, rata-rata lima benchmark matematika OOD. [5]
-- **Probing dan Steering:** Pola Logistic Regression unggul mendeteksi dan difference-of-means unggul mengarahkan berlaku untuk deception dan high-stakes, tetapi terbalik untuk Sycophancy. [6]
+- **Probing dan Steering:** Pada Llama-3.1-8B-Instruct, logistic regression unggul untuk mendeteksi dan difference-of-means unggul untuk mengarahkan perilaku deception dan high-stakes, tetapi pola ini berbalik pada sycophancy. [6]
 - **Generalisasi Komposisional:** Mengubah distribusi data latih menutup Compositionality Gap pada Transformer mirip GPT-2 dalam penalaran dua langkah terkontrol. [7]
 
 ---

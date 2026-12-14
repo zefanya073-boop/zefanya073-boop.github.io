@@ -3,30 +3,38 @@ layout: note
 title: "ReAct"
 permalink: /catatan/react/
 ---
-*Status: `draft` · Diperbarui: 2026-12-01*
+*Status: `mature` · Diperbarui: 2026-12-01*
 
 > **💡 Inti**
 >
-> Paradigma *Reasoning and Acting* yang menyelingi jejak penalaran eksplisit (*Thought*) dengan tindakan ke lingkungan (*Action*) dan pengamatan hasil (*Observation*) pada [Large Language Model](/catatan/large-language-model/). Pola ini menjadi fondasi loop eksekusi banyak [AI Agent](/catatan/ai-agent/) modern.
+> Paradigma *Reasoning and Acting* yang menyelingi jejak penalaran eksplisit (*Thought*) dengan tindakan ke lingkungan (*Action*) dan pengamatan hasilnya. ReAct menjadi pola dasar banyak [AI Agent](/catatan/ai-agent/) dan [Tool Calling](/catatan/tool-calling/).
 
 ---
 
 ## Poin Utama {#poin-utama}
 
-- **Sinergi Penalaran-Tindakan:** Jejak penalaran membantu menyusun rencana, melacak kemajuan, dan menangani pengecualian, sementara tindakan mengambil fakta eksternal yang nyata.
-- **Pengurangan Halusinasi:** Interaksi dengan lingkungan atau basis pengetahuan menekan [Hallucination](/catatan/hallucination/) dan perambatan kesalahan yang sering muncul pada [Chain-of-Thought](/catatan/chain-of-thought/) murni.
-- **Keterbacaan & Kendali:** Langkah berpikir dan panggilan alat yang eksplisit mempermudah evaluasi, audit, serta koreksi manusia (*human-in-the-loop*).
-- **Perluasan Reflektif:** Pola ReAct sering dipadukan dengan refleksi verbal seperti Reflexion untuk memperbaiki strategi antarcobaan lewat umpan balik lingkungan.
+- **Sinergi:** Penalaran membantu menyusun dan memperbarui rencana, sedangkan tindakan mengambil informasi dari sumber eksternal seperti API Wikipedia. [1]
+- **Hasil:** Dengan satu atau dua contoh dalam konteks, ReAct unggul 34% di ALFWorld dan 10% di WebShop atas metode imitasi dan RL, serta mengurangi halusinasi dibanding chain-of-thought di HotpotQA dan Fever. [1][2]
+- **Akar Penalaran:** Chain-of-thought dengan delapan contoh membuat model 540B mencapai akurasi terbaik di GSM8K. [3]
+- **Perluasan:** Reflexion menambah refleksi verbal di memori episodik dan mencapai 91% pass@1 di HumanEval [4]; Tree of Thoughts menaikkan keberhasilan Game of 24 dari 4% menjadi 74%. [5]
+
+| Lingkungan & Kerabat | Isi | Sumber |
+|---|---|---|
+| **HotpotQA** | 113 ribu tanya-jawab multi-langkah | [6] |
+| **ALFWorld** | Kebijakan teks yang dijalankan di lingkungan visual | [7] |
+| **WebShop** | 1,18 juta produk; agen terbaik 29%, pakar manusia 59% | [8] |
+| **Toolformer** | Model belajar sendiri kapan memanggil API | [9] |
+| **WebGPT** | Menjawab dengan menjelajah web dan mengutip sumber | [10] |
 
 > **⚠️ Batasan / Risiko**
 >
-> Loop berulang memperpanjang jendela konteks dan biaya token, serta dapat terjebak pengulangan tindakan tanpa henti jika tidak dibatasi [Agent Harness](/catatan/agent-harness/).
+> Agen berbasis ReAct masih jauh di bawah manusia pada tugas web realistis seperti WebShop [8], dan loop panjang memerlukan batasan dari [Agent Harness](/catatan/agent-harness/).
 
 ---
 
 ## Contoh / Penerapan {#contoh-penerapan}
 
-- **Pencarian & Pengambilan Keputusan:** Pada evaluasi asli, ReAct melampaui metode penalaran saja pada tanya jawab multi-langkah (HotpotQA) dan tugas interaktif (ALFWorld, WebShop).
+- **Agen Pencarian:** Pola Thought–Action–Observation dipakai agen yang mencari dan mengutip informasi. [1][10]
 - **Di Wiki Ini:** Menjadi pola inti [AI Agent](/catatan/ai-agent/) dan [Tool Calling](/catatan/tool-calling/); lihat juga [Chain-of-Thought](/catatan/chain-of-thought/) dan [Self-Correction](/catatan/self-correction/).
 
 ---
@@ -40,10 +48,16 @@ permalink: /catatan/react/
 
 ## Sumber {#sumber}
 
-- **Makalah Utama:** [ReAct: Synergizing Reasoning and Acting in Language Models](https://arxiv.org/abs/2210.03629) — Memperkenalkan ReAct yang menyelingi jejak penalaran dan tindakan agar LLM dapat merencanakan sekaligus mengambil informasi dari lingkungan.
-- **Halaman Proyek:** [ReAct Project Page](https://react-lm.github.io/) — Halaman proyek ReAct berisi ringkasan metode, contoh, dan tautan kode.
-- **Makalah Terkait:** [Reflexion: Language Agents with Verbal Reinforcement Learning](https://arxiv.org/abs/2303.11366) — Reflexion: agen bahasa belajar dari kesalahan lewat refleksi verbal yang disimpan di memori.
-- **Survei:** [A Survey on Large Language Model based Autonomous Agents](https://arxiv.org/abs/2308.11432) — Survei agen otonom berbasis LLM yang membahas konstruksi, penerapan, dan evaluasinya.
+- **[1]:** [ReAct: Synergizing Reasoning and Acting in Language Models](https://arxiv.org/abs/2210.03629) — Menyelingi penalaran dan tindakan pada LLM.
+- **[2]:** [ReAct Project Page](https://react-lm.github.io/) — Ringkasan metode dan hasil ReAct.
+- **[3]:** [Chain-of-Thought Prompting Elicits Reasoning in Large Language Models](https://arxiv.org/abs/2201.11903) — Contoh penalaran bertahap meningkatkan penalaran LLM.
+- **[4]:** [Reflexion](https://arxiv.org/abs/2303.11366) — Agen bahasa belajar dari refleksi verbal.
+- **[5]:** [Tree of Thoughts](https://arxiv.org/abs/2305.10601) — Pencarian pohon atas "pikiran" antara.
+- **[6]:** [HotpotQA](https://arxiv.org/abs/1809.09600) — Dataset tanya-jawab multi-langkah.
+- **[7]:** [ALFWorld](https://arxiv.org/abs/2010.03768) — Menyelaraskan lingkungan teks dan embodied.
+- **[8]:** [WebShop](https://arxiv.org/abs/2207.01206) — Lingkungan belanja web simulasi untuk agen bahasa.
+- **[9]:** [Toolformer](https://arxiv.org/abs/2302.04761) — Model bahasa belajar sendiri memakai alat.
+- **[10]:** [WebGPT](https://arxiv.org/abs/2112.09332) — Tanya-jawab berbantuan peramban dengan umpan balik manusia.
 
 ---
 

@@ -3,30 +3,38 @@ layout: note
 title: "Latent Memory"
 permalink: /catatan/latent-memory/
 ---
-*Status: `draft` · Diperbarui: 2026-12-01*
+*Status: `mature` · Diperbarui: 2026-12-01*
 
 > **💡 Inti**
 >
-> Representasi memori pengalaman [AI Agent](/catatan/ai-agent/) dalam ruang laten (vektor atau bobot saraf) yang ringkas tanpa memenuhi jendela konteks teks mentah. Pendekatan ini melengkapi [Agentic Memory](/catatan/agentic-memory/) berbasis dokumen dan mendukung [Context Management](/catatan/context-management/).
+> Representasi memori pengalaman [AI Agent](/catatan/ai-agent/) atau konteks panjang dalam ruang laten (vektor, token ringkas, atau bobot saraf), bukan sebagai teks mentah di jendela konteks. Pendekatan ini melengkapi [Agentic Memory](/catatan/agentic-memory/) berbasis teks.
 
 ---
 
 ## Poin Utama {#poin-utama}
 
-- **TIMA:** Memperbarui representasi memori laten secara bertahap dari trajektori agen selama interaksi berlangsung.
-- **Titans:** Modul memori saraf jangka panjang yang belajar menghafal dan mengingat konteks historis saat waktu [Inference](/catatan/inference/).
-- **Kompresi & Kolam Memori:** MemoryLLM menyimpan informasi jangka panjang dalam kolam parameter laten terpisah, sedangkan Infini-attention memadukan memori terkompresi langsung ke mekanisme atensi [Transformer](/catatan/transformer/).
-- **Efisiensi Konteks:** Mengurangi biaya token dan latensi pengambilan dibanding menyimpan seluruh transkrip percakapan sebagai teks.
+- **TIMA:** Agen memperbarui memori laten saat interaksi lewat Internalizer Bank; di delapan benchmark ia unggul hingga 50,8% atas A-Mem dan 4,47–15,96% atas MemGen dan Titans. [1]
+- **Titans:** Modul memori saraf jangka panjang yang belajar menghafal saat uji dan berskala melampaui 2 juta token konteks. [2]
+- **Kolam Memori:** MemoryLLM menambahkan kolam memori laten berukuran tetap yang memperbarui diri tanpa penurunan kinerja setelah hampir sejuta pembaruan. [3]
+- **Memori Kompresif:** Infini-attention memadukan memori kompresif ke atensi dan diuji pada pengambilan passkey sepanjang 1 juta token. [4]
+
+| Pendekatan | Bentuk Memori | Sumber |
+|---|---|---|
+| **MemGPT** | Manajemen konteks virtual antar-tingkat memori | [5] |
+| **Memorizing Transformers** | Memori kNN pasangan key-value hingga 262 ribu token | [6] |
+| **Recurrent Memory Transformer** | Token memori yang diteruskan antarsegmen | [7] |
+| **Gist Tokens** | Kompresi prompt hingga 26 kali | [8] |
+| **AutoCompressors** | Vektor ringkasan sebagai soft prompt | [9] |
 
 > **⚠️ Batasan / Risiko**
 >
-> Memori laten sulit diaudit atau disunting secara eksplisit oleh manusia dibanding memori teks, sehingga berisiko menurunkan [Interpretability](/catatan/interpretability/) dan memicu degradasi saat pembaruan berulang.
+> Memori laten tidak dapat dibaca langsung seperti teks, sehingga lebih sulit diaudit dan disunting dibanding memori teks seperti MemGPT [5]; lihat [Interpretability](/catatan/interpretability/).
 
 ---
 
 ## Contoh / Penerapan {#contoh-penerapan}
 
-- **Agen Jangka Panjang:** Memungkinkan [AI Agent](/catatan/ai-agent/) mempertahankan pola pengalaman lintas tugas tanpa terus-menerus menjalankan [Context Compaction](/catatan/context-compaction/).
+- **Agen Jangka Panjang:** Pengalaman lintas tugas diinternalisasi tanpa terus-menerus menjalankan [Context Compaction](/catatan/context-compaction/). [1]
 - **Di Wiki Ini:** Dirujuk oleh [Agentic Memory dan Context Management](/catatan/agentic-memory-dan-context-management/); bandingkan dengan [Self-Evolving Memory](/catatan/self-evolving-memory/) dan [GraphRAG](/catatan/graphrag/).
 
 ---
@@ -40,10 +48,15 @@ permalink: /catatan/latent-memory/
 
 ## Sumber {#sumber}
 
-- **Makalah:** [TIMA](https://arxiv.org/abs/2611.35707v1) — TIMA menginternalisasi pengalaman agen ke memori laten yang diperbarui saat uji.
-- **Makalah:** [Titans: Learning to Memorize at Test Time](https://arxiv.org/abs/2501.00663v1) — Titans menambahkan modul memori jangka panjang neural yang belajar menghafal saat uji di samping attention.
-- **Makalah:** [MemoryLLM: Towards Self-Updatable Large Language Models](https://arxiv.org/abs/2402.04624) — MemoryLLM membangun model dengan parameter memori yang dapat memperbarui diri untuk menyerap pengetahuan baru.
-- **Makalah:** [Leave No Context Behind: Efficient Infinite Context Transformers with Infini-attention](https://arxiv.org/abs/2404.07143) — Infini-attention menggabungkan memori kompresif ke attention agar Transformer menangani masukan sangat panjang dengan memori terbatas.
+- **[1]:** [TIMA: Test-Time Internalization for Agentic Memory](https://arxiv.org/abs/2611.35707v1) — Agen memperbarui memori laten saat uji, unggul hingga 50,8% atas A-Mem di delapan benchmark.
+- **[2]:** [Titans: Learning to Memorize at Test Time](https://arxiv.org/abs/2501.00663v1) — Modul memori saraf jangka panjang yang berskala melampaui 2 juta token konteks.
+- **[3]:** [MemoryLLM: Towards Self-Updatable Large Language Models](https://arxiv.org/abs/2402.04624) — Kolam memori laten berukuran tetap yang tetap stabil setelah hampir sejuta pembaruan.
+- **[4]:** [Leave No Context Behind](https://arxiv.org/abs/2404.07143) — Infini-attention dengan memori kompresif, diuji pada passkey 1 juta token dan ringkasan buku 500 ribu token.
+- **[5]:** [MemGPT: Towards LLMs as Operating Systems](https://arxiv.org/abs/2310.08560) — Manajemen konteks virtual yang memindahkan data antar-tingkat memori.
+- **[6]:** [Memorizing Transformers](https://arxiv.org/abs/2203.08913) — Pencarian kNN ke memori pasangan key-value, kinerja naik hingga 262 ribu token.
+- **[7]:** [Recurrent Memory Transformer](https://arxiv.org/abs/2207.06881) — Transformer rekuren tingkat segmen dengan token memori.
+- **[8]:** [Learning to Compress Prompts with Gist Tokens](https://arxiv.org/abs/2304.08467) — Kompresi prompt hingga 26 kali dengan pengurangan FLOPs hingga 40%.
+- **[9]:** [Adapting Language Models to Compress Contexts](https://arxiv.org/abs/2305.14788) — AutoCompressors memampatkan konteks panjang menjadi vektor ringkasan.
 
 ---
 

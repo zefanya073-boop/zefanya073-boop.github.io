@@ -3,7 +3,7 @@ layout: note
 title: "Perkembangan AI Agent November 2026"
 permalink: /catatan/perkembangan-ai-agent-november-2026/
 ---
-*Status: `draft` · Diperbarui: 2026-12-01*
+*Status: `mature` · Diperbarui: 2026-12-01*
 
 > **💡 Inti**
 >
@@ -29,7 +29,7 @@ permalink: /catatan/perkembangan-ai-agent-november-2026/
 ## Contoh / Penerapan {#contoh-penerapan}
 
 - **Ketergantungan Skill:** Pada kontrak proxy ClawShiftBench, rata-rata keberhasilan [AI Agent](/catatan/ai-agent/) 0,413 tanpa skill, 0,418 dengan skill salah, dan 0,988 dengan skill benar. [8]
-- **Lintas Harness:** Evaluasi lintas [Agent Harness](/catatan/agent-harness/) penting karena harness mengubah cara model bertindak. [6]
+- **Lintas Harness:** Rata-rata harness pengguna akhir berkinerja hampir sama dengan harness polos, tetapi tidak ada harness yang selalu terbaik dan beberapa pasangan model-harness menunjukkan untung-rugi besar; pasangan terkuat mencapai keberhasilan 70,0%. [6]
 
 ---
 

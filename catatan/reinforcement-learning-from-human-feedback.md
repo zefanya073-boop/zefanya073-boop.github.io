@@ -3,7 +3,7 @@ layout: note
 title: "Reinforcement Learning From Human Feedback"
 permalink: /catatan/reinforcement-learning-from-human-feedback/
 ---
-*Status: `draft` · Diperbarui: 2026-12-01*
+*Status: `mature` · Diperbarui: 2026-12-01*
 
 > **💡 Inti**
 >
