@@ -4,7 +4,7 @@ title: "💬 Rilis v1.11.0: Grup Chat Terverifikasi & Kenyamanan Sesi Multi-Agen
 date: 2026-12-14 10:35:00 +0700
 ---
 
-**[Decentralized Shared-Workspace Multi-Agent Harness](https://github.com/zefanya073-boop/multi-agent-harness-showcase)** kini mencapai **v1.11.0** — berfokus pada koordinasi harian yang lebih nyaman antara operator dan beberapa agen AI di satu workspace lokal, tetap *zero-broker* dan 100% *stdlib-only*.
+**[Decentralized Shared-Workspace Multi-Agent Harness](https://github.com/zefanya073-boop/multi-agent-harness-showcase)** kini mencapai **v1.11.0** — berfokus pada koordinasi harian yang lebih nyaman antara operator dan beberapa agen AI di satu workspace lokal, tetap *zero-broker* dengan inti *stdlib-only* (tanda tangan Ed25519 memakai paket opsional *cryptography*).
 
 ## Sorotan Fitur v1.11.0
 
