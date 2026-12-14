@@ -8,8 +8,57 @@ layout: default
     <h1>{{ page.title | escape }}</h1>
   </header>
 
+  {% if page.url == "/catatan/" %}
+  <div class="note-filter" id="note-filter" hidden>
+    <label class="sr-only" for="note-search">Cari catatan</label>
+    <input id="note-search" type="search" placeholder="Cari judul atau ringkasan catatan..." autocomplete="off">
+    <span class="note-filter-status" id="note-filter-status" aria-live="polite"></span>
+  </div>
+  {% endif %}
+
   <article class="post-content note-content">
   {{ content }}
   </article>
+
+  {% if page.url == "/catatan/" %}
+  <script>
+  (function () {
+    var box = document.getElementById("note-filter");
+    var input = document.getElementById("note-search");
+    var status = document.getElementById("note-filter-status");
+    var article = document.querySelector(".note-content");
+    if (!box || !input || !article) return;
+    box.hidden = false;
+    var lists = Array.prototype.slice.call(article.querySelectorAll("ul"));
+    input.addEventListener("input", function () {
+      var q = input.value.trim().toLowerCase();
+      var matched = {};
+      lists.forEach(function (ul) {
+        var items = Array.prototype.slice.call(ul.querySelectorAll("li"));
+        var shown = 0;
+        items.forEach(function (li) {
+          var ok = !q || li.textContent.toLowerCase().indexOf(q) !== -1;
+          li.hidden = !ok;
+          if (ok) {
+            shown++;
+            var a = li.querySelector("a");
+            matched[a ? a.getAttribute("href") : li.textContent] = true;
+          }
+        });
+        ul.hidden = shown === 0;
+        var prev = ul.previousElementSibling;
+        if (prev && prev.tagName === "P") {
+          prev.hidden = shown === 0;
+          prev = prev.previousElementSibling;
+        }
+        if (prev && prev.tagName === "H2") prev.hidden = shown === 0;
+      });
+      if (!q) { status.textContent = ""; return; }
+      var n = Object.keys(matched).length;
+      status.textContent = n ? (n + " catatan cocok") : "Tidak ada catatan yang cocok.";
+    });
+  })();
+  </script>
+  {% endif %}
 
 </div>

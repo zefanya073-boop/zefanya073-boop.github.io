@@ -598,3 +598,9 @@ a:visited { color: #205caa; }
 .header-nav svg { vertical-align: -2px; }
 .header-bar:before, .header-bar:after { display: none; }
 .page h1 { font-size: 32px; letter-spacing: -1px; margin-bottom: 15px; }
+
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; }
+.note-filter { margin: 0 0 18px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.note-filter input { flex: 1 1 240px; max-width: 420px; padding: 8px 12px; font-size: 15px; border: 1px solid #d0d7de; border-radius: 6px; background: #fff; color: #111; }
+.note-filter input:focus { outline: none; border-color: #2a7ae2; }
+.note-filter-status { font-size: 14px; color: #666; }
