@@ -604,3 +604,8 @@ a:visited { color: #205caa; }
 .note-filter input { flex: 1 1 240px; max-width: 420px; padding: 8px 12px; font-size: 15px; border: 1px solid #d0d7de; border-radius: 6px; background: #fff; color: #111; }
 .note-filter input:focus { outline: none; border-color: #2a7ae2; }
 .note-filter-status { font-size: 14px; color: #666; }
+
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+.back-to-top { position: fixed; right: 16px; bottom: 16px; z-index: 20; padding: 8px 12px; font-size: 14px; font-weight: 600; color: #2a7ae2; background: #fff; border: 1px solid #d0d7de; border-radius: 999px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12); text-decoration: none; }
+.back-to-top:hover { background: #f7f7f9; color: #111; text-decoration: none; }
