@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "📚 Rangkuman: 7 Catatan Pilar untuk Belajar AI Bertahap"
-date: 2026-12-14 15:00:00 +0700
+date: 2026-12-14 14:30:00 +0700
 ---
 
 Wiki publik ini kini berisi lebih dari 130 catatan. Agar tidak tersesat, berikut tujuh catatan pilar — urutan yang disarankan untuk dibaca, masing-masing dengan intinya dalam satu-dua kalimat. Semua ringkasan diambil dari catatan itu sendiri; buka tautannya untuk poin lengkap dan sumber.
